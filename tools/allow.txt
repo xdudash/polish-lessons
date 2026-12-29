@@ -71,3 +71,4 @@ haslo
 napisac
 wiadomosc
 paczke
+stol
