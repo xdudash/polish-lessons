@@ -886,3 +886,5 @@ spojniki
 urzedu
 zakonczenie
 відправкою
+mape
+slowo
