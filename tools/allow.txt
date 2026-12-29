@@ -153,3 +153,5 @@ ogorek
 болтанка
 прибори
 sliwka
+gabka
+zamrazarka
