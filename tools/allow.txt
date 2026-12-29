@@ -135,3 +135,6 @@ mily
 smiech
 szczesliwy
 wesoly
+tesc
+ziec
+Пльзені
