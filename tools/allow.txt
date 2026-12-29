@@ -580,3 +580,5 @@ dojezdzac
 wstac
 zaspac
 zrelaksowac
+drzemke
+kazdym
