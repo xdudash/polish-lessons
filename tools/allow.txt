@@ -803,3 +803,6 @@ pomoge
 urazic
 cieplo
 kazdy
+glupio
+ochote
+wscieklosc
