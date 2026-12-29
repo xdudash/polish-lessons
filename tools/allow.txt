@@ -400,3 +400,7 @@ koszulke
 rekawiczki
 stroj
 ubrac
+glowe
+jezyk
+rece
+zeby
