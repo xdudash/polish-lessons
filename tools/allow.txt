@@ -404,3 +404,5 @@ glowe
 jezyk
 rece
 zeby
+masc
+tabletke
