@@ -61,3 +61,5 @@ karte
 wejscie
 wyjscie
 znizke
+droge
+droge
