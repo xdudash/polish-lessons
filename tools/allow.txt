@@ -351,3 +351,6 @@ ciemnosc
 lezec
 zgasic
 dostepny
+pozniej
+znac
+zrobic
