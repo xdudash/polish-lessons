@@ -428,3 +428,6 @@ lopate
 roze
 kosciol
 spokoj
+pelny
+usiasc
+лінка
