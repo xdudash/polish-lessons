@@ -456,3 +456,5 @@ gora
 przyrode
 nature
 ogien
+lezak
+plaze
