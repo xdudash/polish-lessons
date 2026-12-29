@@ -758,3 +758,6 @@ swiateczne
 Tacos
 krajow
 tacos
+krokow
+odzywianie
+sniadanie
