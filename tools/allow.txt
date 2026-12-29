@@ -826,3 +826,4 @@ odpadow
 wozkiem
 jakosc
 starosc
+slabosci
