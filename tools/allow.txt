@@ -594,3 +594,5 @@ pamietnik
 Крепатура
 віджиматися
 крепатура
+posolic
+smakowac
