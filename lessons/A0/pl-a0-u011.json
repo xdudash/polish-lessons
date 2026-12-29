@@ -1,0 +1,1346 @@
+{
+  "id": "pl-a0-u011",
+  "lessons": [
+    {
+      "title": "Мій телефон",
+      "goal": "Говорити про телефон і номер.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Wieczorem",
+        "Proszę"
+      ],
+      "words": [
+        {
+          "cs": "Mój telefon",
+          "uk": "мій телефон",
+          "say": "муй телефон",
+          "exCs": "Cześć, mój telefon jest nowy.",
+          "exUk": "Привіт, мій телефон новий."
+        },
+        {
+          "cs": "Numer telefonu",
+          "uk": "номер телефону",
+          "say": "нумер телефону",
+          "exCs": "Cześć, jaki masz numer telefonu?",
+          "exUk": "Привіт, який у тебе номер телефону?"
+        },
+        {
+          "cs": "Odbierz telefon",
+          "uk": "відповідай на дзвінок",
+          "say": "одбєж телефон",
+          "exCs": "Cześć, odbierz telefon, proszę.",
+          "exUk": "Привіт, відповідай на дзвінок, будь ласка."
+        },
+        {
+          "cs": "Telefon dzwoni",
+          "uk": "телефон дзвонить",
+          "say": "телефон дзвоні",
+          "exCs": "Cześć, słyszysz? Telefon dzwoni.",
+          "exUk": "Привіт, чуєш? Телефон дзвонить."
+        },
+        {
+          "cs": "Zadzwonię do ciebie",
+          "uk": "я тобі зателефоную",
+          "say": "задзвоню до чебє",
+          "exCs": "Cześć, zadzwonię do ciebie wieczorem.",
+          "exUk": "Привіт, я тобі зателефоную ввечері."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «мій телефон»?",
+          "right": "Mój telefon jest nowy.",
+          "wrong": [
+            "Jaki masz numer telefonu?",
+            "Odbierz telefon, proszę."
+          ],
+          "why": "Mój telefon — мій телефон."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мій телефон",
+              "Mój telefon"
+            ],
+            [
+              "номер телефону",
+              "Numer telefonu"
+            ],
+            [
+              "відповідай на дзвінок",
+              "Odbierz telefon"
+            ],
+            [
+              "телефон дзвонить",
+              "Telefon dzwoni"
+            ],
+            [
+              "я тобі зателефоную",
+              "Zadzwonię do ciebie"
+            ]
+          ],
+          "why": "Це про Мій телефон."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Numer telefonu. Odbierz telefon. Pada deszcz dzisiaj.",
+          "statement": "Це про Мій телефон.",
+          "answer": true,
+          "why": "Odbierz telefon — відповідай на дзвінок."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Розмова.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, odbierz telefon, proszę."
+            ]
+          ],
+          "right": "Ти кажеш: «відповідай на дзвінок».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Odbierz telefon — відповідай на дзвінок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «дзвонить» без діакритики.",
+          "sentence": "Cześć, słyszysz? Telefon ___.",
+          "answers": [
+            "dzwoni"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Telefon dzwoni — телефон дзвонить."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я тобі зателефоную.",
+          "sentence": "Cześć, [zadzwonię do ciebie|numer telefonu] wieczorem.",
+          "why": "Zadzwonię do ciebie — я тобі зателефоную."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я тобі зателефоную.",
+          "right": "Cześć, zadzwonię do ciebie wieczorem.",
+          "wrong": [
+            "Cześć, wieczorem ciebie do zadzwonię.",
+            "zadzwonię do ciebie wieczorem, cześć."
+          ],
+          "why": "Zadzwonię do ciebie — я тобі зателефоную."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, який у тебе номер телефону?». Почни зі слова «Cześć».",
+          "sentence": "Cześć, jaki masz numer telefonu?",
+          "why": "Numer telefonu — номер телефону."
+        }
+      ]
+    },
+    {
+      "title": "Дзвінок",
+      "goal": "Почати й закінчити розмову по телефону.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Niestety",
+        "Dobrze"
+      ],
+      "words": [
+        {
+          "cs": "Halo kto mówi",
+          "uk": "алло хто це",
+          "say": "хало кто мувї",
+          "exCs": "Cześć, halo kto mówi?",
+          "exUk": "Привіт, алло, хто це?"
+        },
+        {
+          "cs": "Mówi Anna",
+          "uk": "це Анна",
+          "say": "мувї анна",
+          "exCs": "Cześć, mówi Anna z biura.",
+          "exUk": "Привіт, це Анна з офісу."
+        },
+        {
+          "cs": "Poproszę Piotra",
+          "uk": "покличте Петра",
+          "say": "попрошє пьотра",
+          "exCs": "Cześć, poproszę Piotra do telefonu.",
+          "exUk": "Привіт, покличте Петра до телефону."
+        },
+        {
+          "cs": "Nie ma go",
+          "uk": "його нема",
+          "say": "нє ма го",
+          "exCs": "Cześć, niestety nie ma go w domu.",
+          "exUk": "Привіт, на жаль, його нема вдома."
+        },
+        {
+          "cs": "Oddzwonię później",
+          "uk": "передзвоню пізніше",
+          "say": "одзвоню позьнєй",
+          "exCs": "Cześć, oddzwonię później, dobrze?",
+          "exUk": "Привіт, передзвоню пізніше, добре?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «алло хто це»?",
+          "right": "Halo kto mówi?",
+          "wrong": [
+            "Mówi Anna z biura.",
+            "Poproszę Piotra do telefonu."
+          ],
+          "why": "Halo kto mówi — алло хто це."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mówi Anna. Poproszę Piotra. Pada deszcz dzisiaj.",
+          "statement": "Це про Дзвінок.",
+          "answer": true,
+          "why": "Poproszę Piotra — покличте Петра."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Дзвінок.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, poproszę Piotra do telefonu."
+            ]
+          ],
+          "right": "Ти кажеш: «покличте Петра».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Poproszę Piotra — покличте Петра."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вдома» без діакритики.",
+          "sentence": "Cześć, niestety nie ma go w ___.",
+          "answers": [
+            "domu"
+          ],
+          "hint": "Чотири літери, починається на d.",
+          "why": "Nie ma go — його нема."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Передзвоню пізніше.",
+          "sentence": "Cześć, [oddzwonię później|mówi Anna], dobrze?",
+          "why": "Oddzwonię później — передзвоню пізніше."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Передзвоню пізніше.",
+          "right": "Cześć, oddzwonię później, dobrze?",
+          "wrong": [
+            "Cześć, dobrze? później, oddzwonię.",
+            "oddzwonię później, dobrze?, cześć."
+          ],
+          "why": "Oddzwonię później — передзвоню пізніше."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це Анна з офісу». Почни зі слова «Cześć».",
+          "sentence": "Cześć, mówi Anna z biura.",
+          "why": "Mówi Anna — це Анна."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "алло хто це",
+              "Halo kto mówi"
+            ],
+            [
+              "це Анна",
+              "Mówi Anna"
+            ],
+            [
+              "покличте Петра",
+              "Poproszę Piotra"
+            ],
+            [
+              "його нема",
+              "Nie ma go"
+            ],
+            [
+              "передзвоню пізніше",
+              "Oddzwonię później"
+            ]
+          ],
+          "why": "Це про Дзвінок."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Телефон і SMS",
+      "goal": "Повторити: Телефон і SMS.",
+      "repeat": [
+        "Mój telefon",
+        "Numer telefonu",
+        "Odbierz telefon",
+        "Zadzwonię do ciebie",
+        "Halo kto mówi",
+        "Mówi Anna",
+        "Poproszę Piotra",
+        "Oddzwonię później"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мій телефон",
+              "Mój telefon"
+            ],
+            [
+              "номер телефону",
+              "Numer telefonu"
+            ],
+            [
+              "відповідай на дзвінок",
+              "Odbierz telefon"
+            ],
+            [
+              "алло хто це",
+              "Halo kto mówi"
+            ],
+            [
+              "це Анна",
+              "Mówi Anna"
+            ]
+          ],
+          "why": "Це про Телефон і SMS."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, jaki masz numer telefonu?",
+            "Kolega: Zapisz, proszę.",
+            "Ty: Dzięki, zadzwonię do ciebie wieczorem.",
+            "Kolega: Jasne, na pewno odbiorę."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «покличте Петра»?",
+          "right": "Poproszę Piotra",
+          "wrong": [
+            "Numer telefonu",
+            "Oddzwonię później"
+          ],
+          "why": "Poproszę Piotra — покличте Петра."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mój telefon. Numer telefonu. Pada deszcz dzisiaj.",
+          "statement": "Це про Телефон і SMS.",
+          "answer": true,
+          "why": "Numer telefonu — номер телефону."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Мій телефон.",
+          "sentence": "Cześć, [mój telefon|halo kto mówi].",
+          "why": "Mój telefon — мій телефон."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «телефон» без діакритики.",
+          "sentence": "Cześć, zadzwoń na mój ___.",
+          "answers": [
+            "telefon"
+          ],
+          "hint": "Сім літер, починається на t.",
+          "why": "Mój telefon — мій телефон."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Мій телефон.",
+          "right": "Cześć, mój telefon jest nowy.",
+          "wrong": [
+            "Cześć, nowy jest telefon mój.",
+            "mój telefon jest nowy, cześć."
+          ],
+          "why": "Mój telefon — мій телефон."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, покличте Петра до телефону». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę Piotra do telefonu.",
+          "why": "Poproszę Piotra — покличте Петра."
+        }
+      ]
+    },
+    {
+      "title": "SMS",
+      "goal": "Написати повідомлення.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Wieczorem",
+        "Proszę"
+      ],
+      "words": [
+        {
+          "cs": "Wyślij SMS",
+          "uk": "надішли смс",
+          "say": "вишлий есемес",
+          "exCs": "Cześć, wyślij SMS, jeśli możesz.",
+          "exUk": "Привіт, надішли смс, якщо можеш."
+        },
+        {
+          "cs": "Napisz do mnie",
+          "uk": "напиши мені",
+          "say": "напіш до мнє",
+          "exCs": "Cześć, napisz do mnie wieczorem.",
+          "exUk": "Привіт, напиши мені ввечері."
+        },
+        {
+          "cs": "Dostałem wiadomość",
+          "uk": "я отримав повідомлення",
+          "say": "доставем вядомощьч",
+          "exCs": "Cześć, dostałem wiadomość od mamy.",
+          "exUk": "Привіт, я отримав повідомлення від мами."
+        },
+        {
+          "cs": "Odpisz proszę",
+          "uk": "відповідай будь ласка",
+          "say": "одпіш прошє",
+          "exCs": "Cześć, odpisz proszę.",
+          "exUk": "Привіт, відповідай, будь ласка."
+        },
+        {
+          "cs": "Wiadomość głosowa",
+          "uk": "голосове повідомлення",
+          "say": "вядомощьч гвосова",
+          "exCs": "Cześć, to jest wiadomość głosowa od mamy.",
+          "exUk": "Привіт, це голосове повідомлення від мами."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «надішли смс»?",
+          "right": "Wyślij SMS, jeśli możesz.",
+          "wrong": [
+            "Napisz do mnie wieczorem.",
+            "Dostałem wiadomość od mamy."
+          ],
+          "why": "Wyślij SMS — надішли смс."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Чат.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, dostałem wiadomość od mamy."
+            ]
+          ],
+          "right": "Ти кажеш: «я отримав повідомлення».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Dostałem wiadomość — я отримав повідомлення."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «прошу» без діакритики.",
+          "sentence": "Cześć, odpisz ___.",
+          "answers": [
+            "prosze"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Odpisz proszę — відповідай будь ласка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Голосове повідомлення.",
+          "sentence": "Cześć, to jest [wiadomość głosowa|napisz do mnie] od mamy.",
+          "why": "Wiadomość głosowa — голосове повідомлення."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Голосове повідомлення.",
+          "right": "Cześć, to jest wiadomość głosowa od mamy.",
+          "wrong": [
+            "Cześć, mamy od głosowa wiadomość jest to.",
+            "to jest wiadomość głosowa od mamy, cześć."
+          ],
+          "why": "Wiadomość głosowa — голосове повідомлення."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, напиши мені ввечері». Почни зі слова «Cześć».",
+          "sentence": "Cześć, napisz do mnie wieczorem.",
+          "why": "Napisz do mnie — напиши мені."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "надішли смс",
+              "Wyślij SMS"
+            ],
+            [
+              "напиши мені",
+              "Napisz do mnie"
+            ],
+            [
+              "я отримав повідомлення",
+              "Dostałem wiadomość"
+            ],
+            [
+              "відповідай будь ласка",
+              "Odpisz proszę"
+            ],
+            [
+              "голосове повідомлення",
+              "Wiadomość głosowa"
+            ]
+          ],
+          "why": "Це про SMS."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Napisz do mnie. Dostałem wiadomość. Pada deszcz dzisiaj.",
+          "statement": "Це про SMS.",
+          "answer": true,
+          "why": "Dostałem wiadomość — я отримав повідомлення."
+        }
+      ]
+    },
+    {
+      "title": "Погано чутно",
+      "goal": "Пояснити проблеми зі зв’язком.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Przepraszam",
+        "Zadzwoń"
+      ],
+      "words": [
+        {
+          "cs": "Nie słyszę",
+          "uk": "я не чую",
+          "say": "нє слишє",
+          "exCs": "Cześć, przepraszam, nie słyszę.",
+          "exUk": "Привіт, вибач, я не чую."
+        },
+        {
+          "cs": "Zła łączność",
+          "uk": "поганий зв’язок",
+          "say": "зва вончность",
+          "exCs": "Cześć, tutaj jest zła łączność.",
+          "exUk": "Привіт, тут поганий зв’язок."
+        },
+        {
+          "cs": "Brak zasięgu",
+          "uk": "немає сигналу",
+          "say": "брак засєгу",
+          "exCs": "Cześć, w metrze jest brak zasięgu.",
+          "exUk": "Привіт, у метро немає сигналу."
+        },
+        {
+          "cs": "Słaby zasięg",
+          "uk": "слабкий сигнал",
+          "say": "свабі засєг",
+          "exCs": "Cześć, tutaj jest słaby zasięg.",
+          "exUk": "Привіт, тут слабкий сигнал."
+        },
+        {
+          "cs": "Rozładowana bateria",
+          "uk": "розряджена батарея",
+          "say": "розвадована батарея",
+          "exCs": "Cześć, rozładowana bateria, zadzwoń później.",
+          "exUk": "Привіт, розряджена батарея, зателефонуй пізніше."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «я не чую»?",
+          "right": "Przepraszam, nie słyszę.",
+          "wrong": [
+            "Tutaj jest zła łączność.",
+            "W metrze jest brak zasięgu."
+          ],
+          "why": "Nie słyszę — я не чую."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «зв’язок» без діакритики.",
+          "sentence": "Cześć, tutaj jest słaby ___.",
+          "answers": [
+            "zasieg"
+          ],
+          "hint": "Шість літер, починається на z.",
+          "why": "Słaby zasięg — слабкий сигнал."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Розряджена батарея.",
+          "sentence": "Cześć, [rozładowana bateria|zła łączność], zadzwoń później.",
+          "why": "Rozładowana bateria — розряджена батарея."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Розряджена батарея.",
+          "right": "Cześć, rozładowana bateria, zadzwoń później.",
+          "wrong": [
+            "Cześć, później zadzwoń bateria, rozładowana.",
+            "rozładowana bateria, zadzwoń później, cześć."
+          ],
+          "why": "Rozładowana bateria — розряджена батарея."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, тут поганий зв’язок». Почни зі слова «Cześć».",
+          "sentence": "Cześć, tutaj jest zła łączność.",
+          "why": "Zła łączność — поганий зв’язок."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я не чую",
+              "Nie słyszę"
+            ],
+            [
+              "поганий зв’язок",
+              "Zła łączność"
+            ],
+            [
+              "немає сигналу",
+              "Brak zasięgu"
+            ],
+            [
+              "слабкий сигнал",
+              "Słaby zasięg"
+            ],
+            [
+              "розряджена батарея",
+              "Rozładowana bateria"
+            ]
+          ],
+          "why": "Це про Погано чутно."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zła łączność. Brak zasięgu. Pada deszcz dzisiaj.",
+          "statement": "Це про Погано чутно.",
+          "answer": true,
+          "why": "Brak zasięgu — немає сигналу."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Розмова по телефону.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, w metrze jest brak zasięgu."
+            ]
+          ],
+          "right": "Ти кажеш: «немає сигналу».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Brak zasięgu — немає сигналу."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Телефон і SMS",
+      "goal": "Поговорити на тему «Телефон і SMS».",
+      "repeat": [
+        "Mój telefon",
+        "Halo kto mówi",
+        "Mówi Anna",
+        "Poproszę Piotra",
+        "Nie ma go",
+        "Oddzwonię później",
+        "Wyślij SMS",
+        "Napisz do mnie"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, halo kto mówi?",
+            "Ty: Mówi Anna. Poproszę Piotra.",
+            "Kolega: Niestety nie ma go w domu.",
+            "Ty: Nie szkodzi, oddzwonię później.",
+            "Kolega: Dobrze, dziękuję."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, halo kto mówi?"
+            ],
+            [
+              "Ty",
+              "Cześć, napisz do mnie wieczorem."
+            ]
+          ],
+          "right": "Ти кажеш: «напиши мені».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Napisz do mnie — напиши мені."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я отримав повідомлення від мами». Почни зі слова «Cześć».",
+          "sentence": "Cześć, dostałem wiadomość od mamy.",
+          "why": "Dostałem wiadomość — я отримав повідомлення."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти хочеш зателефонувати після роботи",
+              "Wyślij SMS"
+            ],
+            [
+              "Ти не чуєш співрозмовника",
+              "Nie słyszę"
+            ],
+            [
+              "У метро нема сигналу",
+              "Zła łączność"
+            ],
+            [
+              "У тебе розряджена батарея",
+              "Brak zasięgu"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Немає сигналу.",
+          "right": "Cześć, w metrze jest brak zasięgu.",
+          "wrong": [
+            "Cześć, zasięgu brak jest metrze w.",
+            "w metrze jest brak zasięgu, cześć."
+          ],
+          "why": "Brak zasięgu — немає сигналу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Napisz do mnie. Brak zasięgu. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Brak zasięgu — немає сигналу."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я не чую»?",
+          "right": "Nie słyszę",
+          "wrong": [
+            "Wyślij SMS",
+            "Mój telefon"
+          ],
+          "why": "Nie słyszę — я не чую."
+        }
+      ]
+    },
+    {
+      "title": "Месенджер",
+      "goal": "Надіслати фото й локацію.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Blisko",
+        "Jestem"
+      ],
+      "words": [
+        {
+          "cs": "Napisz na komunikatorze",
+          "uk": "напиши в месенджері",
+          "say": "напіш на комунікаторже",
+          "exCs": "Cześć, napisz na komunikatorze, tak jest łatwiej.",
+          "exUk": "Привіт, напиши в месенджері, так легше."
+        },
+        {
+          "cs": "Wyślij zdjęcie",
+          "uk": "надішли фото",
+          "say": "вишлий здьєнчє",
+          "exCs": "Cześć, wyślij zdjęcie, proszę.",
+          "exUk": "Привіт, надішли фото, будь ласка."
+        },
+        {
+          "cs": "Wyślij lokalizację",
+          "uk": "надішли локацію",
+          "say": "вишлий локалізацьє",
+          "exCs": "Cześć, wyślij lokalizację, jestem blisko.",
+          "exUk": "Привіт, надішли локацію, я близько."
+        },
+        {
+          "cs": "Mam internet",
+          "uk": "в мене є інтернет",
+          "say": "мам інтернет",
+          "exCs": "Cześć, dzisiaj mam internet.",
+          "exUk": "Привіт, сьогодні в мене є інтернет."
+        },
+        {
+          "cs": "Hasło do wi-fi",
+          "uk": "пароль до вайфаю",
+          "say": "гасво до вайфай",
+          "exCs": "Cześć, jakie jest hasło do wi-fi?",
+          "exUk": "Привіт, який пароль до вайфаю?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «напиши в месенджері»?",
+          "right": "Napisz na komunikatorze, tak jest łatwiej.",
+          "wrong": [
+            "Wyślij zdjęcie, proszę.",
+            "Wyślij lokalizację, jestem blisko."
+          ],
+          "why": "Napisz na komunikatorze — напиши в месенджері."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Пароль до вайфаю.",
+          "sentence": "Cześć, jakie jest [hasło do wi-fi|wyślij zdjęcie]?",
+          "why": "Hasło do wi-fi — пароль до вайфаю."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Пароль до вайфаю.",
+          "right": "Cześć, jakie jest hasło do wi-fi?",
+          "wrong": [
+            "Cześć, wi-fi? do hasło jest jakie.",
+            "jakie jest hasło do wi-fi?, cześć."
+          ],
+          "why": "Hasło do wi-fi — пароль до вайфаю."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, надішли фото, будь ласка». Почни зі слова «Cześć».",
+          "sentence": "Cześć, wyślij zdjęcie, proszę.",
+          "why": "Wyślij zdjęcie — надішли фото."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "напиши в месенджері",
+              "Napisz na komunikatorze"
+            ],
+            [
+              "надішли фото",
+              "Wyślij zdjęcie"
+            ],
+            [
+              "надішли локацію",
+              "Wyślij lokalizację"
+            ],
+            [
+              "в мене є інтернет",
+              "Mam internet"
+            ],
+            [
+              "пароль до вайфаю",
+              "Hasło do wi-fi"
+            ]
+          ],
+          "why": "Це про Месенджер."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Wyślij zdjęcie. Wyślij lokalizację. Pada deszcz dzisiaj.",
+          "statement": "Це про Месенджер.",
+          "answer": true,
+          "why": "Wyślij lokalizację — надішли локацію."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Чат.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, wyślij lokalizację, jestem blisko."
+            ]
+          ],
+          "right": "Ти кажеш: «надішли локацію».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Wyślij lokalizację — надішли локацію."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «інтернет» без діакритики.",
+          "sentence": "Cześć, dzisiaj mam ___.",
+          "answers": [
+            "internet"
+          ],
+          "hint": "Вісім літер, починається на i.",
+          "why": "Mam internet — в мене є інтернет."
+        }
+      ]
+    },
+    {
+      "title": "Контакти",
+      "goal": "Зберегти й змінити контакти.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Przepraszam",
+        "Mój numer"
+      ],
+      "words": [
+        {
+          "cs": "Zapisz mój numer",
+          "uk": "збережи мій номер",
+          "say": "запіш муй нумер",
+          "exCs": "Cześć, zapisz mój numer, proszę.",
+          "exUk": "Привіт, збережи мій номер, будь ласка."
+        },
+        {
+          "cs": "Dodaj do kontaktów",
+          "uk": "додай до контактів",
+          "say": "додай до контактув",
+          "exCs": "Cześć, dodaj do kontaktów mamę.",
+          "exUk": "Привіт, додай до контактів маму."
+        },
+        {
+          "cs": "Zablokuj numer",
+          "uk": "заблокуй номер",
+          "say": "заблокуй нумер",
+          "exCs": "Cześć, zablokuj numer, to spam.",
+          "exUk": "Привіт, заблокуй номер, це спам."
+        },
+        {
+          "cs": "Zły numer",
+          "uk": "не той номер",
+          "say": "зви нумер",
+          "exCs": "Cześć, przepraszam, to zły numer.",
+          "exUk": "Привіт, вибач, це не той номер."
+        },
+        {
+          "cs": "Zmień numer",
+          "uk": "змінити номер",
+          "say": "змєнь нумер",
+          "exCs": "Cześć, proszę, zmień numer w kontaktach.",
+          "exUk": "Привіт, будь ласка, змінюй номер у контактах."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «збережи мій номер»?",
+          "right": "Zapisz mój numer, proszę.",
+          "wrong": [
+            "Dodaj do kontaktów mamę.",
+            "Zablokuj numer, to spam."
+          ],
+          "why": "Zapisz mój numer — збережи мій номер."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Змінити номер.",
+          "right": "Cześć, proszę, zmień numer w kontaktach.",
+          "wrong": [
+            "Cześć, kontaktach w numer zmień proszę,.",
+            "proszę, zmień numer w kontaktach, cześć."
+          ],
+          "why": "Zmień numer — змінити номер."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, додай до контактів маму». Почни зі слова «Cześć».",
+          "sentence": "Cześć, dodaj do kontaktów mamę.",
+          "why": "Dodaj do kontaktów — додай до контактів."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "збережи мій номер",
+              "Zapisz mój numer"
+            ],
+            [
+              "додай до контактів",
+              "Dodaj do kontaktów"
+            ],
+            [
+              "заблокуй номер",
+              "Zablokuj numer"
+            ],
+            [
+              "не той номер",
+              "Zły numer"
+            ],
+            [
+              "змінити номер",
+              "Zmień numer"
+            ]
+          ],
+          "why": "Це про Контакти."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dodaj do kontaktów. Zablokuj numer. Pada deszcz dzisiaj.",
+          "statement": "Це про Контакти.",
+          "answer": true,
+          "why": "Zablokuj numer — заблокуй номер."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Телефон.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, zablokuj numer, to spam."
+            ]
+          ],
+          "right": "Ти кажеш: «заблокуй номер».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Zablokuj numer — заблокуй номер."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «номер» без діакритики.",
+          "sentence": "Cześć, przepraszam, to zły ___.",
+          "answers": [
+            "numer"
+          ],
+          "hint": "П’ять літер, починається на n.",
+          "why": "Zły numer — не той номер."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Змінити номер.",
+          "sentence": "Cześć, proszę, [zmień numer|dodaj do kontaktów] w kontaktach.",
+          "why": "Zmień numer — змінити номер."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Телефон і SMS",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Mój telefon",
+        "Numer telefonu",
+        "Wyślij SMS",
+        "Nie słyszę",
+        "Zapisz mój numer",
+        "Oddzwonię później",
+        "Napisz do mnie",
+        "Zła łączność"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Телефон і SMS",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, nie słyszę, zła łączność."
+            ],
+            [
+              "Kolega",
+              "Napisz do mnie na komunikatorze."
+            ],
+            [
+              "Ja",
+              "Dobrze, wyślę ci zdjęcie."
+            ],
+            [
+              "Kolega",
+              "Super, zadzwonię później."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Телефон і SMS",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Mój telefon: це Телефон і SMS."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Tutaj jest słaby zasięg. Napisz do mnie, oddzwonię później.",
+          "question": "Що пише друг?",
+          "right": "що тут слабкий сигнал і просить писати, а він передзвонить",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Mój telefon — мій телефон."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Oddzwonię później»?",
+          "right": "передзвоню пізніше",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Oddzwonię później — передзвоню пізніше."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "мій телефон",
+              "Mój telefon"
+            ],
+            [
+              "номер телефону",
+              "Numer telefonu"
+            ],
+            [
+              "надішли смс",
+              "Wyślij SMS"
+            ],
+            [
+              "я не чую",
+              "Nie słyszę"
+            ]
+          ],
+          "why": "Це фрази на тему «Телефон і SMS»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Збережи мій номер.",
+          "right": "Cześć, zapisz mój numer, proszę.",
+          "wrong": [
+            "Cześć, proszę numer, mój zapisz.",
+            "zapisz mój numer, proszę, cześć."
+          ],
+          "why": "Zapisz mój numer — збережи мій номер."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Dobrze, wyślę ci wiadomość. Zapisz mój numer.",
+          "question": "Що пишеш ти?",
+          "right": "що надішле повідомлення й просить зберегти номер",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Wyślij SMS — надішли смс."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mój telefon. Numer telefonu. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Mój telefon — мій телефон."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Телефон і SMS",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Dodaj do kontaktów",
+        "Zablokuj numer",
+        "Zły numer",
+        "Zmień numer",
+        "Wyślij zdjęcie",
+        "Mam internet",
+        "Zapisz mój numer"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "додай до контактів",
+              "Dodaj do kontaktów"
+            ],
+            [
+              "заблокуй номер",
+              "Zablokuj numer"
+            ],
+            [
+              "не той номер",
+              "Zły numer"
+            ],
+            [
+              "змінити номер",
+              "Zmień numer"
+            ],
+            [
+              "надішли фото",
+              "Wyślij zdjęcie"
+            ]
+          ],
+          "why": "Це фрази на тему «Телефон і SMS»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, to zły numer?",
+            "Kolega: Tak, przepraszam.",
+            "Ty: Nie szkodzi, miłego dnia.",
+            "Kolega: Dzięki, do usłyszenia."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «заблокуй номер»?",
+          "right": "Zablokuj numer",
+          "wrong": [
+            "Dodaj do kontaktów",
+            "Wyślij zdjęcie"
+          ],
+          "why": "Zablokuj numer — заблокуй номер."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, dodaj do kontaktów. Zły numer.",
+          "statement": "Це про Телефон і SMS.",
+          "answer": true,
+          "why": "Dodaj do kontaktów — додай до контактів."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "В мене є інтернет.",
+          "right": "Cześć, dzisiaj mam internet.",
+          "wrong": [
+            "Cześć, internet mam dzisiaj.",
+            "dzisiaj mam internet, cześć."
+          ],
+          "why": "Mam internet — в мене є інтернет."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, napisz do {mnie}.",
+            "Cześć, tutaj jest {słaby} zasięg.",
+            "Cześć, zapisz mój {numer}."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я передзвоню пізніше». Почни зі слова «Cześć».",
+          "sentence": "Cześć, oddzwonię później, dobrze.",
+          "why": "Zapisz mój numer — збережи мій номер."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «номер» без діакритики.",
+          "sentence": "Cześć, jaki masz ___ telefonu.",
+          "answers": [
+            "numer"
+          ],
+          "hint": "П’ять літер, починається на n.",
+          "why": "Dodaj do kontaktów — додай до контактів."
+        }
+      ]
+    }
+  ]
+}
