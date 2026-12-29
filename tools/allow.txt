@@ -677,3 +677,6 @@ dokladnie
 problemow
 opowiesci
 opoznienia
+mala
+mozliwe
+udalo
