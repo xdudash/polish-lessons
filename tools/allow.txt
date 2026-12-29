@@ -122,3 +122,6 @@ slon
 zaba
 goraca
 slodki
+ksiazka
+ogrod
+podloga
