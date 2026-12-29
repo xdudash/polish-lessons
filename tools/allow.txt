@@ -129,3 +129,5 @@ uczen
 Поліцейський
 поліцейський
 kamien
+radosc
+slub
