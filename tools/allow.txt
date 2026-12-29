@@ -927,3 +927,5 @@ gosc
 przeszlym
 Npisać
 npisać
+mysl
+poczatku
