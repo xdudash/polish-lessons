@@ -215,3 +215,5 @@ zelazko
 віджати
 laweczka
 naroznik
+garaz
+prog
