@@ -727,3 +727,7 @@ dress
 імейл
 budzet
 dochod
+pozyczka
+Прострочка
+прострочку
+mowic
