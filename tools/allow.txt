@@ -85,3 +85,7 @@ urzad
 glowa
 goraczke
 прийом
+corka
+maz
+niemowle
+szkola
