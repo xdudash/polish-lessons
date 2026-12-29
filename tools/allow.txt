@@ -335,3 +335,8 @@ druzyna
 nozna
 buzka
 wyslac
+dzwonic
+naladowac
+odebrac
+zajeta
+telefonowac
