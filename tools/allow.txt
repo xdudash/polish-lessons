@@ -89,3 +89,5 @@ corka
 maz
 niemowle
 szkola
+kurtke
+snieg
