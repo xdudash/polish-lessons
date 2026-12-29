@@ -802,3 +802,4 @@ podlodze
 pomoge
 urazic
 cieplo
+kazdy
