@@ -667,3 +667,4 @@ miesiac
 pieniadze
 platnosc
 odplyw
+ziola
