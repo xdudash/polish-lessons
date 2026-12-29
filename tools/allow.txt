@@ -57,3 +57,4 @@ czechy
 Ivanenko
 dziesiec
 zlotych
+karte
