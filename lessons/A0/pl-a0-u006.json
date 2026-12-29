@@ -1,0 +1,1339 @@
+{
+  "id": "pl-a0-u006",
+  "lessons": [
+    {
+      "title": "Пекарня",
+      "goal": "Купити свіжу випічку.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Świeży chleb",
+          "uk": "свіжий хліб",
+          "say": "шфєжи хлеб",
+          "exCs": "Cześć, świeży chleb jest już tutaj.",
+          "exUk": "Привіт, свіжий хліб уже тут."
+        },
+        {
+          "cs": "Bułka z serem",
+          "uk": "булка з сиром",
+          "say": "бува з сєрем",
+          "exCs": "Cześć, bułka z serem jest pyszna.",
+          "exUk": "Привіт, булка з сиром смачна."
+        },
+        {
+          "cs": "Rogalik z czekoladą",
+          "uk": "круасан із шоколадом",
+          "say": "рогалік з чеколядон",
+          "exCs": "Cześć, rogalik z czekoladą jest ciepły.",
+          "exUk": "Привіт, круасан із шоколадом теплий."
+        },
+        {
+          "cs": "Pączek z dżemem",
+          "uk": "пончик із джемом",
+          "say": "пончек з джемем",
+          "exCs": "Cześć, poproszę pączek z dżemem.",
+          "exUk": "Привіт, будь ласка, пончик із джемом."
+        },
+        {
+          "cs": "Bagietka",
+          "uk": "багет",
+          "say": "багєтка",
+          "exCs": "Cześć, bagietka jest jeszcze ciepła.",
+          "exUk": "Привіт, багет ще теплий."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «свіжий хліб»?",
+          "right": "Świeży chleb jest już tutaj.",
+          "wrong": [
+            "Bułka z serem jest pyszna.",
+            "Rogalik z czekoladą jest ciepły."
+          ],
+          "why": "Świeży chleb — свіжий хліб."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "свіжий хліб",
+              "Świeży chleb"
+            ],
+            [
+              "булка з сиром",
+              "Bułka z serem"
+            ],
+            [
+              "круасан із шоколадом",
+              "Rogalik z czekoladą"
+            ],
+            [
+              "пончик із джемом",
+              "Pączek z dżemem"
+            ],
+            [
+              "багет",
+              "Bagietka"
+            ]
+          ],
+          "why": "Це про Пекарня."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Bułka z serem. Rogalik z czekoladą. Pada deszcz dzisiaj.",
+          "statement": "Це про Пекарня.",
+          "answer": true,
+          "why": "Rogalik z czekoladą — круасан із шоколадом."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Пекарня.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, rogalik z czekoladą jest ciepły."
+            ]
+          ],
+          "right": "Ти кажеш: «круасан із шоколадом».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Rogalik z czekoladą — круасан із шоколадом."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «джемом» без діакритики.",
+          "sentence": "Cześć, poproszę pączek z ___.",
+          "answers": [
+            "dzemem"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Pączek z dżemem — пончик із джемом."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Багет.",
+          "sentence": "Cześć, [bagietka|bułka z serem] jest jeszcze ciepła.",
+          "why": "Bagietka — багет."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Багет.",
+          "right": "Cześć, bagietka jest jeszcze ciepła.",
+          "wrong": [
+            "Cześć, ciepła jeszcze jest bagietka.",
+            "bagietka jest jeszcze ciepła, cześć."
+          ],
+          "why": "Bagietka — багет."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, булка з сиром смачна». Почни зі слова «Cześć».",
+          "sentence": "Cześć, bułka z serem jest pyszna.",
+          "why": "Bułka z serem — булка з сиром."
+        }
+      ]
+    },
+    {
+      "title": "Напої в кафе",
+      "goal": "Замовити напій у кафе.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Kawa z mlekiem",
+          "uk": "кава з молоком",
+          "say": "кава з млєкєм",
+          "exCs": "Cześć, poproszę kawę z mlekiem.",
+          "exUk": "Привіт, будь ласка, каву з молоком."
+        },
+        {
+          "cs": "Czarna kawa",
+          "uk": "чорна кава",
+          "say": "чарна кава",
+          "exCs": "Cześć, czarna kawa jest mocna.",
+          "exUk": "Привіт, чорна кава міцна."
+        },
+        {
+          "cs": "Herbata z cytryną",
+          "uk": "чай з лимоном",
+          "say": "хербата з цитриною",
+          "exCs": "Cześć, herbata z cytryną jest gorąca.",
+          "exUk": "Привіт, чай з лимоном гарячий."
+        },
+        {
+          "cs": "Sok pomarańczowy",
+          "uk": "апельсиновий сік",
+          "say": "сок поманьчови",
+          "exCs": "Cześć, poproszę sok pomarańczowy, dziękuję.",
+          "exUk": "Привіт, будь ласка, апельсиновий сік, дякую."
+        },
+        {
+          "cs": "Woda gazowana",
+          "uk": "газована вода",
+          "say": "вода газована",
+          "exCs": "Cześć, woda gazowana jest zimna.",
+          "exUk": "Привіт, газована вода холодна."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «кава з молоком»?",
+          "right": "Poproszę kawę z mlekiem.",
+          "wrong": [
+            "Czarna kawa jest mocna.",
+            "Herbata z cytryną jest gorąca."
+          ],
+          "why": "Kawa z mlekiem — кава з молоком."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Czarna kawa. Herbata z cytryną. Pada deszcz dzisiaj.",
+          "statement": "Це про Напої в кафе.",
+          "answer": true,
+          "why": "Herbata z cytryną — чай з лимоном."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Кафе.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, herbata z cytryną jest gorąca."
+            ]
+          ],
+          "right": "Ти кажеш: «чай з лимоном».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Herbata z cytryną — чай з лимоном."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «цукром» без діакритики.",
+          "sentence": "Cześć, poproszę sok pomarańczowy, ___.",
+          "answers": [
+            "dziekuje"
+          ],
+          "hint": "Вісім літер, починається на d.",
+          "why": "Sok pomarańczowy — апельсиновий сік."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Газована вода.",
+          "sentence": "Cześć, [woda gazowana|czarna kawa] jest zimna.",
+          "why": "Woda gazowana — газована вода."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Газована вода.",
+          "right": "Cześć, woda gazowana jest zimna.",
+          "wrong": [
+            "Cześć, zimna jest gazowana woda.",
+            "woda gazowana jest zimna, cześć."
+          ],
+          "why": "Woda gazowana — газована вода."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, чорна кава міцна». Почни зі слова «Cześć».",
+          "sentence": "Cześć, czarna kawa jest mocna.",
+          "why": "Czarna kawa — чорна кава."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кава з молоком",
+              "Kawa z mlekiem"
+            ],
+            [
+              "чорна кава",
+              "Czarna kawa"
+            ],
+            [
+              "чай з лимоном",
+              "Herbata z cytryną"
+            ],
+            [
+              "апельсиновий сік",
+              "Sok pomarańczowy"
+            ],
+            [
+              "газована вода",
+              "Woda gazowana"
+            ]
+          ],
+          "why": "Це про Напої в кафе."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Пекарня й кафе",
+      "goal": "Повторити: Пекарня й кафе.",
+      "repeat": [
+        "Świeży chleb",
+        "Bułka z serem",
+        "Rogalik z czekoladą",
+        "Pączek z dżemem",
+        "Kawa z mlekiem",
+        "Czarna kawa",
+        "Herbata z cytryną",
+        "Woda gazowana"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "свіжий хліб",
+              "Świeży chleb"
+            ],
+            [
+              "булка з сиром",
+              "Bułka z serem"
+            ],
+            [
+              "круасан із шоколадом",
+              "Rogalik z czekoladą"
+            ],
+            [
+              "кава з молоком",
+              "Kawa z mlekiem"
+            ],
+            [
+              "чорна кава",
+              "Czarna kawa"
+            ]
+          ],
+          "why": "Це про Пекарня й кафе."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, poproszę pączek z dżemem.",
+            "Kolega: Proszę. Coś jeszcze?",
+            "Ty: Kawę z mlekiem, dziękuję.",
+            "Kolega: Nie ma sprawy."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «чай з лимоном»?",
+          "right": "Herbata z cytryną",
+          "wrong": [
+            "Bułka z serem",
+            "Woda gazowana"
+          ],
+          "why": "Herbata z cytryną — чай з лимоном."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Świeży chleb. Bułka z serem. Pada deszcz dzisiaj.",
+          "statement": "Це про Пекарня й кафе.",
+          "answer": true,
+          "why": "Bułka z serem — булка з сиром."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Свіжий хліб.",
+          "sentence": "Cześć, [świeży chleb|kawa z mlekiem].",
+          "why": "Świeży chleb — свіжий хліб."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «кава» без діакритики.",
+          "sentence": "Cześć, poproszę ___ z mlekiem.",
+          "answers": [
+            "kawe"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Świeży chleb — свіжий хліб."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Свіжий хліб.",
+          "right": "Cześć, świeży chleb jest już tutaj.",
+          "wrong": [
+            "Cześć, tutaj już jest chleb świeży.",
+            "świeży chleb jest już tutaj, cześć."
+          ],
+          "why": "Świeży chleb — свіжий хліб."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, чай з лимоном гарячий». Почни зі слова «Cześć».",
+          "sentence": "Cześć, herbata z cytryną jest gorąca.",
+          "why": "Herbata z cytryną — чай з лимоном."
+        }
+      ]
+    },
+    {
+      "title": "Тут чи з собою",
+      "goal": "Сказати, як хочеш отримати замовлення.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Poproszę kawę",
+          "uk": "прошу каву",
+          "say": "попрошє кавє",
+          "exCs": "Cześć, poproszę kawę i bułkę.",
+          "exUk": "Привіт, будь ласка, каву й булку."
+        },
+        {
+          "cs": "Dla mnie herbatę",
+          "uk": "мені чай",
+          "say": "дла мнє хербатє",
+          "exCs": "Cześć, dla mnie herbatę, dla ciebie kawę.",
+          "exUk": "Привіт, мені чай, тобі каву."
+        },
+        {
+          "cs": "Na miejscu",
+          "uk": "тут",
+          "say": "на мєйсцу",
+          "exCs": "Cześć, jem tutaj, na miejscu.",
+          "exUk": "Привіт, я їм тут, на місці."
+        },
+        {
+          "cs": "Na wynos",
+          "uk": "з собою",
+          "say": "на винос",
+          "exCs": "Cześć, kawa jest na wynos.",
+          "exUk": "Привіт, кава з собою."
+        },
+        {
+          "cs": "Z cukrem",
+          "uk": "з цукром",
+          "say": "з цукрем",
+          "exCs": "Cześć, kawa jest z cukrem.",
+          "exUk": "Привіт, кава з цукром."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «прошу каву»?",
+          "right": "Poproszę kawę i bułkę.",
+          "wrong": [
+            "Dla mnie herbatę, dla ciebie kawę.",
+            "Jem tutaj, na miejscu."
+          ],
+          "why": "Poproszę kawę — прошу каву."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля каси.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, jem tutaj, na miejscu."
+            ]
+          ],
+          "right": "Ти кажеш: «тут».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Na miejscu — тут."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «цукром» без діакритики.",
+          "sentence": "Cześć, kawa jest na ___.",
+          "answers": [
+            "wynos"
+          ],
+          "hint": "П’ять літер, починається на w.",
+          "why": "Na wynos — з собою."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "З цукром.",
+          "sentence": "Cześć, kawa jest [z cukrem|dla mnie herbatę].",
+          "why": "Z cukrem — з цукром."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "З цукром.",
+          "right": "Cześć, kawa jest z cukrem.",
+          "wrong": [
+            "Cześć, cukrem z jest kawa.",
+            "kawa jest z cukrem, cześć."
+          ],
+          "why": "Z cukrem — з цукром."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мені чай, тобі каву». Почни зі слова «Cześć».",
+          "sentence": "Cześć, dla mnie herbatę, dla ciebie kawę.",
+          "why": "Dla mnie herbatę — мені чай."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "прошу каву",
+              "Poproszę kawę"
+            ],
+            [
+              "мені чай",
+              "Dla mnie herbatę"
+            ],
+            [
+              "тут",
+              "Na miejscu"
+            ],
+            [
+              "з собою",
+              "Na wynos"
+            ],
+            [
+              "з цукром",
+              "Z cukrem"
+            ]
+          ],
+          "why": "Це про Тут чи з собою."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dla mnie herbatę. Na miejscu. Pada deszcz dzisiaj.",
+          "statement": "Це про Тут чи з собою.",
+          "answer": true,
+          "why": "Na miejscu — тут."
+        }
+      ]
+    },
+    {
+      "title": "Що вам подати",
+      "goal": "Відповісти на питання офіціанта.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Poproszę kawę",
+        "Proszę"
+      ],
+      "words": [
+        {
+          "cs": "Co podać",
+          "uk": "що подати",
+          "say": "цо подачь",
+          "exCs": "Cześć, co podać, proszę pana?",
+          "exUk": "Привіт, що подати, пане?"
+        },
+        {
+          "cs": "Coś do picia",
+          "uk": "щось випити",
+          "say": "цошь до пічя",
+          "exCs": "Cześć, coś do picia?",
+          "exUk": "Привіт, щось випити?"
+        },
+        {
+          "cs": "Coś słodkiego",
+          "uk": "щось солодке",
+          "say": "цошь свотькєго",
+          "exCs": "Cześć, chcę coś słodkiego.",
+          "exUk": "Привіт, я хочу щось солодке."
+        },
+        {
+          "cs": "Bez cukru",
+          "uk": "без цукру",
+          "say": "без цукру",
+          "exCs": "Cześć, poproszę kawę bez cukru.",
+          "exUk": "Привіт, будь ласка, каву без цукру."
+        },
+        {
+          "cs": "Dla dwóch osób",
+          "uk": "для двох осіб",
+          "say": "дла двух осуб",
+          "exCs": "Cześć, stolik dla dwóch osób.",
+          "exUk": "Привіт, столик для двох осіб."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «що подати»?",
+          "right": "Co podać, proszę pana?",
+          "wrong": [
+            "Coś do picia?",
+            "Chcę coś słodkiego."
+          ],
+          "why": "Co podać — що подати."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «цукру» без діакритики.",
+          "sentence": "Cześć, poproszę kawę bez ___.",
+          "answers": [
+            "cukru"
+          ],
+          "hint": "П’ять літер, починається на c.",
+          "why": "Bez cukru — без цукру."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Для двох осіб.",
+          "sentence": "Cześć, stolik [dla dwóch osób|coś do picia].",
+          "why": "Dla dwóch osób — для двох осіб."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Для двох осіб.",
+          "right": "Cześć, stolik dla dwóch osób.",
+          "wrong": [
+            "Cześć, osób dwóch dla stolik.",
+            "stolik dla dwóch osób, cześć."
+          ],
+          "why": "Dla dwóch osób — для двох осіб."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, щось випити?». Почни зі слова «Cześć».",
+          "sentence": "Cześć, coś do picia?",
+          "why": "Coś do picia — щось випити."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "що подати",
+              "Co podać"
+            ],
+            [
+              "щось випити",
+              "Coś do picia"
+            ],
+            [
+              "щось солодке",
+              "Coś słodkiego"
+            ],
+            [
+              "без цукру",
+              "Bez cukru"
+            ],
+            [
+              "для двох осіб",
+              "Dla dwóch osób"
+            ]
+          ],
+          "why": "Це про Що вам подати."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Coś do picia. Coś słodkiego. Pada deszcz dzisiaj.",
+          "statement": "Це про Що вам подати.",
+          "answer": true,
+          "why": "Coś słodkiego — щось солодке."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Столик.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, chcę coś słodkiego."
+            ]
+          ],
+          "right": "Ти кажеш: «щось солодке».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Coś słodkiego — щось солодке."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Пекарня й кафе",
+      "goal": "Поговорити на тему «Пекарня й кафе».",
+      "repeat": [
+        "Świeży chleb",
+        "Poproszę kawę",
+        "Dla mnie herbatę",
+        "Na miejscu",
+        "Na wynos",
+        "Z cukrem",
+        "Co podać",
+        "Coś do picia"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, co podać?",
+            "Ty: Poproszę kawę na wynos.",
+            "Kolega: Z cukrem czy bez cukru?",
+            "Ty: Bez cukru, dziękuję.",
+            "Kolega: Proszę, dobrego dnia."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, kawa na miejscu czy na wynos?"
+            ],
+            [
+              "Ty",
+              "Cześć, dla mnie herbatę, dla ciebie kawę."
+            ]
+          ],
+          "right": "Ти кажеш: «мені чай».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Dla mnie herbatę — мені чай."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я їм тут, на місці». Почни зі слова «Cześć».",
+          "sentence": "Cześć, jem tutaj, na miejscu.",
+          "why": "Na miejscu — тут."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти п’єш каву в кафе й залишаєшся там",
+              "Poproszę kawę"
+            ],
+            [
+              "Ти береш каву з собою",
+              "Co podać"
+            ],
+            [
+              "Ти не любиш цукор",
+              "Coś do picia"
+            ],
+            [
+              "Тебе питають, що подати",
+              "Coś słodkiego"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Щось солодке.",
+          "right": "Cześć, chcę coś słodkiego.",
+          "wrong": [
+            "Cześć, słodkiego coś chcę.",
+            "chcę coś słodkiego, cześć."
+          ],
+          "why": "Coś słodkiego — щось солодке."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dla mnie herbatę. Coś słodkiego. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Coś słodkiego — щось солодке."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «що подати»?",
+          "right": "Co podać",
+          "wrong": [
+            "Poproszę kawę",
+            "Świeży chleb"
+          ],
+          "why": "Co podać — що подати."
+        }
+      ]
+    },
+    {
+      "title": "Десерти",
+      "goal": "Вибрати десерт.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Za darmo"
+      ],
+      "words": [
+        {
+          "cs": "Ciasto czekoladowe",
+          "uk": "шоколадний торт",
+          "say": "чясто чеколадове",
+          "exCs": "Cześć, ciasto czekoladowe jest pyszne.",
+          "exUk": "Привіт, шоколадний торт смачний."
+        },
+        {
+          "cs": "Sernik",
+          "uk": "сирник",
+          "say": "сєрнік",
+          "exCs": "Cześć, poproszę sernik, dziękuję.",
+          "exUk": "Привіт, будь ласка, сирник, дякую."
+        },
+        {
+          "cs": "Lody waniliowe",
+          "uk": "ванільне морозиво",
+          "say": "лоди ванільове",
+          "exCs": "Cześć, lody waniliowe są zimne.",
+          "exUk": "Привіт, ванільне морозиво холодне."
+        },
+        {
+          "cs": "Szarlotka",
+          "uk": "яблучний пиріг",
+          "say": "шарлотка",
+          "exCs": "Cześć, szarlotka jest ciepła, spróbuj.",
+          "exUk": "Привіт, яблучний пиріг теплий, спробуй."
+        },
+        {
+          "cs": "Małe ciastko",
+          "uk": "маленьке печиво",
+          "say": "мале частко",
+          "exCs": "Cześć, małe ciastko jest za darmo.",
+          "exUk": "Привіт, маленьке печиво безкоштовне."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «шоколадний торт»?",
+          "right": "Ciasto czekoladowe jest pyszne.",
+          "wrong": [
+            "Poproszę sernik, dziękuję.",
+            "Lody waniliowe są zimne."
+          ],
+          "why": "Ciasto czekoladowe — шоколадний торт."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Маленьке печиво.",
+          "sentence": "Cześć, [małe ciastko|sernik] jest za darmo.",
+          "why": "Małe ciastko — маленьке печиво."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Маленьке печиво.",
+          "right": "Cześć, małe ciastko jest za darmo.",
+          "wrong": [
+            "Cześć, darmo za jest ciastko małe.",
+            "małe ciastko jest za darmo, cześć."
+          ],
+          "why": "Małe ciastko — маленьке печиво."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка, сирник, дякую». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę sernik, dziękuję.",
+          "why": "Sernik — сирник."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "шоколадний торт",
+              "Ciasto czekoladowe"
+            ],
+            [
+              "сирник",
+              "Sernik"
+            ],
+            [
+              "ванільне морозиво",
+              "Lody waniliowe"
+            ],
+            [
+              "яблучний пиріг",
+              "Szarlotka"
+            ],
+            [
+              "маленьке печиво",
+              "Małe ciastko"
+            ]
+          ],
+          "why": "Це про Десерти."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Sernik. Lody waniliowe. Pada deszcz dzisiaj.",
+          "statement": "Це про Десерти.",
+          "answer": true,
+          "why": "Lody waniliowe — ванільне морозиво."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вітрина.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, lody waniliowe są zimne."
+            ]
+          ],
+          "right": "Ти кажеш: «ванільне морозиво».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Lody waniliowe — ванільне морозиво."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «сирник» без діакритики.",
+          "sentence": "Cześć, szarlotka jest ciepła, ___.",
+          "answers": [
+            "sprobuj"
+          ],
+          "hint": "Сім літер, починається на s.",
+          "why": "Szarlotka — яблучний пиріг."
+        }
+      ]
+    },
+    {
+      "title": "Столик і рахунок",
+      "goal": "Знайти столик і заплатити.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Wolny stolik",
+          "uk": "вільний столик",
+          "say": "вольни столік",
+          "exCs": "Cześć, tam jest wolny stolik.",
+          "exUk": "Привіт, там вільний столик."
+        },
+        {
+          "cs": "Stolik dla dwóch",
+          "uk": "столик на двох",
+          "say": "столік дла двух",
+          "exCs": "Cześć, poproszę stolik dla dwóch.",
+          "exUk": "Привіт, будь ласка, столик на двох."
+        },
+        {
+          "cs": "Poproszę rachunek",
+          "uk": "прошу рахунок",
+          "say": "попрошє рахунек",
+          "exCs": "Cześć, poproszę rachunek.",
+          "exUk": "Привіт, прошу рахунок."
+        },
+        {
+          "cs": "Zostaw resztę",
+          "uk": "залиш решту",
+          "say": "зоставф решту",
+          "exCs": "Cześć, dziękuję, zostaw resztę.",
+          "exUk": "Привіт, дякую, залиш решту."
+        },
+        {
+          "cs": "Jest wi-fi",
+          "uk": "є вайфай",
+          "say": "єст вайфай",
+          "exCs": "Cześć, w kawiarni jest wi-fi.",
+          "exUk": "Привіт, у кав’ярні є вайфай."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «вільний столик»?",
+          "right": "Tam jest wolny stolik.",
+          "wrong": [
+            "Poproszę stolik dla dwóch.",
+            "Poproszę rachunek."
+          ],
+          "why": "Wolny stolik — вільний столик."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Є вайфай.",
+          "right": "Cześć, w kawiarni jest wi-fi.",
+          "wrong": [
+            "Cześć, wi-fi jest kawiarni w.",
+            "w kawiarni jest wi-fi, cześć."
+          ],
+          "why": "Jest wi-fi — є вайфай."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка, столик на двох». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę stolik dla dwóch.",
+          "why": "Stolik dla dwóch — столик на двох."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вільний столик",
+              "Wolny stolik"
+            ],
+            [
+              "столик на двох",
+              "Stolik dla dwóch"
+            ],
+            [
+              "прошу рахунок",
+              "Poproszę rachunek"
+            ],
+            [
+              "залиш решту",
+              "Zostaw resztę"
+            ],
+            [
+              "є вайфай",
+              "Jest wi-fi"
+            ]
+          ],
+          "why": "Це про Столик і рахунок."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Stolik dla dwóch. Poproszę rachunek. Pada deszcz dzisiaj.",
+          "statement": "Це про Столик і рахунок.",
+          "answer": true,
+          "why": "Poproszę rachunek — прошу рахунок."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Столик.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, poproszę rachunek."
+            ]
+          ],
+          "right": "Ти кажеш: «прошу рахунок».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Poproszę rachunek — прошу рахунок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «решту» без діакритики.",
+          "sentence": "Cześć, dziękuję, zostaw ___.",
+          "answers": [
+            "reszte"
+          ],
+          "hint": "Шість літер, починається на r.",
+          "why": "Zostaw resztę — залиш решту."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Є вайфай.",
+          "sentence": "Cześć, w kawiarni [jest wi-fi|stolik dla dwóch].",
+          "why": "Jest wi-fi — є вайфай."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Пекарня й кафе",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Świeży chleb",
+        "Bułka z serem",
+        "Poproszę kawę",
+        "Co podać",
+        "Wolny stolik",
+        "Stolik dla dwóch",
+        "Dziesięć minut",
+        "Woda gazowana"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Пекарня й кафе",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, poproszę stolik dla dwóch."
+            ],
+            [
+              "Kolega",
+              "Proszę, tam jest wolny stolik."
+            ],
+            [
+              "Ja",
+              "Poproszę dwie kawy i sernik."
+            ],
+            [
+              "Kolega",
+              "Dobrze, zaraz podaję."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Пекарня й кафе",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Świeży chleb: це Пекарня й кафе."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Jestem w kawiarni. Mają dobry sernik i jest wi-fi. Przyjdź!",
+          "question": "Що пише друг?",
+          "right": "що він у кав’ярні, там смачний сирник і є вайфай",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Świeży chleb — свіжий хліб."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Woda gazowana»?",
+          "right": "газована вода",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Woda gazowana — газована вода."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "свіжий хліб",
+              "Świeży chleb"
+            ],
+            [
+              "булка з сиром",
+              "Bułka z serem"
+            ],
+            [
+              "прошу каву",
+              "Poproszę kawę"
+            ],
+            [
+              "що подати",
+              "Co podać"
+            ]
+          ],
+          "why": "Це фрази на тему «Пекарня й кафе»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Вільний столик.",
+          "right": "Cześć, tam jest wolny stolik.",
+          "wrong": [
+            "Cześć, stolik wolny jest tam.",
+            "tam jest wolny stolik, cześć."
+          ],
+          "why": "Wolny stolik — вільний столик."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Super, będę za dziesięć minut. Poproszę kawę bez cukru.",
+          "question": "Що пишеш ти?",
+          "right": "що прийде за десять хвилин і хоче каву без цукру",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Poproszę kawę — прошу каву."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Świeży chleb. Bułka z serem. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Świeży chleb — свіжий хліб."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Пекарня й кафе",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Stolik dla dwóch",
+        "Poproszę rachunek",
+        "Zostaw resztę",
+        "Jest wi-fi",
+        "Sernik",
+        "Szarlotka",
+        "Wolny stolik"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "столик на двох",
+              "Stolik dla dwóch"
+            ],
+            [
+              "прошу рахунок",
+              "Poproszę rachunek"
+            ],
+            [
+              "залиш решту",
+              "Zostaw resztę"
+            ],
+            [
+              "є вайфай",
+              "Jest wi-fi"
+            ],
+            [
+              "сирник",
+              "Sernik"
+            ]
+          ],
+          "why": "Це фрази на тему «Пекарня й кафе»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, poproszę rachunek.",
+            "Kolega: Proszę. Płaci pan kartą?",
+            "Ty: Tak, dziękuję. Zostaw resztę.",
+            "Kolega: Dziękuję, do zobaczenia."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «прошу рахунок»?",
+          "right": "Poproszę rachunek",
+          "wrong": [
+            "Stolik dla dwóch",
+            "Sernik"
+          ],
+          "why": "Poproszę rachunek — прошу рахунок."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, stolik dla dwóch. Zostaw resztę.",
+          "statement": "Це про Пекарня й кафе.",
+          "answer": true,
+          "why": "Stolik dla dwóch — столик на двох."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Яблучний пиріг.",
+          "right": "Cześć, szarlotka jest ciepła, spróbuj.",
+          "wrong": [
+            "Cześć, spróbuj ciepła, jest szarlotka.",
+            "szarlotka jest ciepła, spróbuj, cześć."
+          ],
+          "why": "Szarlotka — яблучний пиріг."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, poproszę {rachunek}.",
+            "Cześć, kawa jest {gorąca}.",
+            "Cześć, to jest na {wynos}."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка, каву з молоком». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę kawę z mlekiem.",
+          "why": "Wolny stolik — вільний столик."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «рахунок» без діакритики.",
+          "sentence": "Cześć, poproszę ___, dziękuję.",
+          "answers": [
+            "rachunek"
+          ],
+          "hint": "Вісім літер, починається на r.",
+          "why": "Stolik dla dwóch — столик на двох."
+        }
+      ]
+    }
+  ]
+}
