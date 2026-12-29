@@ -666,3 +666,4 @@ dlug
 miesiac
 pieniadze
 platnosc
+odplyw
