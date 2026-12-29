@@ -901,3 +901,7 @@ ppalony
 publicznosc
 pelnia
 ogrodek
+olsnilo
+trzesly
+walilo
+wiecej
