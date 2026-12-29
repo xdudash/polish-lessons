@@ -387,3 +387,6 @@ wedzone
 plaszcza
 wyprac
 przymierzyc
+brazowe
+krotkie
+wiekszy
