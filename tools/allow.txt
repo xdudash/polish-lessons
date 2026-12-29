@@ -434,3 +434,4 @@ usiasc
 godzine
 gory
 pociagu
+dwanascie
