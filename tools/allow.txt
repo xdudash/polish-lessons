@@ -775,3 +775,6 @@ tortow
 ujecia
 widzow
 zobaczyc
+booków
+ksiazce
+ksiazek
