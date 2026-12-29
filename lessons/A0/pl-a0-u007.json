@@ -1,0 +1,1339 @@
+{
+  "id": "pl-a0-u007",
+  "lessons": [
+    {
+      "title": "Відчинено й зачинено",
+      "goal": "Прочитати вивіску на дверях.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Niestety",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Wejście główne",
+          "uk": "головний вхід",
+          "say": "вєйщьце гвувне",
+          "exCs": "Cześć, wejście główne jest po lewej.",
+          "exUk": "Привіт, головний вхід зліва."
+        },
+        {
+          "cs": "Wyjście awaryjne",
+          "uk": "аварійний вихід",
+          "say": "вийщьце аварийне",
+          "exCs": "Cześć, wyjście awaryjne jest tutaj.",
+          "exUk": "Привіт, аварійний вихід тут."
+        },
+        {
+          "cs": "Otwarte",
+          "uk": "відчинено",
+          "say": "отварте",
+          "exCs": "Cześć, na drzwiach jest napis otwarte.",
+          "exUk": "Привіт, на дверях є напис відчинено."
+        },
+        {
+          "cs": "Zamknięte",
+          "uk": "зачинено",
+          "say": "замкнєнте",
+          "exCs": "Cześć, na drzwiach napisano zamknięte.",
+          "exUk": "Привіт, на дверях написано зачинено."
+        },
+        {
+          "cs": "Dzisiaj zamknięte",
+          "uk": "сьогодні зачинено",
+          "say": "джишяй замкнєнте",
+          "exCs": "Cześć, niestety dzisiaj zamknięte, wracam jutro.",
+          "exUk": "Привіт, на жаль сьогодні зачинено, повернуся завтра."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «головний вхід»?",
+          "right": "Wejście główne jest po lewej.",
+          "wrong": [
+            "Wyjście awaryjne jest tutaj.",
+            "Na drzwiach jest napis otwarte."
+          ],
+          "why": "Wejście główne — головний вхід."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "головний вхід",
+              "Wejście główne"
+            ],
+            [
+              "аварійний вихід",
+              "Wyjście awaryjne"
+            ],
+            [
+              "відчинено",
+              "Otwarte"
+            ],
+            [
+              "зачинено",
+              "Zamknięte"
+            ],
+            [
+              "сьогодні зачинено",
+              "Dzisiaj zamknięte"
+            ]
+          ],
+          "why": "Це про Відчинено й зачинено."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Wyjście awaryjne. Otwarte. Pada deszcz dzisiaj.",
+          "statement": "Це про Відчинено й зачинено.",
+          "answer": true,
+          "why": "Otwarte — відчинено."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Двері крамниці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, na drzwiach jest napis otwarte."
+            ]
+          ],
+          "right": "Ти кажеш: «відчинено».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Otwarte — відчинено."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «зачинено» без діакритики.",
+          "sentence": "Cześć, na drzwiach napisano ___.",
+          "answers": [
+            "zamkniete"
+          ],
+          "hint": "Дев’ять літер, починається на z.",
+          "why": "Zamknięte — зачинено."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Сьогодні зачинено.",
+          "sentence": "Cześć, niestety [dzisiaj zamknięte|wyjście awaryjne], wracam jutro.",
+          "why": "Dzisiaj zamknięte — сьогодні зачинено."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Сьогодні зачинено.",
+          "right": "Cześć, niestety dzisiaj zamknięte, wracam jutro.",
+          "wrong": [
+            "Cześć, jutro wracam zamknięte, dzisiaj niestety.",
+            "niestety dzisiaj zamknięte, wracam jutro, cześć."
+          ],
+          "why": "Dzisiaj zamknięte — сьогодні зачинено."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, аварійний вихід тут». Почни зі слова «Cześć».",
+          "sentence": "Cześć, wyjście awaryjne jest tutaj.",
+          "why": "Wyjście awaryjne — аварійний вихід."
+        }
+      ]
+    },
+    {
+      "title": "Штовхати й тягнути",
+      "goal": "Зрозуміти написи на дверях.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Proszę"
+      ],
+      "words": [
+        {
+          "cs": "Pchać drzwi",
+          "uk": "штовхати двері",
+          "say": "пхачь джві",
+          "exCs": "Cześć, pchać drzwi, nie ciągnąć.",
+          "exUk": "Привіт, штовхати двері, не тягнути."
+        },
+        {
+          "cs": "Ciągnąć drzwi",
+          "uk": "тягнути двері",
+          "say": "чьонгнонць джві",
+          "exCs": "Cześć, ciągnąć drzwi, proszę.",
+          "exUk": "Привіт, тягнути двері, будь ласка."
+        },
+        {
+          "cs": "Uważaj na drzwi",
+          "uk": "обережно двері",
+          "say": "уважай на джві",
+          "exCs": "Cześć, uważaj na drzwi, są ciężkie.",
+          "exUk": "Привіт, обережно двері, вони важкі."
+        },
+        {
+          "cs": "Nie wchodzić",
+          "uk": "не входити",
+          "say": "нє входжичь",
+          "exCs": "Cześć, tam jest napis nie wchodzić.",
+          "exUk": "Привіт, там напис не входити."
+        },
+        {
+          "cs": "Wstęp wzbroniony",
+          "uk": "вхід заборонено",
+          "say": "встемп взброньони",
+          "exCs": "Cześć, to jest wstęp wzbroniony.",
+          "exUk": "Привіт, це вхід заборонено."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «штовхати двері»?",
+          "right": "Pchać drzwi, nie ciągnąć.",
+          "wrong": [
+            "Ciągnąć drzwi, proszę.",
+            "Uważaj na drzwi, są ciężkie."
+          ],
+          "why": "Pchać drzwi — штовхати двері."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ciągnąć drzwi. Uważaj na drzwi. Pada deszcz dzisiaj.",
+          "statement": "Це про Штовхати й тягнути.",
+          "answer": true,
+          "why": "Uważaj na drzwi — обережно двері."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Двері.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, uważaj na drzwi, są ciężkie."
+            ]
+          ],
+          "right": "Ти кажеш: «обережно двері».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Uważaj na drzwi — обережно двері."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «входити» без діакритики.",
+          "sentence": "Cześć, tam jest napis nie ___.",
+          "answers": [
+            "wchodzic"
+          ],
+          "hint": "Вісім літер, починається на w.",
+          "why": "Nie wchodzić — не входити."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Вхід заборонено.",
+          "sentence": "Cześć, to jest [wstęp wzbroniony|ciągnąć drzwi].",
+          "why": "Wstęp wzbroniony — вхід заборонено."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Вхід заборонено.",
+          "right": "Cześć, to jest wstęp wzbroniony.",
+          "wrong": [
+            "Cześć, wzbroniony wstęp jest to.",
+            "to jest wstęp wzbroniony, cześć."
+          ],
+          "why": "Wstęp wzbroniony — вхід заборонено."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, тягнути двері, будь ласка». Почни зі слова «Cześć».",
+          "sentence": "Cześć, ciągnąć drzwi, proszę.",
+          "why": "Ciągnąć drzwi — тягнути двері."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "штовхати двері",
+              "Pchać drzwi"
+            ],
+            [
+              "тягнути двері",
+              "Ciągnąć drzwi"
+            ],
+            [
+              "обережно двері",
+              "Uważaj na drzwi"
+            ],
+            [
+              "не входити",
+              "Nie wchodzić"
+            ],
+            [
+              "вхід заборонено",
+              "Wstęp wzbroniony"
+            ]
+          ],
+          "why": "Це про Штовхати й тягнути."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Вивіски на дверях",
+      "goal": "Повторити: Вивіски на дверях.",
+      "repeat": [
+        "Wejście główne",
+        "Wyjście awaryjne",
+        "Otwarte",
+        "Zamknięte",
+        "Dzisiaj zamknięte",
+        "Pchać drzwi",
+        "Ciągnąć drzwi",
+        "Uważaj na drzwi"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "головний вхід",
+              "Wejście główne"
+            ],
+            [
+              "аварійний вихід",
+              "Wyjście awaryjne"
+            ],
+            [
+              "відчинено",
+              "Otwarte"
+            ],
+            [
+              "штовхати двері",
+              "Pchać drzwi"
+            ],
+            [
+              "тягнути двері",
+              "Ciągnąć drzwi"
+            ]
+          ],
+          "why": "Це про Вивіски на дверях."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, tutaj jest otwarte?",
+            "Kolega: Nie, dzisiaj zamknięte.",
+            "Ty: Dziękuję, jutro wracam.",
+            "Kolega: Jasne, nie szkodzi."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «обережно двері»?",
+          "right": "Uważaj na drzwi",
+          "wrong": [
+            "Wyjście awaryjne",
+            "Wstęp wzbroniony"
+          ],
+          "why": "Uważaj na drzwi — обережно двері."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Wejście główne. Wyjście awaryjne. Pada deszcz dzisiaj.",
+          "statement": "Це про Вивіски на дверях.",
+          "answer": true,
+          "why": "Wyjście awaryjne — аварійний вихід."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Головний вхід.",
+          "sentence": "Cześć, [wejście główne|pchać drzwi].",
+          "why": "Wejście główne — головний вхід."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «зачинено» без діакритики.",
+          "sentence": "Cześć, sklep jest ___ w niedzielę.",
+          "answers": [
+            "zamkniety"
+          ],
+          "hint": "Дев’ять літер, починається на z.",
+          "why": "Wejście główne — головний вхід."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Головний вхід.",
+          "right": "Cześć, wejście główne jest po lewej.",
+          "wrong": [
+            "Cześć, lewej po jest główne wejście.",
+            "wejście główne jest po lewej, cześć."
+          ],
+          "why": "Wejście główne — головний вхід."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, обережно двері, вони важкі». Почни зі слова «Cześć».",
+          "sentence": "Cześć, uważaj na drzwi, są ciężkie.",
+          "why": "Uważaj na drzwi — обережно двері."
+        }
+      ]
+    },
+    {
+      "title": "Туалет",
+      "goal": "Знайти потрібний туалет.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Niestety",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Toaleta damska",
+          "uk": "жіночий туалет",
+          "say": "тоалета дамска",
+          "exCs": "Cześć, toaleta damska jest tam.",
+          "exUk": "Привіт, жіночий туалет там."
+        },
+        {
+          "cs": "Toaleta męska",
+          "uk": "чоловічий туалет",
+          "say": "тоалета менска",
+          "exCs": "Cześć, toaleta męska jest tutaj.",
+          "exUk": "Привіт, чоловічий туалет тут."
+        },
+        {
+          "cs": "Wolne",
+          "uk": "вільно",
+          "say": "вольне",
+          "exCs": "Cześć, tutaj jest wolne, wejdź.",
+          "exUk": "Привіт, тут вільно, заходь."
+        },
+        {
+          "cs": "Zajęte",
+          "uk": "зайнято",
+          "say": "заєнте",
+          "exCs": "Cześć, niestety tutaj jest zajęte.",
+          "exUk": "Привіт, на жаль, тут зайнято."
+        },
+        {
+          "cs": "Płatna toaleta",
+          "uk": "платний туалет",
+          "say": "пвотна тоалета",
+          "exCs": "Cześć, to jest płatna toaleta.",
+          "exUk": "Привіт, це платний туалет."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «жіночий туалет»?",
+          "right": "Toaleta damska jest tam.",
+          "wrong": [
+            "Toaleta męska jest tutaj.",
+            "Tutaj jest wolne, wejdź."
+          ],
+          "why": "Toaleta damska — жіночий туалет."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Кафе.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, tutaj jest wolne, wejdź."
+            ]
+          ],
+          "right": "Ти кажеш: «вільно».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Wolne — вільно."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вільно» без діакритики.",
+          "sentence": "Cześć, niestety tutaj jest ___.",
+          "answers": [
+            "zajete"
+          ],
+          "hint": "Шість літер, починається на z.",
+          "why": "Zajęte — зайнято."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Платний туалет.",
+          "sentence": "Cześć, to jest [płatna toaleta|toaleta męska].",
+          "why": "Płatna toaleta — платний туалет."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Платний туалет.",
+          "right": "Cześć, to jest płatna toaleta.",
+          "wrong": [
+            "Cześć, toaleta płatna jest to.",
+            "to jest płatna toaleta, cześć."
+          ],
+          "why": "Płatna toaleta — платний туалет."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, чоловічий туалет тут». Почни зі слова «Cześć».",
+          "sentence": "Cześć, toaleta męska jest tutaj.",
+          "why": "Toaleta męska — чоловічий туалет."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "жіночий туалет",
+              "Toaleta damska"
+            ],
+            [
+              "чоловічий туалет",
+              "Toaleta męska"
+            ],
+            [
+              "вільно",
+              "Wolne"
+            ],
+            [
+              "зайнято",
+              "Zajęte"
+            ],
+            [
+              "платний туалет",
+              "Płatna toaleta"
+            ]
+          ],
+          "why": "Це про Туалет."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Toaleta męska. Wolne. Pada deszcz dzisiaj.",
+          "statement": "Це про Туалет.",
+          "answer": true,
+          "why": "Wolne — вільно."
+        }
+      ]
+    },
+    {
+      "title": "У магазині",
+      "goal": "Знайти касу, інформацію й знижки.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Kasa numer dwa",
+          "uk": "каса номер два",
+          "say": "каса нумер два",
+          "exCs": "Cześć, kasa numer dwa jest wolna.",
+          "exUk": "Привіт, каса номер два вільна."
+        },
+        {
+          "cs": "Punkt informacji",
+          "uk": "пункт інформації",
+          "say": "пункт інформацьї",
+          "exCs": "Cześć, punkt informacji jest tam.",
+          "exUk": "Привіт, пункт інформації там."
+        },
+        {
+          "cs": "Wielka wyprzedaż",
+          "uk": "великий розпродаж",
+          "say": "вєлька випшедаш",
+          "exCs": "Cześć, dzisiaj jest wielka wyprzedaż.",
+          "exUk": "Привіт, сьогодні великий розпродаж."
+        },
+        {
+          "cs": "Nowa promocja",
+          "uk": "нова акція",
+          "say": "нова промоцья",
+          "exCs": "Cześć, w sklepie jest nowa promocja.",
+          "exUk": "Привіт, у магазині нова акція."
+        },
+        {
+          "cs": "Przymierzalnia",
+          "uk": "примірочна",
+          "say": "пшимєжальня",
+          "exCs": "Cześć, przymierzalnia jest wolna.",
+          "exUk": "Привіт, примірочна вільна."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «каса номер два»?",
+          "right": "Kasa numer dwa jest wolna.",
+          "wrong": [
+            "Punkt informacji jest tam.",
+            "Dzisiaj jest wielka wyprzedaż."
+          ],
+          "why": "Kasa numer dwa — каса номер два."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «знижка» без діакритики.",
+          "sentence": "Cześć, w sklepie jest nowa ___.",
+          "answers": [
+            "promocja"
+          ],
+          "hint": "Вісім літер, починається на p.",
+          "why": "Nowa promocja — нова акція."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Примірочна.",
+          "sentence": "Cześć, [przymierzalnia|punkt informacji] jest wolna.",
+          "why": "Przymierzalnia — примірочна."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Примірочна.",
+          "right": "Cześć, przymierzalnia jest wolna.",
+          "wrong": [
+            "Cześć, wolna jest przymierzalnia.",
+            "przymierzalnia jest wolna, cześć."
+          ],
+          "why": "Przymierzalnia — примірочна."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, пункт інформації там». Почни зі слова «Cześć».",
+          "sentence": "Cześć, punkt informacji jest tam.",
+          "why": "Punkt informacji — пункт інформації."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "каса номер два",
+              "Kasa numer dwa"
+            ],
+            [
+              "пункт інформації",
+              "Punkt informacji"
+            ],
+            [
+              "великий розпродаж",
+              "Wielka wyprzedaż"
+            ],
+            [
+              "нова акція",
+              "Nowa promocja"
+            ],
+            [
+              "примірочна",
+              "Przymierzalnia"
+            ]
+          ],
+          "why": "Це про У магазині."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Punkt informacji. Wielka wyprzedaż. Pada deszcz dzisiaj.",
+          "statement": "Це про У магазині.",
+          "answer": true,
+          "why": "Wielka wyprzedaż — великий розпродаж."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Торговий центр.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, dzisiaj jest wielka wyprzedaż."
+            ]
+          ],
+          "right": "Ти кажеш: «великий розпродаж».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Wielka wyprzedaż — великий розпродаж."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Вивіски на дверях",
+      "goal": "Поговорити на тему «Вивіски на дверях».",
+      "repeat": [
+        "Wejście główne",
+        "Toaleta damska",
+        "Toaleta męska",
+        "Wolne",
+        "Zajęte",
+        "Kasa numer dwa",
+        "Punkt informacji",
+        "Wielka wyprzedaż"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, gdzie jest toaleta?",
+            "Ty: Toaleta damska jest tam, męska tutaj.",
+            "Kolega: Zajęte. Poczekam chwilę.",
+            "Ty: Spokojnie, zaraz będzie wolne.",
+            "Kolega: Dzięki."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, gdzie jest toaleta damska?"
+            ],
+            [
+              "Ty",
+              "Cześć, toaleta męska jest tutaj."
+            ]
+          ],
+          "right": "Ти кажеш: «чоловічий туалет».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Toaleta męska — чоловічий туалет."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, тут вільно, заходь». Почни зі слова «Cześć».",
+          "sentence": "Cześć, tutaj jest wolne, wejdź.",
+          "why": "Wolne — вільно."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Хтось питає, де кав’ярня в торговому центрі",
+              "Toaleta damska"
+            ],
+            [
+              "Ти шукаєш потрібну касу",
+              "Kasa numer dwa"
+            ],
+            [
+              "Двері важкі, а на них напис",
+              "Punkt informacji"
+            ],
+            [
+              "Напис про магазин, де зараз ніхто не працює",
+              "Wielka wyprzedaż"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Великий розпродаж.",
+          "right": "Cześć, dzisiaj jest wielka wyprzedaż.",
+          "wrong": [
+            "Cześć, wyprzedaż wielka jest dzisiaj.",
+            "dzisiaj jest wielka wyprzedaż, cześć."
+          ],
+          "why": "Wielka wyprzedaż — великий розпродаж."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Toaleta męska. Wielka wyprzedaż. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Wielka wyprzedaż — великий розпродаж."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «каса номер два»?",
+          "right": "Kasa numer dwa",
+          "wrong": [
+            "Toaleta damska",
+            "Wejście główne"
+          ],
+          "why": "Kasa numer dwa — каса номер два."
+        }
+      ]
+    },
+    {
+      "title": "Поверхи й паркінг",
+      "goal": "Орієнтуватися за вивісками.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Parking dla klientów",
+          "uk": "паркінг для клієнтів",
+          "say": "паркінг дла клєнтув",
+          "exCs": "Cześć, parking dla klientów jest za domem.",
+          "exUk": "Привіт, паркінг для клієнтів за будинком."
+        },
+        {
+          "cs": "Winda nie działa",
+          "uk": "ліфт не працює",
+          "say": "вінда нє джяла",
+          "exCs": "Cześć, winda nie działa, idź schodami.",
+          "exUk": "Привіт, ліфт не працює, іди сходами."
+        },
+        {
+          "cs": "Schody ruchome",
+          "uk": "ескалатор",
+          "say": "сходи рухоме",
+          "exCs": "Cześć, schody ruchome są po prawej.",
+          "exUk": "Привіт, ескалатор праворуч."
+        },
+        {
+          "cs": "Pierwsze piętro",
+          "uk": "другий поверх",
+          "say": "пєршє пєнтро",
+          "exCs": "Cześć, idź na pierwsze piętro, tam jest kawiarnia.",
+          "exUk": "Привіт, іди на другий поверх, там кав’ярня."
+        },
+        {
+          "cs": "Na parterze",
+          "uk": "на першому поверсі",
+          "say": "на партежє",
+          "exCs": "Cześć, sklep jest na parterze.",
+          "exUk": "Привіт, магазин на першому поверсі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «паркінг для клієнтів»?",
+          "right": "Parking dla klientów jest za domem.",
+          "wrong": [
+            "Winda nie działa, idź schodami.",
+            "Schody ruchome są po prawej."
+          ],
+          "why": "Parking dla klientów — паркінг для клієнтів."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "На першому поверсі.",
+          "sentence": "Cześć, sklep jest [na parterze|winda nie działa].",
+          "why": "Na parterze — на першому поверсі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "На першому поверсі.",
+          "right": "Cześć, sklep jest na parterze.",
+          "wrong": [
+            "Cześć, parterze na jest sklep.",
+            "sklep jest na parterze, cześć."
+          ],
+          "why": "Na parterze — на першому поверсі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, ліфт не працює, іди сходами». Почни зі слова «Cześć».",
+          "sentence": "Cześć, winda nie działa, idź schodami.",
+          "why": "Winda nie działa — ліфт не працює."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "паркінг для клієнтів",
+              "Parking dla klientów"
+            ],
+            [
+              "ліфт не працює",
+              "Winda nie działa"
+            ],
+            [
+              "ескалатор",
+              "Schody ruchome"
+            ],
+            [
+              "другий поверх",
+              "Pierwsze piętro"
+            ],
+            [
+              "на першому поверсі",
+              "Na parterze"
+            ]
+          ],
+          "why": "Це про Поверхи й паркінг."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Winda nie działa. Schody ruchome. Pada deszcz dzisiaj.",
+          "statement": "Це про Поверхи й паркінг.",
+          "answer": true,
+          "why": "Schody ruchome — ескалатор."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Торговий центр.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, schody ruchome są po prawej."
+            ]
+          ],
+          "right": "Ти кажеш: «ескалатор».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Schody ruchome — ескалатор."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «поверх» без діакритики.",
+          "sentence": "Cześć, idź na pierwsze piętro, tam jest ___.",
+          "answers": [
+            "kawiarnia"
+          ],
+          "hint": "Дев’ять літер, починається на k.",
+          "why": "Pierwsze piętro — другий поверх."
+        }
+      ]
+    },
+    {
+      "title": "Години роботи",
+      "goal": "Прочитати, коли працює місце.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Poczekaj",
+        "Wejdź"
+      ],
+      "words": [
+        {
+          "cs": "Czynne codziennie",
+          "uk": "працює щодня",
+          "say": "чинне цодзєнньє",
+          "exCs": "Cześć, na drzwiach jest napis czynne codziennie.",
+          "exUk": "Привіт, магазин працює щодня."
+        },
+        {
+          "cs": "Nieczynne w niedzielę",
+          "uk": "не працює в неділю",
+          "say": "нєчинне в нєджєлє",
+          "exCs": "Cześć, nieczynne w niedzielę, wracam w poniedziałek.",
+          "exUk": "Привіт, не працює в неділю, повернуся в понеділок."
+        },
+        {
+          "cs": "Przerwa obiadowa",
+          "uk": "обідня перерва",
+          "say": "пшерва обядова",
+          "exCs": "Cześć, jest przerwa obiadowa, poczekaj.",
+          "exUk": "Привіт, у них обідня перерва, почекай."
+        },
+        {
+          "cs": "Zaraz otwieramy",
+          "uk": "зараз відчиняємо",
+          "say": "зараз отвєрами",
+          "exCs": "Cześć, wejdź, zaraz otwieramy.",
+          "exUk": "Привіт, заходь, зараз відчиняємо."
+        },
+        {
+          "cs": "Zamykamy wcześniej",
+          "uk": "зачиняємо раніше",
+          "say": "замиками вчєшнєй",
+          "exCs": "Cześć, dzisiaj zamykamy wcześniej.",
+          "exUk": "Привіт, сьогодні зачиняємо раніше."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «працює щодня»?",
+          "right": "Na drzwiach jest napis czynne codziennie.",
+          "wrong": [
+            "Nieczynne w niedzielę, wracam w poniedziałek.",
+            "Jest przerwa obiadowa, poczekaj."
+          ],
+          "why": "Czynne codziennie — працює щодня."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Зачиняємо раніше.",
+          "right": "Cześć, dzisiaj zamykamy wcześniej.",
+          "wrong": [
+            "Cześć, wcześniej zamykamy dzisiaj.",
+            "dzisiaj zamykamy wcześniej, cześć."
+          ],
+          "why": "Zamykamy wcześniej — зачиняємо раніше."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, не працює в неділю, повернуся в понеділок». Почни зі слова «Cześć».",
+          "sentence": "Cześć, nieczynne w niedzielę, wracam w poniedziałek.",
+          "why": "Nieczynne w niedzielę — не працює в неділю."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "працює щодня",
+              "Czynne codziennie"
+            ],
+            [
+              "не працює в неділю",
+              "Nieczynne w niedzielę"
+            ],
+            [
+              "обідня перерва",
+              "Przerwa obiadowa"
+            ],
+            [
+              "зараз відчиняємо",
+              "Zaraz otwieramy"
+            ],
+            [
+              "зачиняємо раніше",
+              "Zamykamy wcześniej"
+            ]
+          ],
+          "why": "Це про Години роботи."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nieczynne w niedzielę. Przerwa obiadowa. Pada deszcz dzisiaj.",
+          "statement": "Це про Години роботи.",
+          "answer": true,
+          "why": "Przerwa obiadowa — обідня перерва."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Двері.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, jest przerwa obiadowa, poczekaj."
+            ]
+          ],
+          "right": "Ти кажеш: «обідня перерва».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Przerwa obiadowa — обідня перерва."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «відчиняємо» без діакритики.",
+          "sentence": "Cześć, wejdź, zaraz ___.",
+          "answers": [
+            "otwieramy"
+          ],
+          "hint": "Дев’ять літер, починається на o.",
+          "why": "Zaraz otwieramy — зараз відчиняємо."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Зачиняємо раніше.",
+          "sentence": "Cześć, dzisiaj [zamykamy wcześniej|nieczynne w niedzielę].",
+          "why": "Zamykamy wcześniej — зачиняємо раніше."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Вивіски на дверях",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Wejście główne",
+        "Wyjście awaryjne",
+        "Toaleta damska",
+        "Kasa numer dwa",
+        "Czynne codziennie",
+        "Zaraz otwieramy"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Вивіски на дверях",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, czy jest otwarte?"
+            ],
+            [
+              "Kolega",
+              "Zamknięte, zaraz otwieramy."
+            ],
+            [
+              "Ja",
+              "Dobrze, poczekam przy wejściu."
+            ],
+            [
+              "Kolega",
+              "Kasa numer dwa będzie wolna."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Вивіски на дверях",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Wejście główne: це Вивіски на дверях."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Sklep jest zamknięty do jutra. Jest przerwa. Wracam za dziesięć minut.",
+          "question": "Що пише друг?",
+          "right": "що магазин зачинено й вона повернеться за десять хвилин",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Wejście główne — головний вхід."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Wstęp wzbroniony»?",
+          "right": "вхід заборонено",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Wstęp wzbroniony — вхід заборонено."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "головний вхід",
+              "Wejście główne"
+            ],
+            [
+              "аварійний вихід",
+              "Wyjście awaryjne"
+            ],
+            [
+              "жіночий туалет",
+              "Toaleta damska"
+            ],
+            [
+              "каса номер два",
+              "Kasa numer dwa"
+            ]
+          ],
+          "why": "Це фрази на тему «Вивіски на дверях»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Працює щодня.",
+          "right": "Cześć, na drzwiach jest napis czynne codziennie.",
+          "wrong": [
+            "Cześć, codziennie czynne napis jest drzwiach na.",
+            "na drzwiach jest napis czynne codziennie, cześć."
+          ],
+          "why": "Czynne codziennie — працює щодня."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Super, poczekam. Gdzie jest toaleta?",
+          "question": "Що пишеш ти?",
+          "right": "що почекає й питає про туалет",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Toaleta damska — жіночий туалет."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Wejście główne. Wyjście awaryjne. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Wejście główne — головний вхід."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Вивіски на дверях",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Nieczynne w niedzielę",
+        "Przerwa obiadowa",
+        "Zaraz otwieramy",
+        "Zamykamy wcześniej",
+        "Winda nie działa",
+        "Pierwsze piętro",
+        "Czynne codziennie"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "не працює в неділю",
+              "Nieczynne w niedzielę"
+            ],
+            [
+              "обідня перерва",
+              "Przerwa obiadowa"
+            ],
+            [
+              "зараз відчиняємо",
+              "Zaraz otwieramy"
+            ],
+            [
+              "зачиняємо раніше",
+              "Zamykamy wcześniej"
+            ],
+            [
+              "ліфт не працює",
+              "Winda nie działa"
+            ]
+          ],
+          "why": "Це фрази на тему «Вивіски на дверях»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, czy jest czynne w niedzielę?",
+            "Kolega: Nie, nieczynne w niedzielę.",
+            "Ty: A w poniedziałek?",
+            "Kolega: Czynne codziennie od poniedziałku."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «обідня перерва»?",
+          "right": "Przerwa obiadowa",
+          "wrong": [
+            "Nieczynne w niedzielę",
+            "Winda nie działa"
+          ],
+          "why": "Przerwa obiadowa — обідня перерва."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, nieczynne w niedzielę. Zaraz otwieramy.",
+          "statement": "Це про Вивіски на дверях.",
+          "answer": true,
+          "why": "Nieczynne w niedzielę — не працює в неділю."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Другий поверх.",
+          "right": "Cześć, idź na pierwsze piętro, tam jest kawiarnia.",
+          "wrong": [
+            "Cześć, kawiarnia jest tam piętro, pierwsze na idź.",
+            "idź na pierwsze piętro, tam jest kawiarnia, cześć."
+          ],
+          "why": "Pierwsze piętro — другий поверх."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, {wejście} główne jest tutaj.",
+            "Cześć, winda nie {działa}.",
+            "Cześć, sklep jest {zamknięte}."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, сьогодні ми зачиняємо раніше». Почни зі слова «Cześć».",
+          "sentence": "Cześć, dzisiaj zamykamy wcześniej.",
+          "why": "Czynne codziennie — працює щодня."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «зараз» без діакритики.",
+          "sentence": "Cześć, wejdź, ___ otwieramy.",
+          "answers": [
+            "zaraz"
+          ],
+          "hint": "П’ять літер, починається на z.",
+          "why": "Nieczynne w niedzielę — не працює в неділю."
+        }
+      ]
+    }
+  ]
+}
