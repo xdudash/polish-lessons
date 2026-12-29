@@ -685,3 +685,6 @@ porzadku
 dziekowac
 slabe
 Popozostawić
+domowke
+pisalem
+soba
