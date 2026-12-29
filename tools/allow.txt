@@ -75,3 +75,6 @@ stol
 glodny
 jablko
 rybe
+pozno
+przerwe
+umowe
