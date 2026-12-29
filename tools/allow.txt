@@ -140,3 +140,4 @@ ziec
 Пльзені
 sasiad
 wspolpracownik
+czytac
