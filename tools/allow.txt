@@ -209,3 +209,7 @@ zaslona
 miotla
 odkurzac
 porzadek
+przescieradlo
+suszyc
+zelazko
+віджати
