@@ -206,3 +206,6 @@ szczypte
 дресинг
 mydlo
 zaslona
+miotla
+odkurzac
+porzadek
