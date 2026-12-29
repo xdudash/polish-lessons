@@ -95,3 +95,6 @@ moge
 musze
 poczekac
 konczy
+ide
+jade
+robie
