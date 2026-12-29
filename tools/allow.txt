@@ -292,3 +292,7 @@ zawod
 Wroclaw
 glosny
 usmiech
+pomysl
+powod
+przyjsc
+zgodzic
