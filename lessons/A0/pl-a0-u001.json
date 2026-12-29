@@ -130,15 +130,15 @@
           "situation": "До зустрічі.",
           "right": "Cześć, do zobaczenia w piątek.",
           "wrong": [
-            "Cześć, piątek w zobaczenia do je.",
-            "Je ahoj do zobaczenia w piątek."
+            "Cześć, piątek w zobaczenia do.",
+            "do zobaczenia w piątek, cześć."
           ],
           "why": "Do zobaczenia — до зустрічі."
         },
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Привіт, бувай». Почни зі слова «Cześć».",
+          "context": "Скажи: «Привіт, бувай, я йду додому». Почни зі слова «Cześć».",
           "sentence": "Cześć, pa, wracam do domu.",
           "why": "Pa польською означає «бувай»."
         }
@@ -249,15 +249,15 @@
           "situation": "Вибач.",
           "right": "Cześć, przepraszam za spóźnienie.",
           "wrong": [
-            "Cześć, spóźnienie za przepraszam je.",
-            "Je ahoj przepraszam za spóźnienie."
+            "Cześć, spóźnienie za przepraszam.",
+            "przepraszam za spóźnienie, cześć."
           ],
           "why": "Przepraszam — вибач."
         },
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Привіт, дяка». Почни зі слова «Cześć».",
+          "context": "Скажи: «Привіт, дяка, ну то до скорого». Почни зі слова «Cześć».",
           "sentence": "Cześć, dzięki, no to na razie.",
           "why": "Dzięki — дяка."
         },
@@ -383,15 +383,15 @@
           "situation": "Привіт.",
           "right": "Cześć, cześć, miło cię widzieć.",
           "wrong": [
-            "Cześć, widzieć cię miło cześć, je.",
-            "Je ahoj cześć, miło cię widzieć."
+            "Cześć, widzieć cię miło cześć,.",
+            "cześć, miło cię widzieć, cześć."
           ],
           "why": "Cześć — привіт."
         },
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Привіт, будь ласка». Почни зі слова «Cześć».",
+          "context": "Скажи: «Привіт, будь ласка, сідай». Почни зі слова «Cześć».",
           "sentence": "Cześć, proszę, siadaj.",
           "why": "Proszę — будь ласка."
         }
@@ -494,15 +494,15 @@
           "situation": "Усього найкращого.",
           "right": "Cześć, na urodziny mówię wszystkiego dobrego.",
           "wrong": [
-            "Cześć, dobrego wszystkiego mówię urodziny na je.",
-            "Je ahoj na urodziny mówię wszystkiego dobrego."
+            "Cześć, dobrego wszystkiego mówię urodziny na.",
+            "na urodziny mówię wszystkiego dobrego, cześć."
           ],
           "why": "Wszystkiego dobrego — усього найкращого."
         },
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Привіт, добрий вечір». Почни зі слова «Cześć».",
+          "context": "Скажи: «Привіт, ввечері я кажу добрий вечір». Почни зі слова «Cześć».",
           "sentence": "Cześć, wieczorem mówię dobry wieczór.",
           "why": "Dobry wieczór — добрий вечір."
         },
@@ -620,15 +620,15 @@
           "situation": "Ні.",
           "right": "Cześć, nie, dziękuję.",
           "wrong": [
-            "Cześć, dziękuję nie, je.",
-            "Je ahoj nie, dziękuję."
+            "Cześć, dziękuję nie,.",
+            "nie, dziękuję, cześć."
           ],
           "why": "Nie польською означає «ні»."
         },
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Привіт, добре». Почни зі слова «Cześć».",
+          "context": "Скажи: «Привіт, все добре». Почни зі слова «Cześć».",
           "sentence": "Cześć, jest dobrze.",
           "why": "Dobrze — добре."
         },
@@ -739,7 +739,7 @@
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Привіт, на добраніч». Почни зі слова «Cześć».",
+          "context": "Скажи: «Привіт, мама каже на добраніч, дякую». Почни зі слова «Cześć».",
           "sentence": "Cześć, mama mówi dobranoc, dziękuję.",
           "why": "Dobranoc — на добраніч."
         },
@@ -772,8 +772,8 @@
           "situation": "Так.",
           "right": "Cześć, tak, to ja.",
           "wrong": [
-            "Cześć, ja to tak, je.",
-            "Je ahoj tak, to ja."
+            "Cześć, ja to tak,.",
+            "tak, to ja, cześć."
           ],
           "why": "Tak польською означає «так»."
         },
@@ -864,15 +864,15 @@
           "situation": "Звідки ти.",
           "right": "Cześć, skąd jesteś, Anno?",
           "wrong": [
-            "Cześć, Anno? jesteś, skąd je.",
-            "Je ahoj skąd jesteś, Anno?."
+            "Cześć, Anno? jesteś, skąd.",
+            "skąd jesteś, Anno?, cześć."
           ],
           "why": "Skąd jesteś — звідки ти."
         },
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Привіт, мене звати». Почни зі слова «Cześć».",
+          "context": "Скажи: «Привіт, мене звати Петро». Почни зі слова «Cześć».",
           "sentence": "Cześć, nazywam się Piotr.",
           "why": "Nazywam się — мене звати."
         },
@@ -947,8 +947,8 @@
       "title": "Не розумію",
       "goal": "Попросити повторити.",
       "repeat": [
-        "Proszę",
         "Jestem",
+        "Proszę",
         "Cześć"
       ],
       "words": [
@@ -1005,15 +1005,15 @@
           "situation": "Будь ласка повільно.",
           "right": "Cześć, proszę powoli, jestem nowy.",
           "wrong": [
-            "Cześć, nowy jestem powoli, proszę je.",
-            "Je ahoj proszę powoli, jestem nowy."
+            "Cześć, nowy jestem powoli, proszę.",
+            "proszę powoli, jestem nowy, cześć."
           ],
           "why": "Proszę powoli — будь ласка повільно."
         },
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Привіт, не розумію». Почни зі слова «Cześć».",
+          "context": "Скажи: «Привіт, не розумію цього». Почни зі слова «Cześć».",
           "sentence": "Cześć, nie rozumiem tego.",
           "why": "Nie rozumiem — не розумію."
         },
@@ -1185,8 +1185,8 @@
           "situation": "Розумію.",
           "right": "Cześć, tak, rozumiem.",
           "wrong": [
-            "Cześć, rozumiem tak, je.",
-            "Je ahoj tak, rozumiem."
+            "Cześć, rozumiem tak,.",
+            "tak, rozumiem, cześć."
           ],
           "why": "Rozumiem — розумію."
         },
@@ -1289,8 +1289,8 @@
           "situation": "З України.",
           "right": "Cześć, jestem z Ukrainy.",
           "wrong": [
-            "Cześć, Ukrainy z jestem je.",
-            "Je ahoj jestem z Ukrainy."
+            "Cześć, Ukrainy z jestem.",
+            "jestem z Ukrainy, cześć."
           ],
           "why": "Z Ukrainy — з України."
         },
