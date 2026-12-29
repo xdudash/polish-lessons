@@ -627,3 +627,8 @@ sloneczne
 rezyser
 streamingowy
 book
+chor
+dzien
+gitare
+piosenke
+плейлиста
