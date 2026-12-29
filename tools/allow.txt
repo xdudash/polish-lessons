@@ -808,3 +808,8 @@ ochote
 wscieklosc
 osiagnac
 zaczac
+lez
+pizamie
+propos
+smiechu
+stalo
