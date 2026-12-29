@@ -555,3 +555,4 @@ podgłośnić
 wiadomosci
 zrodlo
 sobote
+dlugo
