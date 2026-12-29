@@ -824,3 +824,5 @@ okreslony
 oplat
 odpadow
 wozkiem
+jakosc
+starosc
