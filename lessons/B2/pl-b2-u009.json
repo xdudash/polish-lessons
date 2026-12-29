@@ -988,10 +988,10 @@
      "exUk": "Привіт, це довгострокова мета."
     },
     {
-     "cs": "Ztworzyć biznes",
+     "cs": "Otworzyć biznes",
      "uk": "почати свою справу",
      "say": "заложичь фірме",
-     "exCs": "Cześć, chcę ztworzyć biznes.",
+     "exCs": "Cześć, chcę otworzyć biznes.",
      "exUk": "Привіт, хочу почати свою справу."
     },
     {
@@ -1049,7 +1049,7 @@
       ],
       [
        "почати свою справу",
-       "Ztworzyć biznes"
+       "Otworzyć biznes"
       ],
       [
        "сенс роботи",
@@ -1094,7 +1094,7 @@
       "biznes"
      ],
      "hint": "Починається на b, шість літер.",
-     "why": "Ztworzyć biznes — почати свою справу."
+     "why": "Otworzyć biznes — почати свою справу."
     },
     {
      "type": "dropdown_blank",
@@ -1238,7 +1238,7 @@
     "Podnieść pensję",
     "Awans",
     "Kariera",
-    "Ztworzyć biznes",
+    "Otworzyć biznes",
     "Własna firma",
     "Cel długoterminowy"
    ],
@@ -1266,7 +1266,7 @@
       ],
       [
        "почати свою справу",
-       "Ztworzyć biznes"
+       "Otworzyć biznes"
       ]
      ],
      "why": "Це слова про кар’єру."
@@ -1278,7 +1278,7 @@
       "Ty: Cześć, znaleźć powołanie.",
       "Kolega: Zmienić pracę. Podnieść pensję.",
       "Ty: Kariera. Awans.",
-      "Kolega: Ztworzyć biznes. Własna firma."
+      "Kolega: Otworzyć biznes. Własna firma."
      ],
      "why": "Спершу ти, потім друг."
     },
