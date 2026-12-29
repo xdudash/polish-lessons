@@ -447,3 +447,5 @@ zdjecie
 Tanczymy
 kawalek
 swieczki
+swiat
+zajaczek
