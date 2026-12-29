@@ -103,3 +103,5 @@ latwe
 male
 zle
 zmeczony
+duzo
+oczywiscie
