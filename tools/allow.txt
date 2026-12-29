@@ -116,3 +116,7 @@ tecza
 zlocisty
 czolo
 dlon
+kon
+krolik
+slon
+zaba
