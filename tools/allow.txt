@@ -390,3 +390,8 @@ przymierzyc
 brazowe
 krotkie
 wiekszy
+dluga
+liscie
+lod
+mgla
+slisko
