@@ -616,3 +616,5 @@ sprzatanie
 miescie
 Поліцейська
 поліцейська
+gorach
+wstepu
