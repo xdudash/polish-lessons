@@ -78,3 +78,7 @@ rybe
 pozno
 przerwe
 umowe
+pieczatka
+pomylka
+urzad
+прийомі
