@@ -313,3 +313,7 @@ zaplacone
 доставки
 доставку
 каррі
+gotowac
+kuchenke
+wytrzec
+варіш
