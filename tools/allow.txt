@@ -231,3 +231,6 @@ wlacznik
 bagaz
 pasazer
 petla
+seniorski
+Пересадочний
+пересадочний
