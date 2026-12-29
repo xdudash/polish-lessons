@@ -669,3 +669,6 @@ platnosc
 odplyw
 ziola
 pierwszenstwo
+artykulu
+sasiadow
+swiata
