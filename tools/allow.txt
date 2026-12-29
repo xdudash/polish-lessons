@@ -584,3 +584,7 @@ drzemke
 kazdym
 firme
 licze
+balwana
+ciemnosci
+dziecinstwo
+spasc
