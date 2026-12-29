@@ -621,3 +621,5 @@ wstepu
 pokoj
 slonca
 blyskawice
+spi
+дряпка
