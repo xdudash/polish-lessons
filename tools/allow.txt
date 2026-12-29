@@ -690,3 +690,5 @@ pisalem
 soba
 skarge
 wymiane
+isc
+odchodza
