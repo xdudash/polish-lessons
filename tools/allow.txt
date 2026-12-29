@@ -534,3 +534,6 @@ wrap
 чізбургер
 gre
 swietne
+naprawe
+plytki
+поломки
