@@ -330,3 +330,6 @@ ksiazke
 wedka
 wedrowka
 zbierac
+biegac
+druzyna
+nozna
