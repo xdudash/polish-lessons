@@ -680,3 +680,6 @@ opoznienia
 mala
 mozliwe
 udalo
+pomylke
+porzadku
+dziekowac
