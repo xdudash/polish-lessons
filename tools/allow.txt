@@ -444,3 +444,6 @@ ladne
 selfie
 usmiechaj
 zdjecie
+Tanczymy
+kawalek
+swieczki
