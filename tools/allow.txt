@@ -58,3 +58,6 @@ Ivanenko
 dziesiec
 zlotych
 karte
+wejscie
+wyjscie
+znizke
