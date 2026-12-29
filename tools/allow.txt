@@ -603,3 +603,6 @@ spodnice
 хенду
 swieto
 zyczenia
+gosci
+przyjeciu
+domowka
