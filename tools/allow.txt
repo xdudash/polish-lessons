@@ -814,3 +814,4 @@ propos
 smiechu
 stalo
 powiedzialbym
+bledow
