@@ -632,3 +632,9 @@ dzien
 gitare
 piosenke
 плейлиста
+Audioprzewodnik
+audioprzewodnik
+obrazow
+pamiatka
+pamiatki
+акварелью
