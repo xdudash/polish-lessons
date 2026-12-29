@@ -698,3 +698,4 @@ postepow
 przeprosic
 uwaznie
 czlowiek
+swietowalismy
