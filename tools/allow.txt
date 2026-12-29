@@ -72,3 +72,6 @@ napisac
 wiadomosc
 paczke
 stol
+glodny
+jablko
+rybe
