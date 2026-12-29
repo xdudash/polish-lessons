@@ -8,7 +8,7 @@
   "04": "0254c7442895",
   "05": "d34fb1f3b7e6",
   "06": "64ef8256c6e6",
-  "07": "e5e86f4117b9",
+  "07": "37a5c01ea49e",
   "08": "3bfbf88ed607",
   "09": "d9ecc2e34063",
   "10": "19dc1197b810"
@@ -297,7 +297,7 @@
   "07.tasks.6.why": "Proszę mi to wysłać mailem — send it to me by email.",
   "07.tasks.7.instruction": "Finish the word for \"messages\" without diacritics.",
   "07.tasks.7.hint": "Starts with w, nine letters.",
-  "07.tasks.7.why": "Popozostawić wiadomość — leave a message.",
+  "07.tasks.7.why": "Pozostawić wiadomość — leave a message.",
   "08.title": "Politely and urgently",
   "08.goal": "Apologize for the call and say goodbye.",
   "08.words.0.uk": "sorry to bother you",

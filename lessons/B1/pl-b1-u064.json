@@ -836,7 +836,7 @@
      "exUk": "Вибачте, надішліть мені це поштою."
     },
     {
-     "cs": "Popozostawić wiadomość",
+     "cs": "Pozostawić wiadomość",
      "uk": "залишити повідомлення",
      "say": "позоставічь вядомошчь",
      "exCs": "Dzień dobry, chcę pozostawić wiadomość.",
@@ -903,7 +903,7 @@
       ],
       [
        "залишити повідомлення",
-       "Popozostawić wiadomość"
+       "Pozostawić wiadomość"
       ],
       [
        "маєте хвилинку",
@@ -948,7 +948,7 @@
       "wiadomosc"
      ],
      "hint": "Починається на w, дев’ять літер.",
-     "why": "Popozostawić wiadomość — залишити повідомлення."
+     "why": "Pozostawić wiadomość — залишити повідомлення."
     }
    ]
   },
