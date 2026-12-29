@@ -554,3 +554,4 @@ artykul
 podgłośnić
 wiadomosci
 zrodlo
+sobote
