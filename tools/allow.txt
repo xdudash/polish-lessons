@@ -262,3 +262,6 @@ pokojowka
 cien
 lodz
 pilka
+goral
+gorski
+spiwor
