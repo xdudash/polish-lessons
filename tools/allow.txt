@@ -880,3 +880,4 @@ przodkow
 kiedys
 pojecia
 toba
+poczatek
