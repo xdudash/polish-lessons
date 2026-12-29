@@ -234,3 +234,7 @@ petla
 seniorski
 Пересадочний
 пересадочний
+drozka
+rzezba
+skrzyzowanie
+zakret
