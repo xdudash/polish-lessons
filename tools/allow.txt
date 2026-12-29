@@ -662,3 +662,6 @@ zespolem
 oddzwonic
 oferte
 rozmowe
+dlug
+miesiac
+pieniadze
