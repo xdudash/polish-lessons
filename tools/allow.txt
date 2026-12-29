@@ -870,3 +870,6 @@ postac
 Zumba
 zumba
 miesiaca
+klase
+usmiechem
+zartownis
