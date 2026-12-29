@@ -797,3 +797,4 @@ strumien
 mzy
 spadla
 doswiadczenie
+zawiodla
