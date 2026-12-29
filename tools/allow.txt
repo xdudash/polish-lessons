@@ -138,3 +138,5 @@ wesoly
 tesc
 ziec
 Пльзені
+sasiad
+wspolpracownik
