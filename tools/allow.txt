@@ -905,3 +905,6 @@ olsnilo
 trzesly
 walilo
 wiecej
+kacik
+wlosy
+zmeczonego
