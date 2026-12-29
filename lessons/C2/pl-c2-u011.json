@@ -12,10 +12,10 @@
    ],
    "words": [
     {
-     "cs": "Npisać nowelę",
+     "cs": "Spisać nowelę",
      "uk": "написати оповідання",
      "say": "спісачь новеле",
-     "exCs": "Cześć, chcę npisać nowelę.",
+     "exCs": "Cześć, chcę spisać nowelę.",
      "exUk": "Привіт, хочу написати оповідання."
     },
     {
@@ -51,12 +51,12 @@
     {
      "type": "single_choice",
      "instruction": "Як сказати: «написати оповідання»?",
-     "right": "Chcę npisać nowelę.",
+     "right": "Chcę spisać nowelę.",
      "wrong": [
       "Chcę wymyślić postać.",
       "To jest początek fabuły."
      ],
-     "why": "Npisać nowelę — написати оповідання."
+     "why": "Spisać nowelę — написати оповідання."
     },
     {
      "type": "matching",
@@ -64,7 +64,7 @@
      "pairs": [
       [
        "написати оповідання",
-       "Npisać nowelę"
+       "Spisać nowelę"
       ],
       [
        "вигадати персонажа",
@@ -301,7 +301,7 @@
    "title": "Закріплюємо: коротка історія",
    "goal": "Повторити слова історії.",
    "repeat": [
-    "Npisać nowelę",
+    "Spisać nowelę",
     "Wymyślić postać",
     "Początek fabuły",
     "Zawiązanie fabuły",
@@ -318,7 +318,7 @@
      "pairs": [
       [
        "написати оповідання",
-       "Npisać nowelę"
+       "Spisać nowelę"
       ],
       [
        "вигадати персонажа",
@@ -343,7 +343,7 @@
      "type": "dialogue_order",
      "instruction": "Віднови порядок реплік.",
      "lines": [
-      "Ty: Cześć, npisać nowelę. Wymyślić postać.",
+      "Ty: Cześć, spisać nowelę. Wymyślić postać.",
       "Kolega: Początek fabuły. Zawiązanie fabuły.",
       "Ty: Niespodziewane zakończenie. Otwarte zakończenie.",
       "Kolega: Szczęśliwe zakończenie. Opisać otoczenie."
@@ -363,7 +363,7 @@
     {
      "type": "true_false",
      "instruction": "Прочитай і виріши: правда чи неправда.",
-     "text": "Npisać nowelę. Wymyślić postać. Kawa jest tutaj.",
+     "text": "Spisać nowelę. Wymyślić postać. Kawa jest tutaj.",
      "statement": "Це про оповідання.",
      "answer": true,
      "why": "Wymyślić postać — вигадати персонажа."
@@ -371,8 +371,8 @@
     {
      "type": "dropdown_blank",
      "instruction": "Написати оповідання.",
-     "sentence": "Cześć, [npisać nowelę|niespodziewane zakończenie].",
-     "why": "Npisać nowelę — написати оповідання."
+     "sentence": "Cześć, [spisać nowelę|niespodziewane zakończenie].",
+     "why": "Spisać nowelę — написати оповідання."
     },
     {
      "type": "fill_blank",
@@ -382,18 +382,18 @@
       "gosc"
      ],
      "hint": "Починається на g, чотири літери.",
-     "why": "Npisać nowelę — написати оповідання."
+     "why": "Spisać nowelę — написати оповідання."
     },
     {
      "type": "natural_phrase",
      "instruction": "Яка фраза найприродніша?",
      "situation": "Написати оповідання.",
-     "right": "Cześć, chcę npisać nowelę.",
+     "right": "Cześć, chcę spisać nowelę.",
      "wrong": [
       "Cześć, nowelę spisać chcę jest.",
-      "Jest cześć chcę npisać nowelę."
+      "Jest cześć chcę spisać nowelę."
      ],
-     "why": "Npisać nowelę — написати оповідання."
+     "why": "Spisać nowelę — написати оповідання."
     },
     {
      "type": "sentence_builder",
@@ -704,7 +704,7 @@
    "title": "Розмова про історію",
    "goal": "Обговорити історію з другом.",
    "repeat": [
-    "Npisać nowelę",
+    "Spisać nowelę",
     "Napisać dialog",
     "Mowa bezpośrednia",
     "Monolog wewnętrzny",
@@ -802,7 +802,7 @@
      "right": "Stara mapa",
      "wrong": [
       "Napisać dialog",
-      "Npisać nowelę"
+      "Spisać nowelę"
      ],
      "why": "Stara mapa — стара карта."
     }
@@ -1108,7 +1108,7 @@
    "title": "З життя: читаємо оповідання",
    "goal": "Прочитати оповідання друга.",
    "repeat": [
-    "Npisać nowelę",
+    "Spisać nowelę",
     "Wymyślić postać",
     "Niespodziewane zakończenie",
     "Napisać dialog",
@@ -1126,7 +1126,7 @@
      "fields": [
       [
        "Ja",
-       "Npisać nowelę. Wymyślić postać. Niespodziewane zakończenie."
+       "Spisać nowelę. Wymyślić postać. Niespodziewane zakończenie."
       ],
       [
        "Kolega",
@@ -1147,20 +1147,20 @@
       "розклад поїздів до великого міста на ранок",
       "довгий список покупок на весь тиждень у магазині"
      ],
-     "why": "Npisać nowelę: це розмова про оповідання."
+     "why": "Spisać nowelę: це розмова про оповідання."
     },
     {
      "type": "real_message",
      "instruction": "Прочитай повідомлення.",
      "sender": "Kolega (повідомлення)",
-     "body": "Cześć! Npisać nowelę. Wymyślić postać. Niespodziewane zakończenie.",
+     "body": "Cześć! Spisać nowelę. Wymyślić postać. Niespodziewane zakończenie.",
      "question": "Що пише друг?",
      "right": "що пише друг",
      "wrong": [
       "що купив нову машину у сусіда з нашого будинку",
       "що їде на море з усією родиною вже завтра вранці"
      ],
-     "why": "Npisać nowelę — написати оповідання."
+     "why": "Spisać nowelę — написати оповідання."
     },
     {
      "type": "single_choice",
@@ -1178,7 +1178,7 @@
      "pairs": [
       [
        "написати оповідання",
-       "Npisać nowelę"
+       "Spisać nowelę"
       ],
       [
        "вигадати персонажа",
@@ -1222,10 +1222,10 @@
     {
      "type": "true_false",
      "instruction": "Прочитай і виріши: правда чи неправда.",
-     "text": "Npisać nowelę. Wymyślić postać. Kawa jest tutaj.",
+     "text": "Spisać nowelę. Wymyślić postać. Kawa jest tutaj.",
      "statement": "Це про футбольний матч.",
      "answer": false,
-     "why": "Npisać nowelę — написати оповідання."
+     "why": "Spisać nowelę — написати оповідання."
     }
    ]
   },
