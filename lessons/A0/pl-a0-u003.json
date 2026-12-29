@@ -1,0 +1,1340 @@
+{
+  "id": "pl-a0-u003",
+  "lessons": [
+    {
+      "title": "Ім’я й прізвище",
+      "goal": "Спитати ім’я й познайомитись.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Jestem"
+      ],
+      "words": [
+        {
+          "cs": "Imię",
+          "uk": "ім’я",
+          "say": "імє",
+          "exCs": "Cześć, jakie masz imię?",
+          "exUk": "Привіт, яке в тебе ім’я?"
+        },
+        {
+          "cs": "Nazwisko",
+          "uk": "прізвище",
+          "say": "назвіско",
+          "exCs": "Cześć, jakie masz nazwisko?",
+          "exUk": "Привіт, яке в тебе прізвище?"
+        },
+        {
+          "cs": "Jak masz na imię",
+          "uk": "як тебе звати",
+          "say": "як маш на імє",
+          "exCs": "Cześć, jak masz na imię?",
+          "exUk": "Привіт, як тебе звати?"
+        },
+        {
+          "cs": "Poznajmy się",
+          "uk": "давай познайомимось",
+          "say": "познайми сє",
+          "exCs": "Cześć, poznajmy się, jestem Anna.",
+          "exUk": "Привіт, давай познайомимось, я Анна."
+        },
+        {
+          "cs": "Mój kolega",
+          "uk": "мій друг",
+          "say": "муй колєга",
+          "exCs": "Cześć, to jest mój kolega Piotr.",
+          "exUk": "Привіт, це мій друг Петро."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «ім’я»?",
+          "right": "Jakie masz imię?",
+          "wrong": [
+            "Jakie masz nazwisko?",
+            "Jak masz na imię?"
+          ],
+          "why": "Imię — ім’я."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "ім’я",
+              "Imię"
+            ],
+            [
+              "прізвище",
+              "Nazwisko"
+            ],
+            [
+              "як тебе звати",
+              "Jak masz na imię"
+            ],
+            [
+              "давай познайомимось",
+              "Poznajmy się"
+            ],
+            [
+              "мій друг",
+              "Mój kolega"
+            ]
+          ],
+          "why": "Це про Ім’я й прізвище."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nazwisko. Jak masz na imię. Pada deszcz dzisiaj.",
+          "statement": "Це про Ім’я й прізвище.",
+          "answer": true,
+          "why": "Jak masz na imię — як тебе звати."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Знайомство.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, jak masz na imię?"
+            ]
+          ],
+          "right": "Ти кажеш: «як тебе звати».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Jak masz na imię — як тебе звати."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «себе» без діакритики.",
+          "sentence": "Cześć, poznajmy się, jestem ___.",
+          "answers": [
+            "anna"
+          ],
+          "hint": "Чотири літери, починається на a.",
+          "why": "Poznajmy się — давай познайомимось."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Мій друг.",
+          "sentence": "Cześć, to jest [mój kolega|nazwisko] Piotr.",
+          "why": "Mój kolega — мій друг."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Мій друг.",
+          "right": "Cześć, to jest mój kolega Piotr.",
+          "wrong": [
+            "Cześć, Piotr kolega mój jest to.",
+            "to jest mój kolega Piotr, cześć."
+          ],
+          "why": "Mój kolega — мій друг."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, яке в тебе прізвище?». Почни зі слова «Cześć».",
+          "sentence": "Cześć, jakie masz nazwisko?",
+          "why": "Nazwisko — прізвище."
+        }
+      ]
+    },
+    {
+      "title": "Як це пишеться",
+      "goal": "Назвати своє ім’я по буквах.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Nazwisko",
+        "Zadzwoń"
+      ],
+      "words": [
+        {
+          "cs": "Proszę przeliterować",
+          "uk": "прошу по буквах",
+          "say": "прошє пшелітеровачь",
+          "exCs": "Cześć, proszę przeliterować twoje nazwisko.",
+          "exUk": "Привіт, прошу назвати твоє прізвище по буквах."
+        },
+        {
+          "cs": "Moje imię",
+          "uk": "моє ім’я",
+          "say": "мойє імє",
+          "exCs": "Cześć, moje imię jest trudne.",
+          "exUk": "Привіт, моє ім’я складне."
+        },
+        {
+          "cs": "Twoje imię",
+          "uk": "твоє ім’я",
+          "say": "твойє імє",
+          "exCs": "Cześć, twoje imię jest ładne.",
+          "exUk": "Привіт, твоє ім’я гарне."
+        },
+        {
+          "cs": "Jak się pisze",
+          "uk": "як це пишеться",
+          "say": "як сє пише",
+          "exCs": "Cześć, jak się pisze twoje imię.",
+          "exUk": "Привіт, як пишеться твоє ім’я."
+        },
+        {
+          "cs": "Mój numer",
+          "uk": "мій номер",
+          "say": "муй нумер",
+          "exCs": "Cześć, to jest mój numer, zadzwoń.",
+          "exUk": "Привіт, це мій номер, зателефонуй."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «прошу по буквах»?",
+          "right": "Proszę przeliterować twoje nazwisko.",
+          "wrong": [
+            "Moje imię jest trudne.",
+            "Twoje imię jest ładne."
+          ],
+          "why": "Proszę przeliterować — прошу по буквах."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Moje imię. Twoje imię. Pada deszcz dzisiaj.",
+          "statement": "Це про Як це пишеться.",
+          "answer": true,
+          "why": "Twoje imię — твоє ім’я."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Анкета.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, twoje imię jest ładne."
+            ]
+          ],
+          "right": "Ти кажеш: «твоє ім’я».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Twoje imię — твоє ім’я."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «пишеться» без діакритики.",
+          "sentence": "Cześć, jak się pisze twoje ___.",
+          "answers": [
+            "imie"
+          ],
+          "hint": "Чотири літери, починається на i.",
+          "why": "Jak się pisze — як це пишеться."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Мій номер.",
+          "sentence": "Cześć, to jest [mój numer|moje imię], zadzwoń.",
+          "why": "Mój numer — мій номер."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Мій номер.",
+          "right": "Cześć, to jest mój numer, zadzwoń.",
+          "wrong": [
+            "Cześć, zadzwoń numer, mój jest to.",
+            "to jest mój numer, zadzwoń, cześć."
+          ],
+          "why": "Mój numer — мій номер."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, моє ім’я складне». Почни зі слова «Cześć».",
+          "sentence": "Cześć, moje imię jest trudne.",
+          "why": "Moje imię — моє ім’я."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "прошу по буквах",
+              "Proszę przeliterować"
+            ],
+            [
+              "моє ім’я",
+              "Moje imię"
+            ],
+            [
+              "твоє ім’я",
+              "Twoje imię"
+            ],
+            [
+              "як це пишеться",
+              "Jak się pisze"
+            ],
+            [
+              "мій номер",
+              "Mój numer"
+            ]
+          ],
+          "why": "Це про Як це пишеться."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Мене звати",
+      "goal": "Повторити: Мене звати.",
+      "repeat": [
+        "Imię",
+        "Nazwisko",
+        "Jak masz na imię",
+        "Poznajmy się",
+        "Proszę przeliterować",
+        "Moje imię",
+        "Twoje imię",
+        "Mój numer"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "ім’я",
+              "Imię"
+            ],
+            [
+              "прізвище",
+              "Nazwisko"
+            ],
+            [
+              "як тебе звати",
+              "Jak masz na imię"
+            ],
+            [
+              "прошу по буквах",
+              "Proszę przeliterować"
+            ],
+            [
+              "моє ім’я",
+              "Moje imię"
+            ]
+          ],
+          "why": "Це про Мене звати."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, poznajmy się.",
+            "Kolega: Jasne. Jak masz na imię?",
+            "Ty: Anna. A jakie masz nazwisko?",
+            "Kolega: Nowak. Miło mi."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «твоє ім’я»?",
+          "right": "Twoje imię",
+          "wrong": [
+            "Nazwisko",
+            "Mój numer"
+          ],
+          "why": "Twoje imię — твоє ім’я."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Imię. Nazwisko. Pada deszcz dzisiaj.",
+          "statement": "Це про Мене звати.",
+          "answer": true,
+          "why": "Nazwisko — прізвище."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ім’я.",
+          "sentence": "Cześć, [imię|proszę przeliterować].",
+          "why": "Imię — ім’я."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «ім’я» без діакритики.",
+          "sentence": "Cześć, mam na ___ Anna.",
+          "answers": [
+            "imie"
+          ],
+          "hint": "Чотири літери, починається на i.",
+          "why": "Imię — ім’я."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ім’я.",
+          "right": "Cześć, jakie masz imię?",
+          "wrong": [
+            "Cześć, imię? masz jakie.",
+            "jakie masz imię?, cześć."
+          ],
+          "why": "Imię — ім’я."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, твоє ім’я гарне». Почни зі слова «Cześć».",
+          "sentence": "Cześć, twoje imię jest ładne.",
+          "why": "Twoje imię — твоє ім’я."
+        }
+      ]
+    },
+    {
+      "title": "Країни",
+      "goal": "Сказати, з якої ти країни.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Mój kolega"
+      ],
+      "words": [
+        {
+          "cs": "Z Polski",
+          "uk": "з Польщі",
+          "say": "з польскі",
+          "exCs": "Cześć, mój kolega jest z Polski.",
+          "exUk": "Привіт, мій друг із Польщі."
+        },
+        {
+          "cs": "Z Niemiec",
+          "uk": "з Німеччини",
+          "say": "з нємєц",
+          "exCs": "Cześć, ona jest z Niemiec.",
+          "exUk": "Привіт, вона з Німеччини."
+        },
+        {
+          "cs": "Z Białorusi",
+          "uk": "з Білорусі",
+          "say": "з бялорусі",
+          "exCs": "Cześć, on jest z Białorusi.",
+          "exUk": "Привіт, він із Білорусі."
+        },
+        {
+          "cs": "Z Gruzji",
+          "uk": "з Грузії",
+          "say": "з грузьї",
+          "exCs": "Cześć, ona jest z Gruzji.",
+          "exUk": "Привіт, вона з Грузії."
+        },
+        {
+          "cs": "Z Wietnamu",
+          "uk": "з В’єтнаму",
+          "say": "з вєтнаму",
+          "exCs": "Cześć, ona jest z Wietnamu.",
+          "exUk": "Привіт, вона з В’єтнаму."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «з Польщі»?",
+          "right": "Mój kolega jest z Polski.",
+          "wrong": [
+            "Ona jest z Niemiec.",
+            "On jest z Białorusi."
+          ],
+          "why": "Z Polski — з Польщі."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вечірка.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, on jest z Białorusi."
+            ]
+          ],
+          "right": "Ти кажеш: «з Білорусі».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Z Białorusi — з Білорусі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «Грузії» без діакритики.",
+          "sentence": "Cześć, ona jest z ___.",
+          "answers": [
+            "gruzji"
+          ],
+          "hint": "Шість літер, починається на g.",
+          "why": "Z Gruzji — з Грузії."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "З В’єтнаму.",
+          "sentence": "Cześć, ona jest [z Wietnamu|z Niemiec].",
+          "why": "Z Wietnamu — з В’єтнаму."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "З В’єтнаму.",
+          "right": "Cześć, ona jest z Wietnamu.",
+          "wrong": [
+            "Cześć, Wietnamu z jest ona.",
+            "ona jest z Wietnamu, cześć."
+          ],
+          "why": "Z Wietnamu — з В’єтнаму."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, вона з Німеччини». Почни зі слова «Cześć».",
+          "sentence": "Cześć, ona jest z Niemiec.",
+          "why": "Z Niemiec — з Німеччини."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "з Польщі",
+              "Z Polski"
+            ],
+            [
+              "з Німеччини",
+              "Z Niemiec"
+            ],
+            [
+              "з Білорусі",
+              "Z Białorusi"
+            ],
+            [
+              "з Грузії",
+              "Z Gruzji"
+            ],
+            [
+              "з В’єтнаму",
+              "Z Wietnamu"
+            ]
+          ],
+          "why": "Це про Країни."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Z Niemiec. Z Białorusi. Pada deszcz dzisiaj.",
+          "statement": "Це про Країни.",
+          "answer": true,
+          "why": "Z Białorusi — з Білорусі."
+        }
+      ]
+    },
+    {
+      "title": "Мови",
+      "goal": "Сказати, якою мовою говориш.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Po polsku",
+          "uk": "польською",
+          "say": "по польску",
+          "exCs": "Cześć, mówię trochę po polsku.",
+          "exUk": "Привіт, я трохи говорю польською."
+        },
+        {
+          "cs": "Po ukraińsku",
+          "uk": "українською",
+          "say": "по украіньску",
+          "exCs": "Cześć, mama mówi po ukraińsku.",
+          "exUk": "Привіт, мама говорить українською."
+        },
+        {
+          "cs": "Po rosyjsku",
+          "uk": "російською",
+          "say": "по росийску",
+          "exCs": "Cześć, kolega mówi po rosyjsku.",
+          "exUk": "Привіт, друг говорить російською."
+        },
+        {
+          "cs": "Po angielsku",
+          "uk": "англійською",
+          "say": "по ангєльску",
+          "exCs": "Cześć, mówię trochę po angielsku.",
+          "exUk": "Привіт, я трохи говорю англійською."
+        },
+        {
+          "cs": "Trochę",
+          "uk": "трохи",
+          "say": "трохє",
+          "exCs": "Cześć, mówię tylko trochę.",
+          "exUk": "Привіт, я говорю лише трохи."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «польською»?",
+          "right": "Mówię trochę po polsku.",
+          "wrong": [
+            "Mama mówi po ukraińsku.",
+            "Kolega mówi po rosyjsku."
+          ],
+          "why": "Po polsku — польською."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «англійською» без діакритики.",
+          "sentence": "Cześć, mówię trochę po ___.",
+          "answers": [
+            "angielsku"
+          ],
+          "hint": "Дев’ять літер, починається на a.",
+          "why": "Po angielsku — англійською."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Трохи.",
+          "sentence": "Cześć, mówię tylko [trochę|po ukraińsku].",
+          "why": "Trochę — трохи."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Трохи.",
+          "right": "Cześć, mówię tylko trochę.",
+          "wrong": [
+            "Cześć, trochę tylko mówię.",
+            "mówię tylko trochę, cześć."
+          ],
+          "why": "Trochę — трохи."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мама говорить українською». Почни зі слова «Cześć».",
+          "sentence": "Cześć, mama mówi po ukraińsku.",
+          "why": "Po ukraińsku — українською."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "польською",
+              "Po polsku"
+            ],
+            [
+              "українською",
+              "Po ukraińsku"
+            ],
+            [
+              "російською",
+              "Po rosyjsku"
+            ],
+            [
+              "англійською",
+              "Po angielsku"
+            ],
+            [
+              "трохи",
+              "Trochę"
+            ]
+          ],
+          "why": "Це про Мови."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Po ukraińsku. Po rosyjsku. Pada deszcz dzisiaj.",
+          "statement": "Це про Мови.",
+          "answer": true,
+          "why": "Po rosyjsku — російською."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Робота.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, kolega mówi po rosyjsku."
+            ]
+          ],
+          "right": "Ти кажеш: «російською».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Po rosyjsku — російською."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Мене звати",
+      "goal": "Поговорити на тему «Мене звати».",
+      "repeat": [
+        "Imię",
+        "Z Polski",
+        "Z Niemiec",
+        "Z Białorusi",
+        "Z Gruzji",
+        "Po polsku",
+        "Po ukraińsku",
+        "Po rosyjsku"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, skąd jesteś?",
+            "Ty: Z Gruzji. A ty?",
+            "Kolega: Z Polski. Mówisz po angielsku?",
+            "Ty: Trochę. Po polsku też trochę.",
+            "Kolega: Super, nie szkodzi."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, skąd jesteś?"
+            ],
+            [
+              "Ty",
+              "Cześć, ona jest z Niemiec."
+            ]
+          ],
+          "right": "Ти кажеш: «з Німеччини».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Z Niemiec — з Німеччини."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, він із Білорусі». Почни зі слова «Cześć».",
+          "sentence": "Cześć, on jest z Białorusi.",
+          "why": "Z Białorusi — з Білорусі."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти з Варшави",
+              "Z Polski"
+            ],
+            [
+              "Ти говориш мовою країни, де живеш",
+              "Po polsku"
+            ],
+            [
+              "Мама з Києва питає, якою мовою ти говориш",
+              "Po ukraińsku"
+            ],
+            [
+              "Сусід із Мінська питає те саме",
+              "Po rosyjsku"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Російською.",
+          "right": "Cześć, kolega mówi po rosyjsku.",
+          "wrong": [
+            "Cześć, rosyjsku po mówi kolega.",
+            "kolega mówi po rosyjsku, cześć."
+          ],
+          "why": "Po rosyjsku — російською."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Z Niemiec. Po rosyjsku. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Po rosyjsku — російською."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «польською»?",
+          "right": "Po polsku",
+          "wrong": [
+            "Z Polski",
+            "Imię"
+          ],
+          "why": "Po polsku — польською."
+        }
+      ]
+    },
+    {
+      "title": "Де я живу",
+      "goal": "Сказати, де живеш.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Jestem",
+        "Dobrze"
+      ],
+      "words": [
+        {
+          "cs": "Mieszkam",
+          "uk": "я живу",
+          "say": "мєшкам",
+          "exCs": "Cześć, mieszkam tutaj z mamą.",
+          "exUk": "Привіт, я живу тут із мамою."
+        },
+        {
+          "cs": "W Polsce",
+          "uk": "у Польщі",
+          "say": "в польсце",
+          "exCs": "Cześć, jest dobrze w Polsce.",
+          "exUk": "Привіт, у Польщі добре."
+        },
+        {
+          "cs": "W Warszawie",
+          "uk": "у Варшаві",
+          "say": "в варшавє",
+          "exCs": "Cześć, jestem w Warszawie.",
+          "exUk": "Привіт, я у Варшаві."
+        },
+        {
+          "cs": "W Krakowie",
+          "uk": "у Кракові",
+          "say": "в краковє",
+          "exCs": "Cześć, mój brat mieszka w Krakowie.",
+          "exUk": "Привіт, мій брат живе в Кракові."
+        },
+        {
+          "cs": "Od roku",
+          "uk": "від року",
+          "say": "од року",
+          "exCs": "Cześć, jestem tutaj od roku.",
+          "exUk": "Привіт, я тут уже рік."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «я живу»?",
+          "right": "Mieszkam tutaj z mamą.",
+          "wrong": [
+            "Jest dobrze w Polsce.",
+            "Jestem w Warszawie."
+          ],
+          "why": "Mieszkam — я живу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Від року.",
+          "sentence": "Cześć, jestem tutaj [od roku|w Polsce].",
+          "why": "Od roku — від року."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Від року.",
+          "right": "Cześć, jestem tutaj od roku.",
+          "wrong": [
+            "Cześć, roku od tutaj jestem.",
+            "jestem tutaj od roku, cześć."
+          ],
+          "why": "Od roku — від року."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, у Польщі добре». Почни зі слова «Cześć».",
+          "sentence": "Cześć, jest dobrze w Polsce.",
+          "why": "W Polsce — у Польщі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я живу",
+              "Mieszkam"
+            ],
+            [
+              "у Польщі",
+              "W Polsce"
+            ],
+            [
+              "у Варшаві",
+              "W Warszawie"
+            ],
+            [
+              "у Кракові",
+              "W Krakowie"
+            ],
+            [
+              "від року",
+              "Od roku"
+            ]
+          ],
+          "why": "Це про Де я живу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "W Polsce. W Warszawie. Pada deszcz dzisiaj.",
+          "statement": "Це про Де я живу.",
+          "answer": true,
+          "why": "W Warszawie — у Варшаві."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Сусіди.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, jestem w Warszawie."
+            ]
+          ],
+          "right": "Ти кажеш: «у Варшаві».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "W Warszawie — у Варшаві."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «Кракові» без діакритики.",
+          "sentence": "Cześć, mój brat mieszka w ___.",
+          "answers": [
+            "krakowie"
+          ],
+          "hint": "Вісім літер, починається на k.",
+          "why": "W Krakowie — у Кракові."
+        }
+      ]
+    },
+    {
+      "title": "Робота й навчання",
+      "goal": "Сказати, чим займаєшся.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "W Warszawie",
+        "Pomóż mi"
+      ],
+      "words": [
+        {
+          "cs": "Pracuję",
+          "uk": "я працюю",
+          "say": "працуєм",
+          "exCs": "Cześć, pracuję w sklepie.",
+          "exUk": "Привіт, я працюю в магазині."
+        },
+        {
+          "cs": "Uczę się",
+          "uk": "я вчуся",
+          "say": "учє сє",
+          "exCs": "Cześć, uczę się polskiego.",
+          "exUk": "Привіт, я вчу польську."
+        },
+        {
+          "cs": "Studiuję",
+          "uk": "я навчаюсь в університеті",
+          "say": "студіуєм",
+          "exCs": "Cześć, studiuję w Warszawie.",
+          "exUk": "Привіт, я навчаюсь у Варшаві."
+        },
+        {
+          "cs": "Szukam pracy",
+          "uk": "шукаю роботу",
+          "say": "шукам праци",
+          "exCs": "Cześć, szukam pracy od roku.",
+          "exUk": "Привіт, шукаю роботу вже рік."
+        },
+        {
+          "cs": "Jestem tu nowy",
+          "uk": "я тут новий",
+          "say": "єстем ту нови",
+          "exCs": "Cześć, jestem tu nowy, pomóż mi.",
+          "exUk": "Привіт, я тут новий, допоможи мені."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «я працюю»?",
+          "right": "Pracuję w sklepie.",
+          "wrong": [
+            "Uczę się polskiego.",
+            "Studiuję w Warszawie."
+          ],
+          "why": "Pracuję — я працюю."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я тут новий.",
+          "right": "Cześć, jestem tu nowy, pomóż mi.",
+          "wrong": [
+            "Cześć, mi pomóż nowy, tu jestem.",
+            "jestem tu nowy, pomóż mi, cześć."
+          ],
+          "why": "Jestem tu nowy — я тут новий."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я вчу польську». Почни зі слова «Cześć».",
+          "sentence": "Cześć, uczę się polskiego.",
+          "why": "Uczę się — я вчуся."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я працюю",
+              "Pracuję"
+            ],
+            [
+              "я вчуся",
+              "Uczę się"
+            ],
+            [
+              "я навчаюсь в університеті",
+              "Studiuję"
+            ],
+            [
+              "шукаю роботу",
+              "Szukam pracy"
+            ],
+            [
+              "я тут новий",
+              "Jestem tu nowy"
+            ]
+          ],
+          "why": "Це про Робота й навчання."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Uczę się. Studiuję. Pada deszcz dzisiaj.",
+          "statement": "Це про Робота й навчання.",
+          "answer": true,
+          "why": "Studiuję — я навчаюсь в університеті."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Нова знайома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, studiuję w Warszawie."
+            ]
+          ],
+          "right": "Ти кажеш: «я навчаюсь в університеті».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Studiuję — я навчаюсь в університеті."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «роботу» без діакритики.",
+          "sentence": "Cześć, szukam pracy od ___.",
+          "answers": [
+            "roku"
+          ],
+          "hint": "Чотири літери, починається на r.",
+          "why": "Szukam pracy — шукаю роботу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я тут новий.",
+          "sentence": "Cześć, [jestem tu nowy|uczę się], pomóż mi.",
+          "why": "Jestem tu nowy — я тут новий."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Мене звати",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Imię",
+        "Nazwisko",
+        "Z Polski",
+        "Po polsku",
+        "W Krakowie",
+        "Pracuję"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Мене звати",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, poznajmy się."
+            ],
+            [
+              "Kolega",
+              "Jak masz na imię? Skąd jesteś?"
+            ],
+            [
+              "Ja",
+              "Z Gruzji, mieszkam w Krakowie."
+            ],
+            [
+              "Kolega",
+              "Pracujesz tutaj? Miło mi."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Мене звати",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Imię: це Мене звати."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Poznajmy się. Mam na imię Piotr, jestem z Polski. Mieszkam w Krakowie.",
+          "question": "Що пише друг?",
+          "right": "що він представляється й каже, де живе",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Imię — ім’я."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Mój numer»?",
+          "right": "мій номер",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Mój numer — мій номер."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "ім’я",
+              "Imię"
+            ],
+            [
+              "прізвище",
+              "Nazwisko"
+            ],
+            [
+              "з Польщі",
+              "Z Polski"
+            ],
+            [
+              "польською",
+              "Po polsku"
+            ]
+          ],
+          "why": "Це фрази на тему «Мене звати»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я працюю.",
+          "right": "Cześć, pracuję w sklepie.",
+          "wrong": [
+            "Cześć, sklepie w pracuję.",
+            "pracuję w sklepie, cześć."
+          ],
+          "why": "Pracuję — я працюю."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Miło mi. Jestem z Gruzji, mówię trochę po polsku.",
+          "question": "Що пишеш ти?",
+          "right": "що вона з Грузії й трохи говорить польською",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Z Polski — з Польщі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Imię. Nazwisko. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Imię — ім’я."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Мене звати",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Uczę się",
+        "Studiuję",
+        "Szukam pracy",
+        "Jestem tu nowy",
+        "W Polsce",
+        "W Krakowie",
+        "Pracuję"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "я вчуся",
+              "Uczę się"
+            ],
+            [
+              "я навчаюсь в університеті",
+              "Studiuję"
+            ],
+            [
+              "шукаю роботу",
+              "Szukam pracy"
+            ],
+            [
+              "я тут новий",
+              "Jestem tu nowy"
+            ],
+            [
+              "у Польщі",
+              "W Polsce"
+            ]
+          ],
+          "why": "Це фрази на тему «Мене звати»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, jak masz na imię?",
+            "Kolega: Piotr. Szukam pracy, a ty?",
+            "Ty: Pracuję w Krakowie.",
+            "Kolega: Super! Uczysz się polskiego?"
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я навчаюсь в університеті»?",
+          "right": "Studiuję",
+          "wrong": [
+            "Uczę się",
+            "W Polsce"
+          ],
+          "why": "Studiuję — я навчаюсь в університеті."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, uczę się. Szukam pracy.",
+          "statement": "Це про Мене звати.",
+          "answer": true,
+          "why": "Uczę się — я вчуся."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "У Кракові.",
+          "right": "Cześć, mój brat mieszka w Krakowie.",
+          "wrong": [
+            "Cześć, Krakowie w mieszka brat mój.",
+            "mój brat mieszka w Krakowie, cześć."
+          ],
+          "why": "W Krakowie — у Кракові."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, {poznajmy} się.",
+            "Cześć, mieszkam w {Krakowie}.",
+            "Cześć, mówię po {angielsku}."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мене звати Анна». Почни зі слова «Cześć».",
+          "sentence": "Cześć, mam na imię Anna.",
+          "why": "Pracuję — я працюю."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «Польща» без діакритики.",
+          "sentence": "Cześć, mieszkam w ___.",
+          "answers": [
+            "polsce"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Uczę się — я вчуся."
+        }
+      ]
+    }
+  ]
+}
