@@ -357,3 +357,5 @@ zrobic
 bol
 podwyzszona
 temperature
+goracy
+smieci
