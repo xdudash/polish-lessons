@@ -107,3 +107,8 @@ duzo
 oczywiscie
 kwiecien
 pazdziernik
+dwadziescia
+mlody
+piecdziesiat
+szescdziesiat
+tysiac
