@@ -131,3 +131,7 @@ uczen
 kamien
 radosc
 slub
+mily
+smiech
+szczesliwy
+wesoly
