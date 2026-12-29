@@ -228,3 +228,6 @@ Wifi
 glosnik
 wifi
 wlacznik
+bagaz
+pasazer
+petla
