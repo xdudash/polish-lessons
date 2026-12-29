@@ -41,3 +41,6 @@ tydzien
 zasieg
 месенджері
 месенджер
+przesylki
+lodowka
+swiatlo

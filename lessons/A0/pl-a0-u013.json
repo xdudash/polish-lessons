@@ -1,0 +1,1337 @@
+{
+  "id": "pl-a0-u013",
+  "lessons": [
+    {
+      "title": "Кімнати",
+      "goal": "Назвати кімнати у квартирі.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Duży pokój",
+          "uk": "велика кімната",
+          "say": "дужи покуй",
+          "exCs": "Cześć, duży pokój jest jasny.",
+          "exUk": "Привіт, велика кімната світла."
+        },
+        {
+          "cs": "Mała kuchnia",
+          "uk": "мала кухня",
+          "say": "мава кухня",
+          "exCs": "Cześć, mała kuchnia jest tutaj.",
+          "exUk": "Привіт, мала кухня тут."
+        },
+        {
+          "cs": "Czysta łazienka",
+          "uk": "чиста ванна",
+          "say": "чиста вазєнка",
+          "exCs": "Cześć, czysta łazienka jest na końcu.",
+          "exUk": "Привіт, чиста ванна в кінці."
+        },
+        {
+          "cs": "Ciepła sypialnia",
+          "uk": "тепла спальня",
+          "say": "чєпва сипяльня",
+          "exCs": "Cześć, to jest ciepła sypialnia.",
+          "exUk": "Привіт, це тепла спальня."
+        },
+        {
+          "cs": "Długi korytarz",
+          "uk": "довгий коридор",
+          "say": "дужи коритаж",
+          "exCs": "Cześć, długi korytarz prowadzi do kuchni.",
+          "exUk": "Привіт, довгий коридор веде до кухні."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «велика кімната»?",
+          "right": "Duży pokój jest jasny.",
+          "wrong": [
+            "Mała kuchnia jest tutaj.",
+            "Czysta łazienka jest na końcu."
+          ],
+          "why": "Duży pokój — велика кімната."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "велика кімната",
+              "Duży pokój"
+            ],
+            [
+              "мала кухня",
+              "Mała kuchnia"
+            ],
+            [
+              "чиста ванна",
+              "Czysta łazienka"
+            ],
+            [
+              "тепла спальня",
+              "Ciepła sypialnia"
+            ],
+            [
+              "довгий коридор",
+              "Długi korytarz"
+            ]
+          ],
+          "why": "Це про Кімнати."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mała kuchnia. Czysta łazienka. Pada deszcz dzisiaj.",
+          "statement": "Це про Кімнати.",
+          "answer": true,
+          "why": "Czysta łazienka — чиста ванна."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Квартира.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, czysta łazienka jest na końcu."
+            ]
+          ],
+          "right": "Ти кажеш: «чиста ванна».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Czysta łazienka — чиста ванна."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «спальня» без діакритики.",
+          "sentence": "Cześć, to jest ciepła ___.",
+          "answers": [
+            "sypialnia"
+          ],
+          "hint": "Дев’ять літер, починається на s.",
+          "why": "Ciepła sypialnia — тепла спальня."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Довгий коридор.",
+          "sentence": "Cześć, [długi korytarz|mała kuchnia] prowadzi do kuchni.",
+          "why": "Długi korytarz — довгий коридор."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Довгий коридор.",
+          "right": "Cześć, długi korytarz prowadzi do kuchni.",
+          "wrong": [
+            "Cześć, kuchni do prowadzi korytarz długi.",
+            "długi korytarz prowadzi do kuchni, cześć."
+          ],
+          "why": "Długi korytarz — довгий коридор."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мала кухня тут». Почни зі слова «Cześć».",
+          "sentence": "Cześć, mała kuchnia jest tutaj.",
+          "why": "Mała kuchnia — мала кухня."
+        }
+      ]
+    },
+    {
+      "title": "Меблі",
+      "goal": "Описати меблі в кімнаті.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Nowy stół",
+          "uk": "новий стіл",
+          "say": "нови стув",
+          "exCs": "Cześć, nowy stół jest drogi.",
+          "exUk": "Привіт, новий стіл дорогий."
+        },
+        {
+          "cs": "Wygodne krzesło",
+          "uk": "зручний стілець",
+          "say": "вигодне кшесво",
+          "exCs": "Cześć, wygodne krzesło stoi tutaj.",
+          "exUk": "Привіт, зручний стілець стоїть тут."
+        },
+        {
+          "cs": "Duże łóżko",
+          "uk": "велике ліжко",
+          "say": "дуже вужко",
+          "exCs": "Cześć, duże łóżko jest w sypialni.",
+          "exUk": "Привіт, велике ліжко в спальні."
+        },
+        {
+          "cs": "Stara szafa",
+          "uk": "стара шафа",
+          "say": "стара шафа",
+          "exCs": "Cześć, to jest stara szafa.",
+          "exUk": "Привіт, це стара шафа."
+        },
+        {
+          "cs": "Mała lampa",
+          "uk": "мала лампа",
+          "say": "мава лампа",
+          "exCs": "Cześć, mała lampa jest na stole.",
+          "exUk": "Привіт, мала лампа на столі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «новий стіл»?",
+          "right": "Nowy stół jest drogi.",
+          "wrong": [
+            "Wygodne krzesło stoi tutaj.",
+            "Duże łóżko jest w sypialni."
+          ],
+          "why": "Nowy stół — новий стіл."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Wygodne krzesło. Duże łóżko. Pada deszcz dzisiaj.",
+          "statement": "Це про Меблі.",
+          "answer": true,
+          "why": "Duże łóżko — велике ліжко."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Кімната.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, duże łóżko jest w sypialni."
+            ]
+          ],
+          "right": "Ти кажеш: «велике ліжко».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Duże łóżko — велике ліжко."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «шафа» без діакритики.",
+          "sentence": "Cześć, to jest stara ___.",
+          "answers": [
+            "szafa"
+          ],
+          "hint": "П’ять літер, починається на s.",
+          "why": "Stara szafa — стара шафа."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Мала лампа.",
+          "sentence": "Cześć, [mała lampa|wygodne krzesło] jest na stole.",
+          "why": "Mała lampa — мала лампа."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Мала лампа.",
+          "right": "Cześć, mała lampa jest na stole.",
+          "wrong": [
+            "Cześć, stole na jest lampa mała.",
+            "mała lampa jest na stole, cześć."
+          ],
+          "why": "Mała lampa — мала лампа."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, зручний стілець стоїть тут». Почни зі слова «Cześć».",
+          "sentence": "Cześć, wygodne krzesło stoi tutaj.",
+          "why": "Wygodne krzesło — зручний стілець."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "новий стіл",
+              "Nowy stół"
+            ],
+            [
+              "зручний стілець",
+              "Wygodne krzesło"
+            ],
+            [
+              "велике ліжко",
+              "Duże łóżko"
+            ],
+            [
+              "стара шафа",
+              "Stara szafa"
+            ],
+            [
+              "мала лампа",
+              "Mała lampa"
+            ]
+          ],
+          "why": "Це про Меблі."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Квартира: кімнати",
+      "goal": "Повторити: Квартира: кімнати.",
+      "repeat": [
+        "Duży pokój",
+        "Mała kuchnia",
+        "Czysta łazienka",
+        "Nowy stół",
+        "Wygodne krzesło",
+        "Duże łóżko",
+        "Mała lampa"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "велика кімната",
+              "Duży pokój"
+            ],
+            [
+              "мала кухня",
+              "Mała kuchnia"
+            ],
+            [
+              "чиста ванна",
+              "Czysta łazienka"
+            ],
+            [
+              "новий стіл",
+              "Nowy stół"
+            ],
+            [
+              "зручний стілець",
+              "Wygodne krzesło"
+            ]
+          ],
+          "why": "Це про Квартира: кімнати."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, gdzie jest duży pokój?",
+            "Kolega: Tutaj, a mała kuchnia jest obok.",
+            "Ty: A łazienka?",
+            "Kolega: Czysta łazienka jest na końcu."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «велике ліжко»?",
+          "right": "Duże łóżko",
+          "wrong": [
+            "Mała kuchnia",
+            "Mała lampa"
+          ],
+          "why": "Duże łóżko — велике ліжко."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Duży pokój. Mała kuchnia. Pada deszcz dzisiaj.",
+          "statement": "Це про Квартира: кімнати.",
+          "answer": true,
+          "why": "Mała kuchnia — мала кухня."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Велика кімната.",
+          "sentence": "Cześć, [duży pokój|nowy stół].",
+          "why": "Duży pokój — велика кімната."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «світло» без діакритики.",
+          "sentence": "Cześć, włącz proszę ___ w kuchni.",
+          "answers": [
+            "swiatlo"
+          ],
+          "hint": "Сім літер, починається на s.",
+          "why": "Duży pokój — велика кімната."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Велика кімната.",
+          "right": "Cześć, duży pokój jest jasny.",
+          "wrong": [
+            "Cześć, jasny jest pokój duży.",
+            "duży pokój jest jasny, cześć."
+          ],
+          "why": "Duży pokój — велика кімната."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, велике ліжко в спальні». Почни зі слова «Cześć».",
+          "sentence": "Cześć, duże łóżko jest w sypialni.",
+          "why": "Duże łóżko — велике ліжко."
+        }
+      ]
+    },
+    {
+      "title": "Світло й вікно",
+      "goal": "Попросити ввімкнути чи відчинити.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Proszę"
+      ],
+      "words": [
+        {
+          "cs": "Włącz światło",
+          "uk": "увімкни світло",
+          "say": "вонч швятво",
+          "exCs": "Cześć, włącz światło, jest ciemno.",
+          "exUk": "Привіт, увімкни світло, темно."
+        },
+        {
+          "cs": "Wyłącz światło",
+          "uk": "вимкни світло",
+          "say": "вивонч швятво",
+          "exCs": "Cześć, wyłącz światło, proszę.",
+          "exUk": "Привіт, вимкни світло, будь ласка."
+        },
+        {
+          "cs": "Otwórz okno",
+          "uk": "відчини вікно",
+          "say": "отвуж окно",
+          "exCs": "Cześć, otwórz okno, jest gorąco.",
+          "exUk": "Привіт, відчини вікно, жарко."
+        },
+        {
+          "cs": "Zamknij okno",
+          "uk": "зачини вікно",
+          "say": "замкній окно",
+          "exCs": "Cześć, zamknij okno, jest zimno.",
+          "exUk": "Привіт, зачини вікно, холодно."
+        },
+        {
+          "cs": "Włącz telewizor",
+          "uk": "увімкни телевізор",
+          "say": "вонч телевізор",
+          "exCs": "Cześć, włącz telewizor, jest film.",
+          "exUk": "Привіт, увімкни телевізор, йде фільм."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «увімкни світло»?",
+          "right": "Włącz światło, jest ciemno.",
+          "wrong": [
+            "Wyłącz światło, proszę.",
+            "Otwórz okno, jest gorąco."
+          ],
+          "why": "Włącz światło — увімкни світло."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, otwórz okno, jest gorąco."
+            ]
+          ],
+          "right": "Ти кажеш: «відчини вікно».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Otwórz okno — відчини вікно."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вікно» без діакритики.",
+          "sentence": "Cześć, zamknij okno, jest ___.",
+          "answers": [
+            "zimno"
+          ],
+          "hint": "П’ять літер, починається на z.",
+          "why": "Zamknij okno — зачини вікно."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Увімкни телевізор.",
+          "sentence": "Cześć, [włącz telewizor|wyłącz światło], jest film.",
+          "why": "Włącz telewizor — увімкни телевізор."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Увімкни телевізор.",
+          "right": "Cześć, włącz telewizor, jest film.",
+          "wrong": [
+            "Cześć, film jest telewizor, włącz.",
+            "włącz telewizor, jest film, cześć."
+          ],
+          "why": "Włącz telewizor — увімкни телевізор."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, вимкни світло, будь ласка». Почни зі слова «Cześć».",
+          "sentence": "Cześć, wyłącz światło, proszę.",
+          "why": "Wyłącz światło — вимкни світло."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "увімкни світло",
+              "Włącz światło"
+            ],
+            [
+              "вимкни світло",
+              "Wyłącz światło"
+            ],
+            [
+              "відчини вікно",
+              "Otwórz okno"
+            ],
+            [
+              "зачини вікно",
+              "Zamknij okno"
+            ],
+            [
+              "увімкни телевізор",
+              "Włącz telewizor"
+            ]
+          ],
+          "why": "Це про Світло й вікно."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Wyłącz światło. Otwórz okno. Pada deszcz dzisiaj.",
+          "statement": "Це про Світло й вікно.",
+          "answer": true,
+          "why": "Otwórz okno — відчини вікно."
+        }
+      ]
+    },
+    {
+      "title": "Оренда",
+      "goal": "Домовитись про оренду.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "W piątek"
+      ],
+      "words": [
+        {
+          "cs": "Wynajmuję mieszkanie",
+          "uk": "я винайму квартиру",
+          "say": "винаймує мєшканє",
+          "exCs": "Cześć, wynajmuję mieszkanie w centrum.",
+          "exUk": "Привіт, я здаю квартиру в центрі."
+        },
+        {
+          "cs": "Szukam mieszkania",
+          "uk": "шукаю квартиру",
+          "say": "шукам мєшканя",
+          "exCs": "Cześć, szukam mieszkania od tygodnia.",
+          "exUk": "Привіт, шукаю квартиру вже тиждень."
+        },
+        {
+          "cs": "Pokój do wynajęcia",
+          "uk": "кімната в оренду",
+          "say": "покуй до винаєнчя",
+          "exCs": "Cześć, mam pokój do wynajęcia.",
+          "exUk": "Привіт, в мене є кімната в оренду."
+        },
+        {
+          "cs": "Czynsz miesięczny",
+          "uk": "щомісячна оренда",
+          "say": "чинш мєсєнчни",
+          "exCs": "Cześć, czynsz miesięczny jest wysoki.",
+          "exUk": "Привіт, щомісячна оренда висока."
+        },
+        {
+          "cs": "Wpłać kaucję",
+          "uk": "внеси заставу",
+          "say": "вплач кауцє",
+          "exCs": "Cześć, wpłać kaucję w piątek.",
+          "exUk": "Привіт, внеси заставу в п’ятницю."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «я винайму квартиру»?",
+          "right": "Wynajmuję mieszkanie w centrum.",
+          "wrong": [
+            "Szukam mieszkania od tygodnia.",
+            "Mam pokój do wynajęcia."
+          ],
+          "why": "Wynajmuję mieszkanie — я винайму квартиру."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «оренда» без діакритики.",
+          "sentence": "Cześć, czynsz miesięczny jest ___.",
+          "answers": [
+            "wysoki"
+          ],
+          "hint": "Шість літер, починається на w.",
+          "why": "Czynsz miesięczny — щомісячна оренда."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Внеси заставу.",
+          "sentence": "Cześć, [wpłać kaucję|szukam mieszkania] w piątek.",
+          "why": "Wpłać kaucję — внеси заставу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Внеси заставу.",
+          "right": "Cześć, wpłać kaucję w piątek.",
+          "wrong": [
+            "Cześć, piątek w kaucję wpłać.",
+            "wpłać kaucję w piątek, cześć."
+          ],
+          "why": "Wpłać kaucję — внеси заставу."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, шукаю квартиру вже тиждень». Почни зі слова «Cześć».",
+          "sentence": "Cześć, szukam mieszkania od tygodnia.",
+          "why": "Szukam mieszkania — шукаю квартиру."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я винайму квартиру",
+              "Wynajmuję mieszkanie"
+            ],
+            [
+              "шукаю квартиру",
+              "Szukam mieszkania"
+            ],
+            [
+              "кімната в оренду",
+              "Pokój do wynajęcia"
+            ],
+            [
+              "щомісячна оренда",
+              "Czynsz miesięczny"
+            ],
+            [
+              "внеси заставу",
+              "Wpłać kaucję"
+            ]
+          ],
+          "why": "Це про Оренда."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Szukam mieszkania. Pokój do wynajęcia. Pada deszcz dzisiaj.",
+          "statement": "Це про Оренда.",
+          "answer": true,
+          "why": "Pokój do wynajęcia — кімната в оренду."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Оголошення.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, mam pokój do wynajęcia."
+            ]
+          ],
+          "right": "Ти кажеш: «кімната в оренду».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Pokój do wynajęcia — кімната в оренду."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Квартира: кімнати",
+      "goal": "Поговорити на тему «Квартира: кімнати».",
+      "repeat": [
+        "Duży pokój",
+        "Włącz światło",
+        "Wyłącz światło",
+        "Otwórz okno",
+        "Wynajmuję mieszkanie",
+        "Szukam mieszkania",
+        "Pokój do wynajęcia"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, otwórz okno, jest gorąco.",
+            "Ty: Jasne. Włącz światło, jest ciemno.",
+            "Kolega: Gdzie jest lampa?",
+            "Ty: Tam, na stole.",
+            "Kolega: Dzięki."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, jest ciemno i gorąco."
+            ],
+            [
+              "Ty",
+              "Cześć, wyłącz światło, proszę."
+            ]
+          ],
+          "right": "Ти кажеш: «вимкни світло».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Wyłącz światło — вимкни світло."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, відчини вікно, жарко». Почни зі слова «Cześć».",
+          "sentence": "Cześć, otwórz okno, jest gorąco.",
+          "why": "Otwórz okno — відчини вікно."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти просиш відчинити вікно",
+              "Włącz światło"
+            ],
+            [
+              "Ти просиш вимкнути світло",
+              "Wynajmuję mieszkanie"
+            ],
+            [
+              "Ти кажеш, що тут нове ліжко",
+              "Szukam mieszkania"
+            ],
+            [
+              "Ти показуєш стару шафу",
+              "Pokój do wynajęcia"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Кімната в оренду.",
+          "right": "Cześć, mam pokój do wynajęcia.",
+          "wrong": [
+            "Cześć, wynajęcia do pokój mam.",
+            "mam pokój do wynajęcia, cześć."
+          ],
+          "why": "Pokój do wynajęcia — кімната в оренду."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Wyłącz światło. Pokój do wynajęcia. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Pokój do wynajęcia — кімната в оренду."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я винайму квартиру»?",
+          "right": "Wynajmuję mieszkanie",
+          "wrong": [
+            "Włącz światło",
+            "Duży pokój"
+          ],
+          "why": "Wynajmuję mieszkanie — я винайму квартиру."
+        }
+      ]
+    },
+    {
+      "title": "Що є в квартирі",
+      "goal": "Спитати, що є в квартирі.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Niestety"
+      ],
+      "words": [
+        {
+          "cs": "Jest ogrzewanie",
+          "uk": "є опалення",
+          "say": "єст огжеванє",
+          "exCs": "Cześć, w mieszkaniu jest ogrzewanie.",
+          "exUk": "Привіт, у квартирі є опалення."
+        },
+        {
+          "cs": "Gorąca woda",
+          "uk": "гаряча вода",
+          "say": "горонца вода",
+          "exCs": "Cześć, gorąca woda jest cały dzień.",
+          "exUk": "Привіт, гаряча вода є цілий день."
+        },
+        {
+          "cs": "Jest balkon",
+          "uk": "є балкон",
+          "say": "єст балкон",
+          "exCs": "Cześć, w sypialni jest balkon.",
+          "exUk": "Привіт, у спальні є балкон."
+        },
+        {
+          "cs": "Nie ma windy",
+          "uk": "ліфта нема",
+          "say": "нє ма вінди",
+          "exCs": "Cześć, niestety nie ma windy.",
+          "exUk": "Привіт, на жаль, ліфта нема."
+        },
+        {
+          "cs": "Cicha okolica",
+          "uk": "тиха околиця",
+          "say": "чіха околіца",
+          "exCs": "Cześć, to jest cicha okolica.",
+          "exUk": "Привіт, це тиха околиця."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «є опалення»?",
+          "right": "W mieszkaniu jest ogrzewanie.",
+          "wrong": [
+            "Gorąca woda jest cały dzień.",
+            "W sypialni jest balkon."
+          ],
+          "why": "Jest ogrzewanie — є опалення."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тиха околиця.",
+          "sentence": "Cześć, to jest [cicha okolica|gorąca woda].",
+          "why": "Cicha okolica — тиха околиця."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Тиха околиця.",
+          "right": "Cześć, to jest cicha okolica.",
+          "wrong": [
+            "Cześć, okolica cicha jest to.",
+            "to jest cicha okolica, cześć."
+          ],
+          "why": "Cicha okolica — тиха околиця."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, гаряча вода є цілий день». Почни зі слова «Cześć».",
+          "sentence": "Cześć, gorąca woda jest cały dzień.",
+          "why": "Gorąca woda — гаряча вода."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "є опалення",
+              "Jest ogrzewanie"
+            ],
+            [
+              "гаряча вода",
+              "Gorąca woda"
+            ],
+            [
+              "є балкон",
+              "Jest balkon"
+            ],
+            [
+              "ліфта нема",
+              "Nie ma windy"
+            ],
+            [
+              "тиха околиця",
+              "Cicha okolica"
+            ]
+          ],
+          "why": "Це про Що є в квартирі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Gorąca woda. Jest balkon. Pada deszcz dzisiaj.",
+          "statement": "Це про Що є в квартирі.",
+          "answer": true,
+          "why": "Jest balkon — є балкон."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Огляд квартири.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, w sypialni jest balkon."
+            ]
+          ],
+          "right": "Ти кажеш: «є балкон».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Jest balkon — є балкон."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «ліфт» без діакритики.",
+          "sentence": "Cześć, niestety nie ma ___.",
+          "answers": [
+            "windy"
+          ],
+          "hint": "П’ять літер, починається на w.",
+          "why": "Nie ma windy — ліфта нема."
+        }
+      ]
+    },
+    {
+      "title": "Щось зламалось",
+      "goal": "Повідомити про несправність.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Niestety",
+        "Proszę"
+      ],
+      "words": [
+        {
+          "cs": "Kran cieknie",
+          "uk": "кран тече",
+          "say": "кран чєкнє",
+          "exCs": "Cześć, kran cieknie od rana.",
+          "exUk": "Привіт, кран тече від ранку."
+        },
+        {
+          "cs": "Nie ma prądu",
+          "uk": "нема струму",
+          "say": "нє ма понду",
+          "exCs": "Cześć, niestety nie ma prądu.",
+          "exUk": "Привіт, на жаль, струму нема."
+        },
+        {
+          "cs": "Zepsuty zamek",
+          "uk": "зламаний замок",
+          "say": "зепсути замек",
+          "exCs": "Cześć, to jest zepsuty zamek.",
+          "exUk": "Привіт, це зламаний замок."
+        },
+        {
+          "cs": "Zepsuta lodówka",
+          "uk": "зламаний холодильник",
+          "say": "зепсута лодувка",
+          "exCs": "Cześć, tutaj jest zepsuta lodówka.",
+          "exUk": "Привіт, тут зламаний холодильник."
+        },
+        {
+          "cs": "Wezwij hydraulika",
+          "uk": "виклич сантехніка",
+          "say": "везвий гидраулика",
+          "exCs": "Cześć, wezwij hydraulika, proszę.",
+          "exUk": "Привіт, виклич сантехніка, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «кран тече»?",
+          "right": "Kran cieknie od rana.",
+          "wrong": [
+            "Niestety nie ma prądu.",
+            "To jest zepsuty zamek."
+          ],
+          "why": "Kran cieknie — кран тече."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Виклич сантехніка.",
+          "right": "Cześć, wezwij hydraulika, proszę.",
+          "wrong": [
+            "Cześć, proszę hydraulika, wezwij.",
+            "wezwij hydraulika, proszę, cześć."
+          ],
+          "why": "Wezwij hydraulika — виклич сантехніка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, на жаль, струму нема». Почни зі слова «Cześć».",
+          "sentence": "Cześć, niestety nie ma prądu.",
+          "why": "Nie ma prądu — нема струму."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кран тече",
+              "Kran cieknie"
+            ],
+            [
+              "нема струму",
+              "Nie ma prądu"
+            ],
+            [
+              "зламаний замок",
+              "Zepsuty zamek"
+            ],
+            [
+              "зламаний холодильник",
+              "Zepsuta lodówka"
+            ],
+            [
+              "виклич сантехніка",
+              "Wezwij hydraulika"
+            ]
+          ],
+          "why": "Це про Щось зламалось."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nie ma prądu. Zepsuty zamek. Pada deszcz dzisiaj.",
+          "statement": "Це про Щось зламалось.",
+          "answer": true,
+          "why": "Zepsuty zamek — зламаний замок."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Квартира.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, to jest zepsuty zamek."
+            ]
+          ],
+          "right": "Ти кажеш: «зламаний замок».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Zepsuty zamek — зламаний замок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «кран» без діакритики.",
+          "sentence": "Cześć, tutaj jest zepsuta ___.",
+          "answers": [
+            "lodowka"
+          ],
+          "hint": "Сім літер, починається на l.",
+          "why": "Zepsuta lodówka — зламаний холодильник."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Виклич сантехніка.",
+          "sentence": "Cześć, [wezwij hydraulika|nie ma prądu], proszę.",
+          "why": "Wezwij hydraulika — виклич сантехніка."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Квартира: кімнати",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Duży pokój",
+        "Mała kuchnia",
+        "Włącz światło",
+        "Wynajmuję mieszkanie",
+        "Nie ma windy",
+        "Kran cieknie"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Квартира: кімнати",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, szukam mieszkania."
+            ],
+            [
+              "Kolega",
+              "Mam pokój do wynajęcia, jest cicha okolica."
+            ],
+            [
+              "Ja",
+              "A czynsz miesięczny?"
+            ],
+            [
+              "Kolega",
+              "Nie jest drogo, jest ogrzewanie."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Квартира: кімнати",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Duży pokój: це Квартира: кімнати."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Wynajmuję mieszkanie w centrum. Jest balkon, ale nie ma windy.",
+          "question": "Що пише друг?",
+          "right": "що здає квартиру в центрі з балконом, але без ліфта",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Duży pokój — велика кімната."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Mała lampa»?",
+          "right": "мала лампа",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Mała lampa — мала лампа."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "велика кімната",
+              "Duży pokój"
+            ],
+            [
+              "мала кухня",
+              "Mała kuchnia"
+            ],
+            [
+              "увімкни світло",
+              "Włącz światło"
+            ],
+            [
+              "я винайму квартиру",
+              "Wynajmuję mieszkanie"
+            ]
+          ],
+          "why": "Це фрази на тему «Квартира: кімнати»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Кран тече.",
+          "right": "Cześć, kran cieknie od rana.",
+          "wrong": [
+            "Cześć, rana od cieknie kran.",
+            "kran cieknie od rana, cześć."
+          ],
+          "why": "Kran cieknie — кран тече."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Super, szukam mieszkania. Czy jest gorąca woda?",
+          "question": "Що пишеш ти?",
+          "right": "що шукає квартиру й питає про гарячу воду",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Włącz światło — увімкни світло."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Duży pokój. Mała kuchnia. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Duży pokój — велика кімната."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Квартира: кімнати",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Nie ma prądu",
+        "Zepsuty zamek",
+        "Zepsuta lodówka",
+        "Wezwij hydraulika",
+        "Gorąca woda",
+        "Nie ma windy",
+        "Kran cieknie"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "нема струму",
+              "Nie ma prądu"
+            ],
+            [
+              "зламаний замок",
+              "Zepsuty zamek"
+            ],
+            [
+              "зламаний холодильник",
+              "Zepsuta lodówka"
+            ],
+            [
+              "виклич сантехніка",
+              "Wezwij hydraulika"
+            ],
+            [
+              "гаряча вода",
+              "Gorąca woda"
+            ]
+          ],
+          "why": "Це фрази на тему «Квартира: кімнати»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, kran cieknie.",
+            "Kolega: Wezwij hydraulika.",
+            "Ty: I nie ma prądu.",
+            "Kolega: Spokojnie, zaraz pomogę."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «зламаний замок»?",
+          "right": "Zepsuty zamek",
+          "wrong": [
+            "Nie ma prądu",
+            "Gorąca woda"
+          ],
+          "why": "Zepsuty zamek — зламаний замок."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, nie ma prądu. Zepsuta lodówka.",
+          "statement": "Це про Квартира: кімнати.",
+          "answer": true,
+          "why": "Nie ma prądu — нема струму."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ліфта нема.",
+          "right": "Cześć, niestety nie ma windy.",
+          "wrong": [
+            "Cześć, windy ma nie niestety.",
+            "niestety nie ma windy, cześć."
+          ],
+          "why": "Nie ma windy — ліфта нема."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, {kran} cieknie.",
+            "Cześć, nie ma {prądu}.",
+            "Cześć, to jest zepsuta {lodówka}."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, темно, увімкни світло». Почни зі слова «Cześć».",
+          "sentence": "Cześć, jest ciemno, włącz światło.",
+          "why": "Kran cieknie — кран тече."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «кран» без діакритики.",
+          "sentence": "Cześć, ___ cieknie od wczoraj.",
+          "answers": [
+            "kran"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Nie ma prądu — нема струму."
+        }
+      ]
+    }
+  ]
+}
