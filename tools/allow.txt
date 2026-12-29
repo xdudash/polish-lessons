@@ -799,3 +799,6 @@ spadla
 doswiadczenie
 zawiodla
 podlodze
+pomoge
+urazic
+cieplo
