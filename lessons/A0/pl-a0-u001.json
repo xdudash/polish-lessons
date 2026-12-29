@@ -1,0 +1,1330 @@
+{
+  "id": "pl-a0-u001",
+  "lessons": [
+    {
+      "title": "Привіт і бувай",
+      "goal": "Привітатися й попрощатися.",
+      "repeat": [],
+      "words": [
+        {
+          "cs": "Cześć",
+          "uk": "привіт",
+          "say": "чешч",
+          "exCs": "Cześć, cześć, miło cię widzieć.",
+          "exUk": "Привіт, привіт, радий тебе бачити."
+        },
+        {
+          "cs": "Pa",
+          "uk": "бувай",
+          "say": "па",
+          "exCs": "Cześć, pa, wracam do domu.",
+          "exUk": "Привіт, бувай, я йду додому."
+        },
+        {
+          "cs": "Do jutra",
+          "uk": "до завтра",
+          "say": "до ютра",
+          "exCs": "Cześć, już idę, do jutra.",
+          "exUk": "Привіт, я вже йду, до завтра."
+        },
+        {
+          "cs": "Na razie",
+          "uk": "до скорого",
+          "say": "на ражє",
+          "exCs": "Cześć, no to na razie.",
+          "exUk": "Привіт, ну то до скорого."
+        },
+        {
+          "cs": "Do zobaczenia",
+          "uk": "до зустрічі",
+          "say": "до зобаченя",
+          "exCs": "Cześć, do zobaczenia w piątek.",
+          "exUk": "Привіт, до зустрічі в п’ятницю."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «привіт»?",
+          "right": "Cześć, miło cię widzieć.",
+          "wrong": [
+            "Pa, wracam do domu.",
+            "Już idę, do jutra."
+          ],
+          "why": "Cześć — привіт."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "привіт",
+              "Cześć"
+            ],
+            [
+              "бувай",
+              "Pa"
+            ],
+            [
+              "до завтра",
+              "Do jutra"
+            ],
+            [
+              "до скорого",
+              "Na razie"
+            ],
+            [
+              "до зустрічі",
+              "Do zobaczenia"
+            ]
+          ],
+          "why": "Це про прощання."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pa. Do jutra. Pada deszcz dzisiaj.",
+          "statement": "Це про прощання.",
+          "answer": true,
+          "why": "Do jutra — до завтра."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На вулиці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, ja już muszę iść."
+            ],
+            [
+              "Ty",
+              "Cześć, już idę, do jutra."
+            ]
+          ],
+          "right": "Ти кажеш: «до завтра».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Do jutra — до завтра."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «раз» без діакритики.",
+          "sentence": "Cześć, no to na ___.",
+          "answers": [
+            "razie"
+          ],
+          "hint": "П’ять літер, починається на r.",
+          "why": "Na razie — до скорого."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "До зустрічі.",
+          "sentence": "Cześć, [do zobaczenia|pa] w piątek.",
+          "why": "Do zobaczenia — до зустрічі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "До зустрічі.",
+          "right": "Cześć, do zobaczenia w piątek.",
+          "wrong": [
+            "Cześć, piątek w zobaczenia do je.",
+            "Je ahoj do zobaczenia w piątek."
+          ],
+          "why": "Do zobaczenia — до зустрічі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, бувай». Почни зі слова «Cześć».",
+          "sentence": "Cześć, pa, wracam do domu.",
+          "why": "Pa польською означає «бувай»."
+        }
+      ]
+    },
+    {
+      "title": "Дякую й вибач",
+      "goal": "Подякувати й вибачитися.",
+      "repeat": [
+        "Na razie",
+        "Cześć"
+      ],
+      "words": [
+        {
+          "cs": "Dziękuję",
+          "uk": "дякую",
+          "say": "дзенкує",
+          "exCs": "Cześć, dziękuję za pomoc.",
+          "exUk": "Привіт, дякую за допомогу."
+        },
+        {
+          "cs": "Dzięki",
+          "uk": "дяка",
+          "say": "дзенкі",
+          "exCs": "Cześć, dzięki, no to na razie.",
+          "exUk": "Привіт, дяка, ну то до скорого."
+        },
+        {
+          "cs": "Proszę",
+          "uk": "будь ласка",
+          "say": "прошє",
+          "exCs": "Cześć, proszę, siadaj.",
+          "exUk": "Привіт, будь ласка, сідай."
+        },
+        {
+          "cs": "Nie ma sprawy",
+          "uk": "нема проблем",
+          "say": "нє ма справи",
+          "exCs": "Cześć, nie ma sprawy.",
+          "exUk": "Привіт, нема проблем."
+        },
+        {
+          "cs": "Przepraszam",
+          "uk": "вибач",
+          "say": "пшепрашам",
+          "exCs": "Cześć, przepraszam za spóźnienie.",
+          "exUk": "Привіт, вибач за запізнення."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «дякую»?",
+          "right": "Dziękuję za pomoc.",
+          "wrong": [
+            "Dzięki, no to na razie.",
+            "Proszę, siadaj."
+          ],
+          "why": "Dziękuję — дякую."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dzięki. Proszę. Pada deszcz dzisiaj.",
+          "statement": "Це про ввічливість.",
+          "answer": true,
+          "why": "Proszę — будь ласка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, mogę tu usiąść?"
+            ],
+            [
+              "Ty",
+              "Cześć, proszę, siadaj."
+            ]
+          ],
+          "right": "Ти кажеш: «будь ласка».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Proszę — будь ласка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «справа» без діакритики.",
+          "sentence": "Cześć, nie ma ___.",
+          "answers": [
+            "sprawy"
+          ],
+          "hint": "Шість літер, починається на s.",
+          "why": "Nie ma sprawy — нема проблем."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Вибач.",
+          "sentence": "Cześć, [przepraszam|dzięki] za spóźnienie.",
+          "why": "Przepraszam — вибач."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Вибач.",
+          "right": "Cześć, przepraszam za spóźnienie.",
+          "wrong": [
+            "Cześć, spóźnienie za przepraszam je.",
+            "Je ahoj przepraszam za spóźnienie."
+          ],
+          "why": "Przepraszam — вибач."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, дяка». Почни зі слова «Cześć».",
+          "sentence": "Cześć, dzięki, no to na razie.",
+          "why": "Dzięki — дяка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "дякую",
+              "Dziękuję"
+            ],
+            [
+              "дяка",
+              "Dzięki"
+            ],
+            [
+              "будь ласка",
+              "Proszę"
+            ],
+            [
+              "нема проблем",
+              "Nie ma sprawy"
+            ],
+            [
+              "вибач",
+              "Przepraszam"
+            ]
+          ],
+          "why": "Це про ввічливість."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: привіт і дякую",
+      "goal": "Повторити привітання й подяку.",
+      "repeat": [
+        "Cześć",
+        "Do jutra",
+        "Na razie",
+        "Dziękuję",
+        "Dzięki",
+        "Proszę",
+        "Nie ma sprawy",
+        "Przepraszam"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "привіт",
+              "Cześć"
+            ],
+            [
+              "бувай",
+              "Pa"
+            ],
+            [
+              "до завтра",
+              "Do jutra"
+            ],
+            [
+              "дякую",
+              "Dziękuję"
+            ],
+            [
+              "дяка",
+              "Dzięki"
+            ]
+          ],
+          "why": "Це про привітання."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, proszę kawę.",
+            "Kolega: Proszę. Nie ma sprawy.",
+            "Ty: Dzięki! Na razie.",
+            "Kolega: Pa, do jutra."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «будь ласка»?",
+          "right": "Proszę",
+          "wrong": [
+            "Pa",
+            "Przepraszam"
+          ],
+          "why": "Proszę — будь ласка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć. Pa. Pada deszcz dzisiaj.",
+          "statement": "Це про привітання.",
+          "answer": true,
+          "why": "Pa польською означає «бувай»."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Привіт.",
+          "sentence": "Cześć, [cześć|dziękuję].",
+          "why": "Cześć — привіт."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «добре» без діакритики.",
+          "sentence": "Cześć, jest ___.",
+          "answers": [
+            "dobrze"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Cześć — привіт."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Привіт.",
+          "right": "Cześć, cześć, miło cię widzieć.",
+          "wrong": [
+            "Cześć, widzieć cię miło cześć, je.",
+            "Je ahoj cześć, miło cię widzieć."
+          ],
+          "why": "Cześć — привіт."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка». Почни зі слова «Cześć».",
+          "sentence": "Cześć, proszę, siadaj.",
+          "why": "Proszę — будь ласка."
+        }
+      ]
+    },
+    {
+      "title": "Добрий день і вечір",
+      "goal": "Привітатися за часом доби.",
+      "repeat": [
+        "Dziękuję",
+        "Cześć"
+      ],
+      "words": [
+        {
+          "cs": "Dzień dobry",
+          "uk": "добрий день",
+          "say": "дзєнь добри",
+          "exCs": "Cześć, w sklepie mówię dzień dobry.",
+          "exUk": "Привіт, у магазині я кажу добрий день."
+        },
+        {
+          "cs": "Dobry wieczór",
+          "uk": "добрий вечір",
+          "say": "добри вєчур",
+          "exCs": "Cześć, wieczorem mówię dobry wieczór.",
+          "exUk": "Привіт, ввечері я кажу добрий вечір."
+        },
+        {
+          "cs": "Dobranoc",
+          "uk": "на добраніч",
+          "say": "добраноц",
+          "exCs": "Cześć, mama mówi dobranoc, dziękuję.",
+          "exUk": "Привіт, мама каже на добраніч, дякую."
+        },
+        {
+          "cs": "Smacznego",
+          "uk": "смачного",
+          "say": "смачнего",
+          "exCs": "Cześć, kelner mówi smacznego.",
+          "exUk": "Привіт, офіціант каже смачного."
+        },
+        {
+          "cs": "Wszystkiego dobrego",
+          "uk": "усього найкращого",
+          "say": "всистьєго добрего",
+          "exCs": "Cześć, na urodziny mówię wszystkiego dobrego.",
+          "exUk": "Привіт, на день народження я кажу усього найкращого."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «добрий день»?",
+          "right": "W sklepie mówię dzień dobry.",
+          "wrong": [
+            "Wieczorem mówię dobry wieczór.",
+            "Mama mówi dobranoc, dziękuję."
+          ],
+          "why": "Dzień dobry — добрий день."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, co mówi mama wieczorem?"
+            ],
+            [
+              "Ty",
+              "Cześć, mama mówi dobranoc, dziękuję."
+            ]
+          ],
+          "right": "Ти кажеш: «на добраніч».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Dobranoc — на добраніч."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «смачного» без діакритики.",
+          "sentence": "Cześć, kelner mówi ___.",
+          "answers": [
+            "smacznego"
+          ],
+          "hint": "Дев’ять літер, починається на s.",
+          "why": "Smacznego — смачного."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Усього найкращого.",
+          "sentence": "Cześć, na urodziny mówię [wszystkiego dobrego|dobry wieczór].",
+          "why": "Wszystkiego dobrego — усього найкращого."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Усього найкращого.",
+          "right": "Cześć, na urodziny mówię wszystkiego dobrego.",
+          "wrong": [
+            "Cześć, dobrego wszystkiego mówię urodziny na je.",
+            "Je ahoj na urodziny mówię wszystkiego dobrego."
+          ],
+          "why": "Wszystkiego dobrego — усього найкращого."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, добрий вечір». Почни зі слова «Cześć».",
+          "sentence": "Cześć, wieczorem mówię dobry wieczór.",
+          "why": "Dobry wieczór — добрий вечір."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "добрий день",
+              "Dzień dobry"
+            ],
+            [
+              "добрий вечір",
+              "Dobry wieczór"
+            ],
+            [
+              "на добраніч",
+              "Dobranoc"
+            ],
+            [
+              "смачного",
+              "Smacznego"
+            ],
+            [
+              "усього найкращого",
+              "Wszystkiego dobrego"
+            ]
+          ],
+          "why": "Це про час доби."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobry wieczór. Dobranoc. Pada deszcz dzisiaj.",
+          "statement": "Це про час доби.",
+          "answer": true,
+          "why": "Dobranoc — на добраніч."
+        }
+      ]
+    },
+    {
+      "title": "Як справи",
+      "goal": "Запитати про справи.",
+      "repeat": [
+        "Dziękuję",
+        "Cześć"
+      ],
+      "words": [
+        {
+          "cs": "Jak się masz",
+          "uk": "як справи",
+          "say": "як сє маш",
+          "exCs": "Cześć, jak się masz dzisiaj?",
+          "exUk": "Привіт, як справи сьогодні?"
+        },
+        {
+          "cs": "Dobrze",
+          "uk": "добре",
+          "say": "добже",
+          "exCs": "Cześć, jest dobrze.",
+          "exUk": "Привіт, все добре."
+        },
+        {
+          "cs": "Tak",
+          "uk": "так",
+          "say": "так",
+          "exCs": "Cześć, tak, to ja.",
+          "exUk": "Привіт, так, це я."
+        },
+        {
+          "cs": "Super",
+          "uk": "чудово",
+          "say": "супер",
+          "exCs": "Cześć, jest super.",
+          "exUk": "Привіт, все чудово."
+        },
+        {
+          "cs": "Nie",
+          "uk": "ні",
+          "say": "ньє",
+          "exCs": "Cześć, nie, dziękuję.",
+          "exUk": "Привіт, ні, дякую."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «як справи»?",
+          "right": "Jak się masz dzisiaj?",
+          "wrong": [
+            "Jest dobrze.",
+            "Tak, to ja."
+          ],
+          "why": "Jak się masz — як справи."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «чудово» без діакритики.",
+          "sentence": "Cześć, jest ___.",
+          "answers": [
+            "super"
+          ],
+          "hint": "П’ять літер, починається на s.",
+          "why": "Super — чудово."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ні.",
+          "sentence": "Cześć, [nie|dobrze], dziękuję.",
+          "why": "Nie польською означає «ні»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ні.",
+          "right": "Cześć, nie, dziękuję.",
+          "wrong": [
+            "Cześć, dziękuję nie, je.",
+            "Je ahoj nie, dziękuję."
+          ],
+          "why": "Nie польською означає «ні»."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, добре». Почни зі слова «Cześć».",
+          "sentence": "Cześć, jest dobrze.",
+          "why": "Dobrze — добре."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "як справи",
+              "Jak się masz"
+            ],
+            [
+              "добре",
+              "Dobrze"
+            ],
+            [
+              "так",
+              "Tak"
+            ],
+            [
+              "чудово",
+              "Super"
+            ],
+            [
+              "ні",
+              "Nie"
+            ]
+          ],
+          "why": "Це про настрій."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrze. Tak. Pada deszcz dzisiaj.",
+          "statement": "Це про настрій.",
+          "answer": true,
+          "why": "Tak польською означає «так»."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Зі знайомим.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, to ty, Anna?"
+            ],
+            [
+              "Ty",
+              "Cześć, tak, to ja."
+            ]
+          ],
+          "right": "Ти кажеш: «так».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Tak польською означає «так»."
+        }
+      ]
+    },
+    {
+      "title": "Розмова з другом",
+      "goal": "Привітатися й розповісти про себе.",
+      "repeat": [
+        "Cześć",
+        "Na razie",
+        "Dziękuję",
+        "Dzień dobry",
+        "Dobry wieczór",
+        "Dobranoc",
+        "Jak się masz",
+        "Dobrze"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, jak się masz?",
+            "Ty: Dobrze, dziękuję. A ty?",
+            "Kolega: Super! Skąd jesteś?",
+            "Ty: Jestem z Ukrainy. Miło mi.",
+            "Kolega: Mi też. Na razie!"
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У дворі.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, co mówisz wieczorem?"
+            ],
+            [
+              "Ty",
+              "Cześć, wieczorem mówię dobry wieczór."
+            ]
+          ],
+          "right": "Ти кажеш: «добрий вечір».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Dobry wieczór — добрий вечір."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, на добраніч». Почни зі слова «Cześć».",
+          "sentence": "Cześć, mama mówi dobranoc, dziękuję.",
+          "why": "Dobranoc — на добраніч."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти заходиш до магазину",
+              "Dzień dobry"
+            ],
+            [
+              "Тебе питають про справи",
+              "Jak się masz"
+            ],
+            [
+              "Все добре",
+              "Dobrze"
+            ],
+            [
+              "Ти погоджуєшся",
+              "Tak"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Так.",
+          "right": "Cześć, tak, to ja.",
+          "wrong": [
+            "Cześć, ja to tak, je.",
+            "Je ahoj tak, to ja."
+          ],
+          "why": "Tak польською означає «так»."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobry wieczór. Tak. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Tak польською означає «так»."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «як справи»?",
+          "right": "Jak się masz",
+          "wrong": [
+            "Dzień dobry",
+            "Cześć"
+          ],
+          "why": "Jak się masz — як справи."
+        }
+      ]
+    },
+    {
+      "title": "Знайомство",
+      "goal": "Назвати себе й країну.",
+      "repeat": [
+        "Dziękuję",
+        "Cześć"
+      ],
+      "words": [
+        {
+          "cs": "Jestem",
+          "uk": "я є",
+          "say": "єстем",
+          "exCs": "Cześć, dziękuję, jestem Anna.",
+          "exUk": "Привіт, дякую, я Анна."
+        },
+        {
+          "cs": "Nazywam się",
+          "uk": "мене звати",
+          "say": "називам сє",
+          "exCs": "Cześć, nazywam się Piotr.",
+          "exUk": "Привіт, мене звати Петро."
+        },
+        {
+          "cs": "Miło mi",
+          "uk": "приємно познайомитись",
+          "say": "міво мі",
+          "exCs": "Cześć, miło mi cię poznać.",
+          "exUk": "Привіт, приємно познайомитись."
+        },
+        {
+          "cs": "Z Ukrainy",
+          "uk": "з України",
+          "say": "з україни",
+          "exCs": "Cześć, jestem z Ukrainy.",
+          "exUk": "Привіт, я з України."
+        },
+        {
+          "cs": "Skąd jesteś",
+          "uk": "звідки ти",
+          "say": "сконт єстеш",
+          "exCs": "Cześć, skąd jesteś, Anno?",
+          "exUk": "Привіт, звідки ти, Анно?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «я є»?",
+          "right": "Dziękuję, jestem Anna.",
+          "wrong": [
+            "Nazywam się Piotr.",
+            "Miło mi cię poznać."
+          ],
+          "why": "Jestem — я є."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Звідки ти.",
+          "sentence": "Cześć, [skąd jesteś|nazywam się], Anno?",
+          "why": "Skąd jesteś — звідки ти."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Звідки ти.",
+          "right": "Cześć, skąd jesteś, Anno?",
+          "wrong": [
+            "Cześć, Anno? jesteś, skąd je.",
+            "Je ahoj skąd jesteś, Anno?."
+          ],
+          "why": "Skąd jesteś — звідки ти."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мене звати». Почни зі слова «Cześć».",
+          "sentence": "Cześć, nazywam się Piotr.",
+          "why": "Nazywam się — мене звати."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я є",
+              "Jestem"
+            ],
+            [
+              "мене звати",
+              "Nazywam się"
+            ],
+            [
+              "приємно познайомитись",
+              "Miło mi"
+            ],
+            [
+              "з України",
+              "Z Ukrainy"
+            ],
+            [
+              "звідки ти",
+              "Skąd jesteś"
+            ]
+          ],
+          "why": "Це про знайомство."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nazywam się. Miło mi. Pada deszcz dzisiaj.",
+          "statement": "Це про знайомство.",
+          "answer": true,
+          "why": "Miło mi — приємно познайомитись."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На вечірці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, jestem Piotr."
+            ],
+            [
+              "Ty",
+              "Cześć, miło mi cię poznać."
+            ]
+          ],
+          "right": "Ти кажеш: «приємно познайомитись».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Miło mi — приємно познайомитись."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «України» без діакритики.",
+          "sentence": "Cześć, jestem z ___.",
+          "answers": [
+            "ukrainy"
+          ],
+          "hint": "Сім літер, починається на u.",
+          "why": "Z Ukrainy — з України."
+        }
+      ]
+    },
+    {
+      "title": "Не розумію",
+      "goal": "Попросити повторити.",
+      "repeat": [
+        "Proszę",
+        "Jestem",
+        "Cześć"
+      ],
+      "words": [
+        {
+          "cs": "Rozumiem",
+          "uk": "розумію",
+          "say": "розумєм",
+          "exCs": "Cześć, tak, rozumiem.",
+          "exUk": "Привіт, так, розумію."
+        },
+        {
+          "cs": "Nie rozumiem",
+          "uk": "не розумію",
+          "say": "ньє розумєм",
+          "exCs": "Cześć, nie rozumiem tego.",
+          "exUk": "Привіт, не розумію цього."
+        },
+        {
+          "cs": "Mówię po polsku",
+          "uk": "я говорю польською",
+          "say": "мувє по польску",
+          "exCs": "Cześć, trochę mówię po polsku.",
+          "exUk": "Привіт, я трохи говорю польською."
+        },
+        {
+          "cs": "Jeszcze raz",
+          "uk": "ще раз",
+          "say": "єшче рас",
+          "exCs": "Cześć, proszę jeszcze raz.",
+          "exUk": "Привіт, прошу ще раз."
+        },
+        {
+          "cs": "Proszę powoli",
+          "uk": "будь ласка повільно",
+          "say": "прошє повольі",
+          "exCs": "Cześć, proszę powoli, jestem nowy.",
+          "exUk": "Привіт, будь ласка повільно, я новенький."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «розумію»?",
+          "right": "Tak, rozumiem.",
+          "wrong": [
+            "Nie rozumiem tego.",
+            "Trochę mówię po polsku."
+          ],
+          "why": "Rozumiem — розумію."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Будь ласка повільно.",
+          "right": "Cześć, proszę powoli, jestem nowy.",
+          "wrong": [
+            "Cześć, nowy jestem powoli, proszę je.",
+            "Je ahoj proszę powoli, jestem nowy."
+          ],
+          "why": "Proszę powoli — будь ласка повільно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, не розумію». Почни зі слова «Cześć».",
+          "sentence": "Cześć, nie rozumiem tego.",
+          "why": "Nie rozumiem — не розумію."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "розумію",
+              "Rozumiem"
+            ],
+            [
+              "не розумію",
+              "Nie rozumiem"
+            ],
+            [
+              "я говорю польською",
+              "Mówię po polsku"
+            ],
+            [
+              "ще раз",
+              "Jeszcze raz"
+            ],
+            [
+              "будь ласка повільно",
+              "Proszę powoli"
+            ]
+          ],
+          "why": "Це про розуміння."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nie rozumiem. Mówię po polsku. Pada deszcz dzisiaj.",
+          "statement": "Це про розуміння.",
+          "answer": true,
+          "why": "Mówię po polsku — я говорю польською."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, mówisz po polsku?"
+            ],
+            [
+              "Ty",
+              "Cześć, trochę mówię po polsku."
+            ]
+          ],
+          "right": "Ти кажеш: «я говорю польською».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Mówię po polsku — я говорю польською."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «раз» без діакритики.",
+          "sentence": "Cześć, proszę jeszcze ___.",
+          "answers": [
+            "raz"
+          ],
+          "hint": "Три літери, починається на r.",
+          "why": "Jeszcze raz — ще раз."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Будь ласка повільно.",
+          "sentence": "Cześć, [proszę powoli|nie rozumiem], jestem nowy.",
+          "why": "Proszę powoli — будь ласка повільно."
+        }
+      ]
+    },
+    {
+      "title": "З життя: чат з другом",
+      "goal": "Прочитати чат із другом.",
+      "repeat": [
+        "Cześć",
+        "Pa",
+        "Dziękuję",
+        "Dzień dobry",
+        "Jak się masz",
+        "Rozumiem"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Чат з другом",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, jak się masz?"
+            ],
+            [
+              "Kolega",
+              "Super. A ty?"
+            ],
+            [
+              "Ja",
+              "Dobrze, dzięki. Na razie!"
+            ],
+            [
+              "Kolega",
+              "Pa, do jutra."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "розмова з другом",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Cześć: це розмова з другом."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Jak się masz? Super, dzięki. Do zobaczenia w piątek.",
+          "question": "Що пише друг?",
+          "right": "що в нього все чудово й чекає на зустріч",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Cześć — привіт."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Przepraszam»?",
+          "right": "вибач",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Przepraszam — вибач."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "привіт",
+              "Cześć"
+            ],
+            [
+              "бувай",
+              "Pa"
+            ],
+            [
+              "добрий день",
+              "Dzień dobry"
+            ],
+            [
+              "як справи",
+              "Jak się masz"
+            ]
+          ],
+          "why": "Це привітання."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Розумію.",
+          "right": "Cześć, tak, rozumiem.",
+          "wrong": [
+            "Cześć, rozumiem tak, je.",
+            "Je ahoj tak, rozumiem."
+          ],
+          "why": "Rozumiem — розумію."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Dobrze, dziękuję. Miło mi cię poznać. Do jutra.",
+          "question": "Що пишеш ти?",
+          "right": "що в тебе добре й ти радий знайомству",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Dzień dobry — добрий день."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć. Pa. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Cześć — привіт."
+        }
+      ]
+    },
+    {
+      "title": "Гра: привіт і розуміння",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Nie rozumiem",
+        "Mówię po polsku",
+        "Jeszcze raz",
+        "Proszę powoli",
+        "Nazywam się",
+        "Z Ukrainy",
+        "Rozumiem"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "не розумію",
+              "Nie rozumiem"
+            ],
+            [
+              "я говорю польською",
+              "Mówię po polsku"
+            ],
+            [
+              "ще раз",
+              "Jeszcze raz"
+            ],
+            [
+              "будь ласка повільно",
+              "Proszę powoli"
+            ],
+            [
+              "мене звати",
+              "Nazywam się"
+            ]
+          ],
+          "why": "Це фрази про розуміння."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, mówię po polsku.",
+            "Ty: Nie rozumiem. Jeszcze raz, proszę.",
+            "Kolega: Dobrze. Powoli.",
+            "Ty: Rozumiem. Dzięki!"
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я говорю польською»?",
+          "right": "Mówię po polsku",
+          "wrong": [
+            "Nie rozumiem",
+            "Nazywam się"
+          ],
+          "why": "Mówię po polsku — я говорю польською."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, nie rozumiem. Jeszcze raz.",
+          "statement": "Це про розуміння.",
+          "answer": true,
+          "why": "Nie rozumiem — не розумію."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "З України.",
+          "right": "Cześć, jestem z Ukrainy.",
+          "wrong": [
+            "Cześć, Ukrainy z jestem je.",
+            "Je ahoj jestem z Ukrainy."
+          ],
+          "why": "Z Ukrainy — з України."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Cześć}, jak się masz?",
+            "Nie ma {sprawy}.",
+            "Jeszcze {raz}, proszę."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це добре». Почни зі слова «Dziękuję».",
+          "sentence": "Dziękuję, to jest super.",
+          "why": "Rozumiem — розумію."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «тего» без діакритики.",
+          "sentence": "Cześć, nie rozumiem ___.",
+          "answers": [
+            "tego"
+          ],
+          "hint": "Чотири літери, починається на t.",
+          "why": "Nie rozumiem — не розумію."
+        }
+      ]
+    }
+  ]
+}
