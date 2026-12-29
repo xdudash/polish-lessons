@@ -347,3 +347,6 @@ wstawac
 zamknac
 zatrzasnac
 wloze
+ciemnosc
+lezec
+zgasic
