@@ -859,3 +859,5 @@ streamować
 zalacznik
 місцезнаходженням
 папкою
+gosciem
+mediow
