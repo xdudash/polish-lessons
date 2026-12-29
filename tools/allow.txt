@@ -572,3 +572,7 @@ zycie
 zylem
 doradzic
 nastroj
+lysy
+umiesniony
+wasy
+wygladac
