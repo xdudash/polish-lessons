@@ -672,3 +672,4 @@ pierwszenstwo
 artykulu
 sasiadow
 swiata
+rozwiazanie
