@@ -652,3 +652,4 @@ pamieci
 powerbank
 przedluzacz
 przedluzajacy
+glowy
