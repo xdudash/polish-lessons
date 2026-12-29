@@ -1,0 +1,1343 @@
+{
+  "id": "pl-a0-u015",
+  "lessons": [
+    {
+      "title": "Моя професія",
+      "goal": "Сказати, ким працюєш.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Pracuję"
+      ],
+      "words": [
+        {
+          "cs": "Pracuję jako kierowca",
+          "uk": "я працюю водієм",
+          "say": "працує яко кєровца",
+          "exCs": "Cześć, pracuję jako kierowca w firmie.",
+          "exUk": "Привіт, я працюю водієм у фірмі."
+        },
+        {
+          "cs": "Pracuję jako kucharz",
+          "uk": "я працюю кухарем",
+          "say": "працує яко кухаж",
+          "exCs": "Cześć, pracuję jako kucharz w restauracji.",
+          "exUk": "Привіт, я працюю кухарем у ресторані."
+        },
+        {
+          "cs": "Pracuję jako sprzedawca",
+          "uk": "я працюю продавцем",
+          "say": "працує яко спшедавца",
+          "exCs": "Cześć, pracuję jako sprzedawca w sklepie.",
+          "exUk": "Привіт, я працюю продавцем у магазині."
+        },
+        {
+          "cs": "Pracuję jako kelner",
+          "uk": "я працюю офіціантом",
+          "say": "працує яко кельнер",
+          "exCs": "Cześć, pracuję jako kelner.",
+          "exUk": "Привіт, я працюю офіціантом."
+        },
+        {
+          "cs": "Pracuję jako sprzątaczka",
+          "uk": "я працюю прибиральницею",
+          "say": "працує яко спшонтачка",
+          "exCs": "Cześć, pracuję jako sprzątaczka w hotelu.",
+          "exUk": "Привіт, я працюю прибиральницею в готелі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «я працюю водієм»?",
+          "right": "Pracuję jako kierowca w firmie.",
+          "wrong": [
+            "Pracuję jako kucharz w restauracji.",
+            "Pracuję jako sprzedawca w sklepie."
+          ],
+          "why": "Pracuję jako kierowca — я працюю водієм."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я працюю водієм",
+              "Pracuję jako kierowca"
+            ],
+            [
+              "я працюю кухарем",
+              "Pracuję jako kucharz"
+            ],
+            [
+              "я працюю продавцем",
+              "Pracuję jako sprzedawca"
+            ],
+            [
+              "я працюю офіціантом",
+              "Pracuję jako kelner"
+            ],
+            [
+              "я працюю прибиральницею",
+              "Pracuję jako sprzątaczka"
+            ]
+          ],
+          "why": "Це про Моя професія."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pracuję jako kucharz. Pracuję jako sprzedawca. Pada deszcz dzisiaj.",
+          "statement": "Це про Моя професія.",
+          "answer": true,
+          "why": "Pracuję jako sprzedawca — я працюю продавцем."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Знайомство.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, pracuję jako sprzedawca w sklepie."
+            ]
+          ],
+          "right": "Ти кажеш: «я працюю продавцем».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Pracuję jako sprzedawca — я працюю продавцем."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «офіціант» без діакритики.",
+          "sentence": "Cześć, pracuję jako ___.",
+          "answers": [
+            "kelner"
+          ],
+          "hint": "Шість літер, починається на k.",
+          "why": "Pracuję jako kelner — я працюю офіціантом."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я працюю прибиральницею.",
+          "sentence": "Cześć, [pracuję jako sprzątaczka|pracuję jako kucharz] w hotelu.",
+          "why": "Pracuję jako sprzątaczka — я працюю прибиральницею."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я працюю прибиральницею.",
+          "right": "Cześć, pracuję jako sprzątaczka w hotelu.",
+          "wrong": [
+            "Cześć, hotelu w sprzątaczka jako pracuję.",
+            "pracuję jako sprzątaczka w hotelu, cześć."
+          ],
+          "why": "Pracuję jako sprzątaczka — я працюю прибиральницею."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я працюю кухарем у ресторані». Почни зі слова «Cześć».",
+          "sentence": "Cześć, pracuję jako kucharz w restauracji.",
+          "why": "Pracuję jako kucharz — я працюю кухарем."
+        }
+      ]
+    },
+    {
+      "title": "Де я працюю",
+      "goal": "Назвати місце роботи.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Pracuję",
+        "Blisko"
+      ],
+      "words": [
+        {
+          "cs": "W fabryce",
+          "uk": "на фабриці",
+          "say": "в фабрице",
+          "exCs": "Cześć, mój brat pracuje w fabryce.",
+          "exUk": "Привіт, мій брат працює на фабриці."
+        },
+        {
+          "cs": "W magazynie",
+          "uk": "на складі",
+          "say": "в магазинє",
+          "exCs": "Cześć, ona pracuje w magazynie.",
+          "exUk": "Привіт, вона працює на складі."
+        },
+        {
+          "cs": "Na budowie",
+          "uk": "на будові",
+          "say": "на будовє",
+          "exCs": "Cześć, on pracuje na budowie.",
+          "exUk": "Привіт, він працює на будові."
+        },
+        {
+          "cs": "W restauracji",
+          "uk": "у ресторані",
+          "say": "в рестаурацьї",
+          "exCs": "Cześć, pracuję w restauracji blisko.",
+          "exUk": "Привіт, я працюю в ресторані поруч."
+        },
+        {
+          "cs": "W biurze",
+          "uk": "в офісі",
+          "say": "в бюже",
+          "exCs": "Cześć, mama pracuje w biurze.",
+          "exUk": "Привіт, мама працює в офісі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «на фабриці»?",
+          "right": "Mój brat pracuje w fabryce.",
+          "wrong": [
+            "Ona pracuje w magazynie.",
+            "On pracuje na budowie."
+          ],
+          "why": "W fabryce — на фабриці."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "W magazynie. Na budowie. Pada deszcz dzisiaj.",
+          "statement": "Це про Де я працюю.",
+          "answer": true,
+          "why": "Na budowie — на будові."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Розмова.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, on pracuje na budowie."
+            ]
+          ],
+          "right": "Ти кажеш: «на будові».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Na budowie — на будові."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «поруч» без діакритики.",
+          "sentence": "Cześć, pracuję w restauracji ___.",
+          "answers": [
+            "blisko"
+          ],
+          "hint": "Шість літер, починається на b.",
+          "why": "W restauracji — у ресторані."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "В офісі.",
+          "sentence": "Cześć, mama pracuje [w biurze|w magazynie].",
+          "why": "W biurze — в офісі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "В офісі.",
+          "right": "Cześć, mama pracuje w biurze.",
+          "wrong": [
+            "Cześć, biurze w pracuje mama.",
+            "mama pracuje w biurze, cześć."
+          ],
+          "why": "W biurze — в офісі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, вона працює на складі». Почни зі слова «Cześć».",
+          "sentence": "Cześć, ona pracuje w magazynie.",
+          "why": "W magazynie — на складі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "на фабриці",
+              "W fabryce"
+            ],
+            [
+              "на складі",
+              "W magazynie"
+            ],
+            [
+              "на будові",
+              "Na budowie"
+            ],
+            [
+              "у ресторані",
+              "W restauracji"
+            ],
+            [
+              "в офісі",
+              "W biurze"
+            ]
+          ],
+          "why": "Це про Де я працюю."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Я працюю",
+      "goal": "Повторити: Я працюю.",
+      "repeat": [
+        "Pracuję jako kierowca",
+        "Pracuję jako kucharz",
+        "Pracuję jako sprzedawca",
+        "W fabryce",
+        "W magazynie",
+        "Na budowie",
+        "W restauracji",
+        "W biurze"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я працюю водієм",
+              "Pracuję jako kierowca"
+            ],
+            [
+              "я працюю кухарем",
+              "Pracuję jako kucharz"
+            ],
+            [
+              "я працюю продавцем",
+              "Pracuję jako sprzedawca"
+            ],
+            [
+              "на фабриці",
+              "W fabryce"
+            ],
+            [
+              "на складі",
+              "W magazynie"
+            ]
+          ],
+          "why": "Це про Я працюю."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, kim pracujesz?",
+            "Kolega: Pracuję jako kucharz w restauracji.",
+            "Ty: A gdzie to jest?",
+            "Kolega: Blisko, w centrum."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «на будові»?",
+          "right": "Na budowie",
+          "wrong": [
+            "Pracuję jako kucharz",
+            "W biurze"
+          ],
+          "why": "Na budowie — на будові."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pracuję jako kierowca. Pracuję jako kucharz. Pada deszcz dzisiaj.",
+          "statement": "Це про Я працюю.",
+          "answer": true,
+          "why": "Pracuję jako kucharz — я працюю кухарем."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я працюю водієм.",
+          "sentence": "Cześć, [pracuję jako kierowca|w fabryce].",
+          "why": "Pracuję jako kierowca — я працюю водієм."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «працюю» без діакритики.",
+          "sentence": "Cześć, ja ___ w sklepie.",
+          "answers": [
+            "pracuje"
+          ],
+          "hint": "Сім літер, починається на p.",
+          "why": "Pracuję jako kierowca — я працюю водієм."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я працюю водієм.",
+          "right": "Cześć, pracuję jako kierowca w firmie.",
+          "wrong": [
+            "Cześć, firmie w kierowca jako pracuję.",
+            "pracuję jako kierowca w firmie, cześć."
+          ],
+          "why": "Pracuję jako kierowca — я працюю водієм."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, він працює на будові». Почни зі слова «Cześć».",
+          "sentence": "Cześć, on pracuje na budowie.",
+          "why": "Na budowie — на будові."
+        }
+      ]
+    },
+    {
+      "title": "Години й зміни",
+      "goal": "Розповісти про графік.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Pracuję",
+        "Zadzwoń"
+      ],
+      "words": [
+        {
+          "cs": "Pracuję od rana",
+          "uk": "я працюю з ранку",
+          "say": "працує од рана",
+          "exCs": "Cześć, dzisiaj pracuję od rana.",
+          "exUk": "Привіт, сьогодні працюю з ранку."
+        },
+        {
+          "cs": "Do wieczora",
+          "uk": "до вечора",
+          "say": "до вєчора",
+          "exCs": "Cześć, pracuję do wieczora.",
+          "exUk": "Привіт, працюю до вечора."
+        },
+        {
+          "cs": "Na zmianie",
+          "uk": "на зміні",
+          "say": "на змєнє",
+          "exCs": "Cześć, jestem na zmianie, zadzwoń później.",
+          "exUk": "Привіт, я на зміні, зателефонуй пізніше."
+        },
+        {
+          "cs": "Zmiana nocna",
+          "uk": "нічна зміна",
+          "say": "змяна ноцна",
+          "exCs": "Cześć, zmiana nocna jest w piątek.",
+          "exUk": "Привіт, в п’ятницю в мене нічна зміна."
+        },
+        {
+          "cs": "Mam wolne",
+          "uk": "в мене вихідний",
+          "say": "мам вольне",
+          "exCs": "Cześć, jutro mam wolne.",
+          "exUk": "Привіт, завтра в мене вихідний."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «я працюю з ранку»?",
+          "right": "Dzisiaj pracuję od rana.",
+          "wrong": [
+            "Pracuję do wieczora.",
+            "Jestem na zmianie, zadzwoń później."
+          ],
+          "why": "Pracuję od rana — я працюю з ранку."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Розмова.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, jestem na zmianie, zadzwoń później."
+            ]
+          ],
+          "right": "Ти кажеш: «на зміні».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Na zmianie — на зміні."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вихідний» без діакритики.",
+          "sentence": "Cześć, zmiana nocna jest w ___.",
+          "answers": [
+            "piatek"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Zmiana nocna — нічна зміна."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "В мене вихідний.",
+          "sentence": "Cześć, jutro [mam wolne|do wieczora].",
+          "why": "Mam wolne — в мене вихідний."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "В мене вихідний.",
+          "right": "Cześć, jutro mam wolne.",
+          "wrong": [
+            "Cześć, wolne mam jutro.",
+            "jutro mam wolne, cześć."
+          ],
+          "why": "Mam wolne — в мене вихідний."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, працюю до вечора». Почни зі слова «Cześć».",
+          "sentence": "Cześć, pracuję do wieczora.",
+          "why": "Do wieczora — до вечора."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я працюю з ранку",
+              "Pracuję od rana"
+            ],
+            [
+              "до вечора",
+              "Do wieczora"
+            ],
+            [
+              "на зміні",
+              "Na zmianie"
+            ],
+            [
+              "нічна зміна",
+              "Zmiana nocna"
+            ],
+            [
+              "в мене вихідний",
+              "Mam wolne"
+            ]
+          ],
+          "why": "Це про Години й зміни."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Do wieczora. Na zmianie. Pada deszcz dzisiaj.",
+          "statement": "Це про Години й зміни.",
+          "answer": true,
+          "why": "Na zmianie — на зміні."
+        }
+      ]
+    },
+    {
+      "title": "Шеф і колеги",
+      "goal": "Говорити про людей на роботі.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "W biurze",
+        "Z Gruzji"
+      ],
+      "words": [
+        {
+          "cs": "Mój szef",
+          "uk": "мій начальник",
+          "say": "муй шеф",
+          "exCs": "Cześć, mój szef jest miły.",
+          "exUk": "Привіт, мій начальник милий."
+        },
+        {
+          "cs": "Moja szefowa",
+          "uk": "моя начальниця",
+          "say": "моя шефова",
+          "exCs": "Cześć, moja szefowa jest w biurze.",
+          "exUk": "Привіт, моя начальниця в офісі."
+        },
+        {
+          "cs": "Nowy kolega",
+          "uk": "новий колега",
+          "say": "нови колега",
+          "exCs": "Cześć, nowy kolega jest z Gruzji.",
+          "exUk": "Привіт, новий колега з Грузії."
+        },
+        {
+          "cs": "Cała ekipa",
+          "uk": "вся команда",
+          "say": "чава екіпа",
+          "exCs": "Cześć, cała ekipa jest tutaj.",
+          "exUk": "Привіт, вся команда тут."
+        },
+        {
+          "cs": "Pierwszy dzień",
+          "uk": "перший день",
+          "say": "пєршви джєнь",
+          "exCs": "Cześć, dzisiaj jest pierwszy dzień w pracy.",
+          "exUk": "Привіт, сьогодні перший день на роботі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «мій начальник»?",
+          "right": "Mój szef jest miły.",
+          "wrong": [
+            "Moja szefowa jest w biurze.",
+            "Nowy kolega jest z Gruzji."
+          ],
+          "why": "Mój szef — мій начальник."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «команда» без діакритики.",
+          "sentence": "Cześć, cała ekipa jest ___.",
+          "answers": [
+            "tutaj"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Cała ekipa — вся команда."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Перший день.",
+          "sentence": "Cześć, dzisiaj jest [pierwszy dzień|moja szefowa] w pracy.",
+          "why": "Pierwszy dzień — перший день."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Перший день.",
+          "right": "Cześć, dzisiaj jest pierwszy dzień w pracy.",
+          "wrong": [
+            "Cześć, pracy w dzień pierwszy jest dzisiaj.",
+            "dzisiaj jest pierwszy dzień w pracy, cześć."
+          ],
+          "why": "Pierwszy dzień — перший день."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, моя начальниця в офісі». Почни зі слова «Cześć».",
+          "sentence": "Cześć, moja szefowa jest w biurze.",
+          "why": "Moja szefowa — моя начальниця."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мій начальник",
+              "Mój szef"
+            ],
+            [
+              "моя начальниця",
+              "Moja szefowa"
+            ],
+            [
+              "новий колега",
+              "Nowy kolega"
+            ],
+            [
+              "вся команда",
+              "Cała ekipa"
+            ],
+            [
+              "перший день",
+              "Pierwszy dzień"
+            ]
+          ],
+          "why": "Це про Шеф і колеги."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Moja szefowa. Nowy kolega. Pada deszcz dzisiaj.",
+          "statement": "Це про Шеф і колеги.",
+          "answer": true,
+          "why": "Nowy kolega — новий колега."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Офіс.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, nowy kolega jest z Gruzji."
+            ]
+          ],
+          "right": "Ти кажеш: «новий колега».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Nowy kolega — новий колега."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Я працюю",
+      "goal": "Поговорити на тему «Я працюю».",
+      "repeat": [
+        "Pracuję jako kierowca",
+        "Pracuję od rana",
+        "Do wieczora",
+        "Na zmianie",
+        "Mam wolne",
+        "Mój szef",
+        "Moja szefowa",
+        "Nowy kolega"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, do której pracujesz?",
+            "Ty: Do wieczora, mam zmianę.",
+            "Kolega: A jutro?",
+            "Ty: Jutro mam wolne.",
+            "Kolega: Super, odpocznij."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, jak ci idzie w pracy?"
+            ],
+            [
+              "Ty",
+              "Cześć, pracuję do wieczora."
+            ]
+          ],
+          "right": "Ти кажеш: «до вечора».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Do wieczora — до вечора."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я на зміні, зателефонуй пізніше». Почни зі слова «Cześć».",
+          "sentence": "Cześć, jestem na zmianie, zadzwoń później.",
+          "why": "Na zmianie — на зміні."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти кажеш, що працюєш у магазині",
+              "Pracuję od rana"
+            ],
+            [
+              "Ти кажеш, що працюєш до вечора",
+              "Mój szef"
+            ],
+            [
+              "Ти кажеш, що в тебе нічна зміна",
+              "Moja szefowa"
+            ],
+            [
+              "Ти кажеш, що завтра вихідний",
+              "Nowy kolega"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Новий колега.",
+          "right": "Cześć, nowy kolega jest z Gruzji.",
+          "wrong": [
+            "Cześć, Gruzji z jest kolega nowy.",
+            "nowy kolega jest z Gruzji, cześć."
+          ],
+          "why": "Nowy kolega — новий колега."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Do wieczora. Nowy kolega. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Nowy kolega — новий колега."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «мій начальник»?",
+          "right": "Mój szef",
+          "wrong": [
+            "Pracuję od rana",
+            "Pracuję jako kierowca"
+          ],
+          "why": "Mój szef — мій начальник."
+        }
+      ]
+    },
+    {
+      "title": "Що робити",
+      "goal": "Зрозуміти прості розпорядження.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Zacznij pracę",
+          "uk": "починай роботу",
+          "say": "зачніш працє",
+          "exCs": "Cześć, zacznij pracę o ósmej.",
+          "exUk": "Привіт, починай роботу о восьмій."
+        },
+        {
+          "cs": "Skończ pracę",
+          "uk": "закінчуй роботу",
+          "say": "скуйч працє",
+          "exCs": "Cześć, skończ pracę o piątej.",
+          "exUk": "Привіт, закінчуй роботу о п’ятій."
+        },
+        {
+          "cs": "Zrób przerwę",
+          "uk": "зроби перерву",
+          "say": "зруб пшервє",
+          "exCs": "Cześć, zrób przerwę, jesteś zmęczony.",
+          "exUk": "Привіт, зроби перерву, ти втомився."
+        },
+        {
+          "cs": "Pomóż koledze",
+          "uk": "допоможи колезі",
+          "say": "помуж колєдже",
+          "exCs": "Cześć, pomóż koledze, proszę.",
+          "exUk": "Привіт, допоможи колезі, будь ласка."
+        },
+        {
+          "cs": "Umyj podłogę",
+          "uk": "помий підлогу",
+          "say": "умий подвоге",
+          "exCs": "Cześć, umyj podłogę w kuchni.",
+          "exUk": "Привіт, помий підлогу на кухні."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «починай роботу»?",
+          "right": "Zacznij pracę o ósmej.",
+          "wrong": [
+            "Skończ pracę o piątej.",
+            "Zrób przerwę, jesteś zmęczony."
+          ],
+          "why": "Zacznij pracę — починай роботу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Помий підлогу.",
+          "sentence": "Cześć, [umyj podłogę|skończ pracę] w kuchni.",
+          "why": "Umyj podłogę — помий підлогу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Помий підлогу.",
+          "right": "Cześć, umyj podłogę w kuchni.",
+          "wrong": [
+            "Cześć, kuchni w podłogę umyj.",
+            "umyj podłogę w kuchni, cześć."
+          ],
+          "why": "Umyj podłogę — помий підлогу."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, закінчуй роботу о п’ятій». Почни зі слова «Cześć».",
+          "sentence": "Cześć, skończ pracę o piątej.",
+          "why": "Skończ pracę — закінчуй роботу."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "починай роботу",
+              "Zacznij pracę"
+            ],
+            [
+              "закінчуй роботу",
+              "Skończ pracę"
+            ],
+            [
+              "зроби перерву",
+              "Zrób przerwę"
+            ],
+            [
+              "допоможи колезі",
+              "Pomóż koledze"
+            ],
+            [
+              "помий підлогу",
+              "Umyj podłogę"
+            ]
+          ],
+          "why": "Це про Що робити."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Skończ pracę. Zrób przerwę. Pada deszcz dzisiaj.",
+          "statement": "Це про Що робити.",
+          "answer": true,
+          "why": "Zrób przerwę — зроби перерву."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Робота.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, zrób przerwę, jesteś zmęczony."
+            ]
+          ],
+          "right": "Ти кажеш: «зроби перерву».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Zrób przerwę — зроби перерву."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «колезі» без діакритики.",
+          "sentence": "Cześć, pomóż koledze, ___.",
+          "answers": [
+            "prosze"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Pomóż koledze — допоможи колезі."
+        }
+      ]
+    },
+    {
+      "title": "Графік і виплата",
+      "goal": "Зрозуміти слова про графік і гроші.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "W piątek",
+        "W biurze"
+      ],
+      "words": [
+        {
+          "cs": "Podpisz umowę",
+          "uk": "підпиши договір",
+          "say": "подпіш умове",
+          "exCs": "Cześć, podpisz umowę w biurze.",
+          "exUk": "Привіт, підпиши договір в офісі."
+        },
+        {
+          "cs": "Grafik pracy",
+          "uk": "графік роботи",
+          "say": "графік праци",
+          "exCs": "Cześć, grafik pracy jest na ścianie.",
+          "exUk": "Привіт, графік роботи на стіні."
+        },
+        {
+          "cs": "Wypłata w piątek",
+          "uk": "виплата в п’ятницю",
+          "say": "випвата в пьонтек",
+          "exCs": "Cześć, wypłata w piątek, super.",
+          "exUk": "Привіт, виплата в п’ятницю, чудово."
+        },
+        {
+          "cs": "Dzień wolny",
+          "uk": "вихідний день",
+          "say": "джєнь вольни",
+          "exCs": "Cześć, jutro mam dzień wolny.",
+          "exUk": "Привіт, завтра в мене вихідний день."
+        },
+        {
+          "cs": "Nadgodziny",
+          "uk": "понаднормова робота",
+          "say": "надгоджіни",
+          "exCs": "Cześć, dzisiaj są nadgodziny.",
+          "exUk": "Привіт, сьогодні понаднормова робота."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «підпиши договір»?",
+          "right": "Podpisz umowę w biurze.",
+          "wrong": [
+            "Grafik pracy jest na ścianie.",
+            "Wypłata w piątek, super."
+          ],
+          "why": "Podpisz umowę — підпиши договір."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Понаднормова робота.",
+          "right": "Cześć, dzisiaj są nadgodziny.",
+          "wrong": [
+            "Cześć, nadgodziny są dzisiaj.",
+            "dzisiaj są nadgodziny, cześć."
+          ],
+          "why": "Nadgodziny — понаднормова робота."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, графік роботи на стіні». Почни зі слова «Cześć».",
+          "sentence": "Cześć, grafik pracy jest na ścianie.",
+          "why": "Grafik pracy — графік роботи."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "підпиши договір",
+              "Podpisz umowę"
+            ],
+            [
+              "графік роботи",
+              "Grafik pracy"
+            ],
+            [
+              "виплата в п’ятницю",
+              "Wypłata w piątek"
+            ],
+            [
+              "вихідний день",
+              "Dzień wolny"
+            ],
+            [
+              "понаднормова робота",
+              "Nadgodziny"
+            ]
+          ],
+          "why": "Це про Графік і виплата."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Grafik pracy. Wypłata w piątek. Pada deszcz dzisiaj.",
+          "statement": "Це про Графік і виплата.",
+          "answer": true,
+          "why": "Wypłata w piątek — виплата в п’ятницю."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Офіс.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, wypłata w piątek, super."
+            ]
+          ],
+          "right": "Ти кажеш: «виплата в п’ятницю».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Wypłata w piątek — виплата в п’ятницю."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вихідний» без діакритики.",
+          "sentence": "Cześć, jutro mam dzień ___.",
+          "answers": [
+            "wolny"
+          ],
+          "hint": "П’ять літер, починається на w.",
+          "why": "Dzień wolny — вихідний день."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Понаднормова робота.",
+          "sentence": "Cześć, dzisiaj są [nadgodziny|grafik pracy].",
+          "why": "Nadgodziny — понаднормова робота."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Я працюю",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Pracuję jako kierowca",
+        "Pracuję jako kucharz",
+        "Pracuję od rana",
+        "Mój szef",
+        "Podpisz umowę",
+        "Pierwszy dzień",
+        "Grafik pracy",
+        "Gdzie jest"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Я працюю",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, dzisiaj pierwszy dzień w pracy."
+            ],
+            [
+              "Kolega",
+              "Super! Cała ekipa jest tutaj."
+            ],
+            [
+              "Ja",
+              "Gdzie jest mój szef?"
+            ],
+            [
+              "Kolega",
+              "W biurze. Podpisz umowę."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Я працюю",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Pracuję jako kierowca: це Я працюю."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Jutro zaczynamy o ósmej. Grafik pracy jest w biurze, pamiętaj.",
+          "question": "Що пише друг?",
+          "right": "що завтра початок о восьмій і графік у офісі",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Pracuję jako kierowca — я працюю водієм."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «W biurze»?",
+          "right": "в офісі",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "W biurze — в офісі."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "я працюю водієм",
+              "Pracuję jako kierowca"
+            ],
+            [
+              "я працюю кухарем",
+              "Pracuję jako kucharz"
+            ],
+            [
+              "я працюю з ранку",
+              "Pracuję od rana"
+            ],
+            [
+              "мій начальник",
+              "Mój szef"
+            ]
+          ],
+          "why": "Це фрази на тему «Я працюю»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Підпиши договір.",
+          "right": "Cześć, podpisz umowę w biurze.",
+          "wrong": [
+            "Cześć, biurze w umowę podpisz.",
+            "podpisz umowę w biurze, cześć."
+          ],
+          "why": "Podpisz umowę — підпиши договір."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Dziękuję, będę na czas. Mam nadgodziny w piątek.",
+          "question": "Що пишеш ти?",
+          "right": "що буде вчасно й у п’ятницю понаднормові",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Pracuję od rana — я працюю з ранку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pracuję jako kierowca. Pracuję jako kucharz. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Pracuję jako kierowca — я працюю водієм."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Я працюю",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Grafik pracy",
+        "Wypłata w piątek",
+        "Dzień wolny",
+        "Nadgodziny",
+        "Skończ pracę",
+        "Pomóż koledze",
+        "Podpisz umowę"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "графік роботи",
+              "Grafik pracy"
+            ],
+            [
+              "виплата в п’ятницю",
+              "Wypłata w piątek"
+            ],
+            [
+              "вихідний день",
+              "Dzień wolny"
+            ],
+            [
+              "понаднормова робота",
+              "Nadgodziny"
+            ],
+            [
+              "закінчуй роботу",
+              "Skończ pracę"
+            ]
+          ],
+          "why": "Це фрази на тему «Я працюю»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, mam wolne w piątek?",
+            "Kolega: Nie, w piątek wypłata.",
+            "Ty: A w sobotę?",
+            "Kolega: W sobotę dzień wolny."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «виплата в п’ятницю»?",
+          "right": "Wypłata w piątek",
+          "wrong": [
+            "Grafik pracy",
+            "Skończ pracę"
+          ],
+          "why": "Wypłata w piątek — виплата в п’ятницю."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, grafik pracy. Dzień wolny.",
+          "statement": "Це про Я працюю.",
+          "answer": true,
+          "why": "Grafik pracy — графік роботи."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Допоможи колезі.",
+          "right": "Cześć, pomóż koledze, proszę.",
+          "wrong": [
+            "Cześć, proszę koledze, pomóż.",
+            "pomóż koledze, proszę, cześć."
+          ],
+          "why": "Pomóż koledze — допоможи колезі."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, pracuję {jako} kierowca.",
+            "Cześć, mam {wolne} jutro.",
+            "Cześć, to jest mój {szef}."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, сьогодні мій перший день». Почни зі слова «Cześć».",
+          "sentence": "Cześć, dzisiaj jest mój pierwszy dzień.",
+          "why": "Podpisz umowę — підпиши договір."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вихідний» без діакритики.",
+          "sentence": "Cześć, w piątek mam dzień ___.",
+          "answers": [
+            "wolny"
+          ],
+          "hint": "П’ять літер, починається на w.",
+          "why": "Grafik pracy — графік роботи."
+        }
+      ]
+    }
+  ]
+}
