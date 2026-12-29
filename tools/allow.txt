@@ -693,3 +693,4 @@ wymiane
 isc
 odchodza
 uwage
+zmoknac
