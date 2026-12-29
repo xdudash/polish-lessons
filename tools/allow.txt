@@ -340,3 +340,10 @@ naladowac
 odebrac
 zajeta
 telefonowac
+budzic
+opoznienie
+ubiore
+wstawac
+zamknac
+zatrzasnac
+wloze
