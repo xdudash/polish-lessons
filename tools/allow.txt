@@ -359,3 +359,7 @@ podwyzszona
 temperature
 goracy
 smieci
+podloge
+Пропилососю
+випрю
+пропилососю
