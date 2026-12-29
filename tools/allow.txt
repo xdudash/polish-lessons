@@ -539,3 +539,5 @@ plytki
 поломки
 plame
 posprzatane
+krzeslo
+srubki
