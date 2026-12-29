@@ -694,3 +694,6 @@ isc
 odchodza
 uwage
 zmoknac
+postepow
+przeprosic
+uwaznie
