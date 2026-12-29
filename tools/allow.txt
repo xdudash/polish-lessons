@@ -94,3 +94,4 @@ snieg
 moge
 musze
 poczekac
+konczy
