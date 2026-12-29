@@ -187,3 +187,5 @@ wozek
 Прайс
 прайс
 wejsciowa
+gotowka
+placic
