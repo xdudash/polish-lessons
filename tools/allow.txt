@@ -483,3 +483,7 @@ zgloszenie
 cwicze
 plywam
 tetno
+klodka
+wkrotce
+Поломка
+зарядю
