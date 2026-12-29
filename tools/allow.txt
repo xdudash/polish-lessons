@@ -624,3 +624,5 @@ blyskawice
 spi
 дряпка
 sloneczne
+rezyser
+streamingowy
