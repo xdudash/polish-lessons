@@ -618,3 +618,4 @@ miescie
 поліцейська
 gorach
 wstepu
+pokoj
