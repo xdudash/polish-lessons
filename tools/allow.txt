@@ -930,3 +930,5 @@ npisać
 mysl
 poczatku
 mlodziezowy
+kogos
+nowosci
