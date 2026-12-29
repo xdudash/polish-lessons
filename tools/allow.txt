@@ -570,3 +570,5 @@ urodzilem
 wychowalem
 zycie
 zylem
+doradzic
+nastroj
