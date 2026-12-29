@@ -141,3 +141,8 @@ ziec
 sasiad
 wspolpracownik
 czytac
+dlugopis
+pedzel
+piornik
+Папка
+папка
