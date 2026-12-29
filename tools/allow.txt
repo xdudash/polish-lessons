@@ -333,3 +333,5 @@ zbierac
 biegac
 druzyna
 nozna
+buzka
+wyslac
