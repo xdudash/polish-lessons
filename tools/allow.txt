@@ -411,3 +411,5 @@ bawic
 samochod
 доганялки
 olowek
+fizyke
+ocene
