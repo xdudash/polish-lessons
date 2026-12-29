@@ -703,3 +703,7 @@ sluchac
 widze
 Помлазка
 помлазка
+odleglosc
+roz
+slubu
+wiernosc
