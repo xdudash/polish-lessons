@@ -384,3 +384,5 @@ maslo
 parowki
 szynke
 wedzone
+plaszcza
+wyprac
