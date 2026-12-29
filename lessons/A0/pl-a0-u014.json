@@ -1,0 +1,1336 @@
+{
+  "id": "pl-a0-u014",
+  "lessons": [
+    {
+      "title": "Обід: м’ясо й риба",
+      "goal": "Замовити обід.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Kurczak z ryżem",
+          "uk": "курка з рисом",
+          "say": "курчак з ришем",
+          "exCs": "Cześć, kurczak z ryżem jest ciepły.",
+          "exUk": "Привіт, курка з рисом тепла."
+        },
+        {
+          "cs": "Kotlet schabowy",
+          "uk": "відбивна",
+          "say": "котлет схабови",
+          "exCs": "Cześć, kotlet schabowy jest pyszny.",
+          "exUk": "Привіт, відбивна смачна."
+        },
+        {
+          "cs": "Zupa pomidorowa",
+          "uk": "томатний суп",
+          "say": "зупа помідорова",
+          "exCs": "Cześć, zupa pomidorowa jest gorąca.",
+          "exUk": "Привіт, томатний суп гарячий."
+        },
+        {
+          "cs": "Kiełbasa z grilla",
+          "uk": "ковбаса з грилю",
+          "say": "кєвбаса з гріля",
+          "exCs": "Cześć, poproszę kiełbasa z grilla.",
+          "exUk": "Привіт, будь ласка, ковбасу з грилю."
+        },
+        {
+          "cs": "Ryba z frytkami",
+          "uk": "риба з картоплею фрі",
+          "say": "риба з фритками",
+          "exCs": "Cześć, ryba z frytkami jest tania.",
+          "exUk": "Привіт, риба з картоплею фрі дешева."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «курка з рисом»?",
+          "right": "Kurczak z ryżem jest ciepły.",
+          "wrong": [
+            "Kotlet schabowy jest pyszny.",
+            "Zupa pomidorowa jest gorąca."
+          ],
+          "why": "Kurczak z ryżem — курка з рисом."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "курка з рисом",
+              "Kurczak z ryżem"
+            ],
+            [
+              "відбивна",
+              "Kotlet schabowy"
+            ],
+            [
+              "томатний суп",
+              "Zupa pomidorowa"
+            ],
+            [
+              "ковбаса з грилю",
+              "Kiełbasa z grilla"
+            ],
+            [
+              "риба з картоплею фрі",
+              "Ryba z frytkami"
+            ]
+          ],
+          "why": "Це про Обід: м’ясо й риба."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kotlet schabowy. Zupa pomidorowa. Pada deszcz dzisiaj.",
+          "statement": "Це про Обід: м’ясо й риба.",
+          "answer": true,
+          "why": "Zupa pomidorowa — томатний суп."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Їдальня.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, zupa pomidorowa jest gorąca."
+            ]
+          ],
+          "right": "Ти кажеш: «томатний суп».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Zupa pomidorowa — томатний суп."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «грилю» без діакритики.",
+          "sentence": "Cześć, poproszę kiełbasa z ___.",
+          "answers": [
+            "grilla"
+          ],
+          "hint": "Шість літер, починається на g.",
+          "why": "Kiełbasa z grilla — ковбаса з грилю."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Риба з картоплею фрі.",
+          "sentence": "Cześć, [ryba z frytkami|kotlet schabowy] jest tania.",
+          "why": "Ryba z frytkami — риба з картоплею фрі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Риба з картоплею фрі.",
+          "right": "Cześć, ryba z frytkami jest tania.",
+          "wrong": [
+            "Cześć, tania jest frytkami z ryba.",
+            "ryba z frytkami jest tania, cześć."
+          ],
+          "why": "Ryba z frytkami — риба з картоплею фрі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, відбивна смачна». Почни зі слова «Cześć».",
+          "sentence": "Cześć, kotlet schabowy jest pyszny.",
+          "why": "Kotlet schabowy — відбивна."
+        }
+      ]
+    },
+    {
+      "title": "Овочі",
+      "goal": "Назвати овочі й салати.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Świeża sałata",
+          "uk": "свіжий салат",
+          "say": "шфєжа сауата",
+          "exCs": "Cześć, świeża sałata leży w lodówce.",
+          "exUk": "Привіт, свіжий салат лежить у холодильнику."
+        },
+        {
+          "cs": "Ogórek kiszony",
+          "uk": "квашений огірок",
+          "say": "огурек кішони",
+          "exCs": "Cześć, ogórek kiszony jest kwaśny.",
+          "exUk": "Привіт, квашений огірок кислий."
+        },
+        {
+          "cs": "Duża marchewka",
+          "uk": "велика морква",
+          "say": "дужа мархевка",
+          "exCs": "Cześć, duża marchewka jest słodka.",
+          "exUk": "Привіт, велика морква солодка."
+        },
+        {
+          "cs": "Zielona papryka",
+          "uk": "зелений перець",
+          "say": "зелона паприка",
+          "exCs": "Cześć, to jest zielona papryka.",
+          "exUk": "Привіт, це зелений перець."
+        },
+        {
+          "cs": "Gotowana kapusta",
+          "uk": "варена капуста",
+          "say": "готована капуста",
+          "exCs": "Cześć, gotowana kapusta jest dobra.",
+          "exUk": "Привіт, варена капуста смачна."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «свіжий салат»?",
+          "right": "Świeża sałata leży w lodówce.",
+          "wrong": [
+            "Ogórek kiszony jest kwaśny.",
+            "Duża marchewka jest słodka."
+          ],
+          "why": "Świeża sałata — свіжий салат."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ogórek kiszony. Duża marchewka. Pada deszcz dzisiaj.",
+          "statement": "Це про Овочі.",
+          "answer": true,
+          "why": "Duża marchewka — велика морква."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Кухня.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, duża marchewka jest słodka."
+            ]
+          ],
+          "right": "Ти кажеш: «велика морква».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Duża marchewka — велика морква."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «перець» без діакритики.",
+          "sentence": "Cześć, to jest zielona ___.",
+          "answers": [
+            "papryka"
+          ],
+          "hint": "Сім літер, починається на p.",
+          "why": "Zielona papryka — зелений перець."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Варена капуста.",
+          "sentence": "Cześć, [gotowana kapusta|ogórek kiszony] jest dobra.",
+          "why": "Gotowana kapusta — варена капуста."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Варена капуста.",
+          "right": "Cześć, gotowana kapusta jest dobra.",
+          "wrong": [
+            "Cześć, dobra jest kapusta gotowana.",
+            "gotowana kapusta jest dobra, cześć."
+          ],
+          "why": "Gotowana kapusta — варена капуста."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, квашений огірок кислий». Почни зі слова «Cześć».",
+          "sentence": "Cześć, ogórek kiszony jest kwaśny.",
+          "why": "Ogórek kiszony — квашений огірок."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "свіжий салат",
+              "Świeża sałata"
+            ],
+            [
+              "квашений огірок",
+              "Ogórek kiszony"
+            ],
+            [
+              "велика морква",
+              "Duża marchewka"
+            ],
+            [
+              "зелений перець",
+              "Zielona papryka"
+            ],
+            [
+              "варена капуста",
+              "Gotowana kapusta"
+            ]
+          ],
+          "why": "Це про Овочі."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Їжа: м’ясо, фрукти, овочі",
+      "goal": "Повторити: Їжа: м’ясо, фрукти, овочі.",
+      "repeat": [
+        "Kurczak z ryżem",
+        "Kotlet schabowy",
+        "Zupa pomidorowa",
+        "Świeża sałata",
+        "Ogórek kiszony",
+        "Duża marchewka",
+        "Gotowana kapusta"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "курка з рисом",
+              "Kurczak z ryżem"
+            ],
+            [
+              "відбивна",
+              "Kotlet schabowy"
+            ],
+            [
+              "томатний суп",
+              "Zupa pomidorowa"
+            ],
+            [
+              "свіжий салат",
+              "Świeża sałata"
+            ],
+            [
+              "квашений огірок",
+              "Ogórek kiszony"
+            ]
+          ],
+          "why": "Це про Їжа: м’ясо, фрукти, овочі."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, co jemy na obiad?",
+            "Kolega: Kurczak z ryżem.",
+            "Ty: Super, a do tego świeża sałata.",
+            "Kolega: Jasne, już podaję."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «велика морква»?",
+          "right": "Duża marchewka",
+          "wrong": [
+            "Kotlet schabowy",
+            "Gotowana kapusta"
+          ],
+          "why": "Duża marchewka — велика морква."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kurczak z ryżem. Kotlet schabowy. Pada deszcz dzisiaj.",
+          "statement": "Це про Їжа: м’ясо, фрукти, овочі.",
+          "answer": true,
+          "why": "Kotlet schabowy — відбивна."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Курка з рисом.",
+          "sentence": "Cześć, [kurczak z ryżem|świeża sałata].",
+          "why": "Kurczak z ryżem — курка з рисом."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «суп» без діакритики.",
+          "sentence": "Cześć, ta ___ jest dobra.",
+          "answers": [
+            "zupa"
+          ],
+          "hint": "Чотири літери, починається на z.",
+          "why": "Kurczak z ryżem — курка з рисом."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Курка з рисом.",
+          "right": "Cześć, kurczak z ryżem jest ciepły.",
+          "wrong": [
+            "Cześć, ciepły jest ryżem z kurczak.",
+            "kurczak z ryżem jest ciepły, cześć."
+          ],
+          "why": "Kurczak z ryżem — курка з рисом."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, велика морква солодка». Почни зі слова «Cześć».",
+          "sentence": "Cześć, duża marchewka jest słodka.",
+          "why": "Duża marchewka — велика морква."
+        }
+      ]
+    },
+    {
+      "title": "Фрукти",
+      "goal": "Назвати фрукти.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Słodka truskawka",
+          "uk": "солодка полуниця",
+          "say": "свотка трускавка",
+          "exCs": "Cześć, słodka truskawka jest czerwona.",
+          "exUk": "Привіт, солодка полуниця червона."
+        },
+        {
+          "cs": "Dojrzała gruszka",
+          "uk": "стигла груша",
+          "say": "дойжава груша",
+          "exCs": "Cześć, dojrzała gruszka leży na stole.",
+          "exUk": "Привіт, стигла груша лежить на столі."
+        },
+        {
+          "cs": "Kwaśna cytryna",
+          "uk": "кисла цитрина",
+          "say": "квашна цитрина",
+          "exCs": "Cześć, kwaśna cytryna jest do herbaty.",
+          "exUk": "Привіт, кисла цитрина до чаю."
+        },
+        {
+          "cs": "Świeża pomarańcza",
+          "uk": "свіжий апельсин",
+          "say": "шфєжа поманьча",
+          "exCs": "Cześć, świeża pomarańcza jest pyszna.",
+          "exUk": "Привіт, свіжий апельсин смачний."
+        },
+        {
+          "cs": "Kiść winogron",
+          "uk": "гроно винограду",
+          "say": "кіщь віногрон",
+          "exCs": "Cześć, kiść winogron jest ciężka.",
+          "exUk": "Привіт, гроно винограду важке."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «солодка полуниця»?",
+          "right": "Słodka truskawka jest czerwona.",
+          "wrong": [
+            "Dojrzała gruszka leży na stole.",
+            "Kwaśna cytryna jest do herbaty."
+          ],
+          "why": "Słodka truskawka — солодка полуниця."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ринок.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, kwaśna cytryna jest do herbaty."
+            ]
+          ],
+          "right": "Ти кажеш: «кисла цитрина».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Kwaśna cytryna — кисла цитрина."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «лимон» без діакритики.",
+          "sentence": "Cześć, świeża pomarańcza jest ___.",
+          "answers": [
+            "pyszna"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Świeża pomarańcza — свіжий апельсин."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Гроно винограду.",
+          "sentence": "Cześć, [kiść winogron|dojrzała gruszka] jest ciężka.",
+          "why": "Kiść winogron — гроно винограду."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Гроно винограду.",
+          "right": "Cześć, kiść winogron jest ciężka.",
+          "wrong": [
+            "Cześć, ciężka jest winogron kiść.",
+            "kiść winogron jest ciężka, cześć."
+          ],
+          "why": "Kiść winogron — гроно винограду."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, стигла груша лежить на столі». Почни зі слова «Cześć».",
+          "sentence": "Cześć, dojrzała gruszka leży na stole.",
+          "why": "Dojrzała gruszka — стигла груша."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "солодка полуниця",
+              "Słodka truskawka"
+            ],
+            [
+              "стигла груша",
+              "Dojrzała gruszka"
+            ],
+            [
+              "кисла цитрина",
+              "Kwaśna cytryna"
+            ],
+            [
+              "свіжий апельсин",
+              "Świeża pomarańcza"
+            ],
+            [
+              "гроно винограду",
+              "Kiść winogron"
+            ]
+          ],
+          "why": "Це про Фрукти."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dojrzała gruszka. Kwaśna cytryna. Pada deszcz dzisiaj.",
+          "statement": "Це про Фрукти.",
+          "answer": true,
+          "why": "Kwaśna cytryna — кисла цитрина."
+        }
+      ]
+    },
+    {
+      "title": "Смак",
+      "goal": "Сказати, смачно чи ні.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Niestety",
+        "Uwaga"
+      ],
+      "words": [
+        {
+          "cs": "Pyszne",
+          "uk": "смачно",
+          "say": "пишне",
+          "exCs": "Cześć, to jest pyszne, dziękuję.",
+          "exUk": "Привіт, це смачно, дякую."
+        },
+        {
+          "cs": "Niedobre",
+          "uk": "несмачно",
+          "say": "нєдобре",
+          "exCs": "Cześć, niestety to jest niedobre.",
+          "exUk": "Привіт, на жаль, це несмачно."
+        },
+        {
+          "cs": "Za słone",
+          "uk": "занадто солоно",
+          "say": "за своне",
+          "exCs": "Cześć, zupa jest za słone.",
+          "exUk": "Привіт, суп занадто солоний."
+        },
+        {
+          "cs": "Jest ostre",
+          "uk": "гостре",
+          "say": "єст остре",
+          "exCs": "Cześć, uwaga, to jest ostre.",
+          "exUk": "Привіт, увага, це гостре."
+        },
+        {
+          "cs": "Za słodkie",
+          "uk": "занадто солодко",
+          "say": "за свотке",
+          "exCs": "Cześć, ciasto jest za słodkie.",
+          "exUk": "Привіт, торт занадто солодкий."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «смачно»?",
+          "right": "To jest pyszne, dziękuję.",
+          "wrong": [
+            "Niestety to jest niedobre.",
+            "Zupa jest za słone."
+          ],
+          "why": "Pyszne — смачно."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «гостре» без діакритики.",
+          "sentence": "Cześć, uwaga, to jest ___.",
+          "answers": [
+            "ostre"
+          ],
+          "hint": "П’ять літер, починається на o.",
+          "why": "Jest ostre — гостре."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Занадто солодко.",
+          "sentence": "Cześć, ciasto jest [za słodkie|niedobre].",
+          "why": "Za słodkie — занадто солодко."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Занадто солодко.",
+          "right": "Cześć, ciasto jest za słodkie.",
+          "wrong": [
+            "Cześć, słodkie za jest ciasto.",
+            "ciasto jest za słodkie, cześć."
+          ],
+          "why": "Za słodkie — занадто солодко."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, на жаль, це несмачно». Почни зі слова «Cześć».",
+          "sentence": "Cześć, niestety to jest niedobre.",
+          "why": "Niedobre — несмачно."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "смачно",
+              "Pyszne"
+            ],
+            [
+              "несмачно",
+              "Niedobre"
+            ],
+            [
+              "занадто солоно",
+              "Za słone"
+            ],
+            [
+              "гостре",
+              "Jest ostre"
+            ],
+            [
+              "занадто солодко",
+              "Za słodkie"
+            ]
+          ],
+          "why": "Це про Смак."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Niedobre. Za słone. Pada deszcz dzisiaj.",
+          "statement": "Це про Смак.",
+          "answer": true,
+          "why": "Za słone — занадто солоно."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Стіл.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, zupa jest za słone."
+            ]
+          ],
+          "right": "Ти кажеш: «занадто солоно».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Za słone — занадто солоно."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Їжа: м’ясо, фрукти, овочі",
+      "goal": "Поговорити на тему «Їжа: м’ясо, фрукти, овочі».",
+      "repeat": [
+        "Kurczak z ryżem",
+        "Słodka truskawka",
+        "Dojrzała gruszka",
+        "Kwaśna cytryna",
+        "Pyszne",
+        "Niedobre",
+        "Za słone",
+        "Jest ostre"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, jak ci smakuje?",
+            "Ty: Pyszne, ale jest ostre.",
+            "Kolega: Chcesz słodką truskawkę?",
+            "Ty: Tak, dziękuję.",
+            "Kolega: Smacznego."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, jak ci smakuje zupa?"
+            ],
+            [
+              "Ty",
+              "Cześć, dojrzała gruszka leży na stole."
+            ]
+          ],
+          "right": "Ти кажеш: «стигла груша».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Dojrzała gruszka — стигла груша."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, кисла цитрина до чаю». Почни зі слова «Cześć».",
+          "sentence": "Cześć, kwaśna cytryna jest do herbaty.",
+          "why": "Kwaśna cytryna — кисла цитрина."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти хвалиш їжу",
+              "Słodka truskawka"
+            ],
+            [
+              "Тобі не смакує",
+              "Pyszne"
+            ],
+            [
+              "Суп занадто солоний",
+              "Niedobre"
+            ],
+            [
+              "Ти попереджаєш про гостре",
+              "Za słone"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Занадто солоно.",
+          "right": "Cześć, zupa jest za słone.",
+          "wrong": [
+            "Cześć, słone za jest zupa.",
+            "zupa jest za słone, cześć."
+          ],
+          "why": "Za słone — занадто солоно."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dojrzała gruszka. Za słone. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Za słone — занадто солоно."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «смачно»?",
+          "right": "Pyszne",
+          "wrong": [
+            "Słodka truskawka",
+            "Kurczak z ryżem"
+          ],
+          "why": "Pyszne — смачно."
+        }
+      ]
+    },
+    {
+      "title": "Що я люблю",
+      "goal": "Сказати, що їси і що ні.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Przepraszam",
+        "Od roku"
+      ],
+      "words": [
+        {
+          "cs": "Lubię zupę",
+          "uk": "я люблю суп",
+          "say": "любє зупє",
+          "exCs": "Cześć, lubię zupę w zimie.",
+          "exUk": "Привіт, я люблю суп узимку."
+        },
+        {
+          "cs": "Nie lubię ryby",
+          "uk": "я не люблю рибу",
+          "say": "нє любє риби",
+          "exCs": "Cześć, nie lubię ryby, przepraszam.",
+          "exUk": "Привіт, я не люблю рибу, вибач."
+        },
+        {
+          "cs": "Jem wszystko",
+          "uk": "я їм усе",
+          "say": "єм фшистко",
+          "exCs": "Cześć, nie martw się, jem wszystko.",
+          "exUk": "Привіт, не хвилюйся, я їм усе."
+        },
+        {
+          "cs": "Nie jem mięsa",
+          "uk": "я не їм м’яса",
+          "say": "нє єм мєнса",
+          "exCs": "Cześć, od roku nie jem mięsa.",
+          "exUk": "Привіт, вже рік я не їм м’яса."
+        },
+        {
+          "cs": "Wolę bez cebuli",
+          "uk": "я волію без цибулі",
+          "say": "волє без цебулі",
+          "exCs": "Cześć, wolę bez cebuli.",
+          "exUk": "Привіт, я волію без цибулі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «я люблю суп»?",
+          "right": "Lubię zupę w zimie.",
+          "wrong": [
+            "Nie lubię ryby, przepraszam.",
+            "Nie martw się, jem wszystko."
+          ],
+          "why": "Lubię zupę — я люблю суп."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я волію без цибулі.",
+          "sentence": "Cześć, [wolę bez cebuli|nie lubię ryby].",
+          "why": "Wolę bez cebuli — я волію без цибулі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я волію без цибулі.",
+          "right": "Cześć, wolę bez cebuli.",
+          "wrong": [
+            "Cześć, cebuli bez wolę.",
+            "wolę bez cebuli, cześć."
+          ],
+          "why": "Wolę bez cebuli — я волію без цибулі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я не люблю рибу, вибач». Почни зі слова «Cześć».",
+          "sentence": "Cześć, nie lubię ryby, przepraszam.",
+          "why": "Nie lubię ryby — я не люблю рибу."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я люблю суп",
+              "Lubię zupę"
+            ],
+            [
+              "я не люблю рибу",
+              "Nie lubię ryby"
+            ],
+            [
+              "я їм усе",
+              "Jem wszystko"
+            ],
+            [
+              "я не їм м’яса",
+              "Nie jem mięsa"
+            ],
+            [
+              "я волію без цибулі",
+              "Wolę bez cebuli"
+            ]
+          ],
+          "why": "Це про Що я люблю."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nie lubię ryby. Jem wszystko. Pada deszcz dzisiaj.",
+          "statement": "Це про Що я люблю.",
+          "answer": true,
+          "why": "Jem wszystko — я їм усе."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Розмова за столом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, nie martw się, jem wszystko."
+            ]
+          ],
+          "right": "Ти кажеш: «я їм усе».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Jem wszystko — я їм усе."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «м’яса» без діакритики.",
+          "sentence": "Cześć, od roku nie jem ___.",
+          "answers": [
+            "miesa"
+          ],
+          "hint": "П’ять літер, починається на m.",
+          "why": "Nie jem mięsa — я не їм м’яса."
+        }
+      ]
+    },
+    {
+      "title": "Сніданок, обід, вечеря",
+      "goal": "Сказати, що їмо на яку їжу.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Na śniadanie",
+          "uk": "на сніданок",
+          "say": "на шняданє",
+          "exCs": "Cześć, na śniadanie jem jajka.",
+          "exUk": "Привіт, на сніданок їм яйця."
+        },
+        {
+          "cs": "Na obiad",
+          "uk": "на обід",
+          "say": "на обяд",
+          "exCs": "Cześć, na obiad jest zupa.",
+          "exUk": "Привіт, на обід суп."
+        },
+        {
+          "cs": "Na kolację",
+          "uk": "на вечерю",
+          "say": "на кроляцє",
+          "exCs": "Cześć, co jemy na kolację.",
+          "exUk": "Привіт, що їмо на вечерю."
+        },
+        {
+          "cs": "Mała przekąska",
+          "uk": "невеликий перекус",
+          "say": "мава пшекоцька",
+          "exCs": "Cześć, mała przekąska jest dobra.",
+          "exUk": "Привіт, невеликий перекус доречний."
+        },
+        {
+          "cs": "Gorąca zupa",
+          "uk": "гарячий суп",
+          "say": "горонца зупа",
+          "exCs": "Cześć, gorąca zupa jest na stole.",
+          "exUk": "Привіт, гарячий суп на столі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «на сніданок»?",
+          "right": "Na śniadanie jem jajka.",
+          "wrong": [
+            "Na obiad jest zupa.",
+            "Co jemy na kolację."
+          ],
+          "why": "Na śniadanie — на сніданок."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Гарячий суп.",
+          "right": "Cześć, gorąca zupa jest na stole.",
+          "wrong": [
+            "Cześć, stole na jest zupa gorąca.",
+            "gorąca zupa jest na stole, cześć."
+          ],
+          "why": "Gorąca zupa — гарячий суп."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, на обід суп». Почни зі слова «Cześć».",
+          "sentence": "Cześć, na obiad jest zupa.",
+          "why": "Na obiad — на обід."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "на сніданок",
+              "Na śniadanie"
+            ],
+            [
+              "на обід",
+              "Na obiad"
+            ],
+            [
+              "на вечерю",
+              "Na kolację"
+            ],
+            [
+              "невеликий перекус",
+              "Mała przekąska"
+            ],
+            [
+              "гарячий суп",
+              "Gorąca zupa"
+            ]
+          ],
+          "why": "Це про Сніданок, обід, вечеря."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Na obiad. Na kolację. Pada deszcz dzisiaj.",
+          "statement": "Це про Сніданок, обід, вечеря.",
+          "answer": true,
+          "why": "Na kolację — на вечерю."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Кухня.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, co jemy na kolację."
+            ]
+          ],
+          "right": "Ти кажеш: «на вечерю».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Na kolację — на вечерю."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вечерю» без діакритики.",
+          "sentence": "Cześć, mała przekąska jest ___.",
+          "answers": [
+            "dobra"
+          ],
+          "hint": "П’ять літер, починається на d.",
+          "why": "Mała przekąska — невеликий перекус."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Гарячий суп.",
+          "sentence": "Cześć, [gorąca zupa|na obiad] jest na stole.",
+          "why": "Gorąca zupa — гарячий суп."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Їжа: м’ясо, фрукти, овочі",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Kurczak z ryżem",
+        "Kotlet schabowy",
+        "Świeża sałata",
+        "Słodka truskawka",
+        "Pyszne",
+        "Nie jem mięsa",
+        "Na śniadanie"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Їжа: м’ясо, фрукти, овочі",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, co jemy na kolację?"
+            ],
+            [
+              "Kolega",
+              "Ryba z frytkami."
+            ],
+            [
+              "Ja",
+              "Nie lubię ryby, przepraszam."
+            ],
+            [
+              "Kolega",
+              "Nie szkodzi, jest gorąca zupa."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Їжа: м’ясо, фрукти, овочі",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Kurczak z ryżem: це Їжа: м’ясо, фрукти, овочі."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Na obiad jest kurczak z ryżem i świeża sałata. Smacznego!",
+          "question": "Що пише друг?",
+          "right": "що на обід курка з рисом і салат",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Kurczak z ryżem — курка з рисом."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Gotowana kapusta»?",
+          "right": "варена капуста",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Gotowana kapusta — варена капуста."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "курка з рисом",
+              "Kurczak z ryżem"
+            ],
+            [
+              "відбивна",
+              "Kotlet schabowy"
+            ],
+            [
+              "солодка полуниця",
+              "Słodka truskawka"
+            ],
+            [
+              "смачно",
+              "Pyszne"
+            ]
+          ],
+          "why": "Це фрази на тему «Їжа: м’ясо, фрукти, овочі»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "На сніданок.",
+          "right": "Cześć, na śniadanie jem jajka.",
+          "wrong": [
+            "Cześć, jajka jem śniadanie na.",
+            "na śniadanie jem jajka, cześć."
+          ],
+          "why": "Na śniadanie — на сніданок."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Super, dziękuję. Nie jem mięsa, poproszę zupę.",
+          "question": "Що пишеш ти?",
+          "right": "що не їсть м’яса й просить суп",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Słodka truskawka — солодка полуниця."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kurczak z ryżem. Kotlet schabowy. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Kurczak z ryżem — курка з рисом."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Їжа: м’ясо, фрукти, овочі",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Na obiad",
+        "Na kolację",
+        "Mała przekąska",
+        "Gorąca zupa",
+        "Nie lubię ryby",
+        "Nie jem mięsa",
+        "Na śniadanie"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "на обід",
+              "Na obiad"
+            ],
+            [
+              "на вечерю",
+              "Na kolację"
+            ],
+            [
+              "невеликий перекус",
+              "Mała przekąska"
+            ],
+            [
+              "гарячий суп",
+              "Gorąca zupa"
+            ],
+            [
+              "я не люблю рибу",
+              "Nie lubię ryby"
+            ]
+          ],
+          "why": "Це фрази на тему «Їжа: м’ясо, фрукти, овочі»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, lubisz zupę?",
+            "Kolega: Tak, ale nie lubię ostrego.",
+            "Ty: To jest pyszne i nie jest ostre.",
+            "Kolega: Super, poproszę."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «на вечерю»?",
+          "right": "Na kolację",
+          "wrong": [
+            "Na obiad",
+            "Nie lubię ryby"
+          ],
+          "why": "Na kolację — на вечерю."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, na obiad. Mała przekąska.",
+          "statement": "Це про Їжа: м’ясо, фрукти, овочі.",
+          "answer": true,
+          "why": "Na obiad — на обід."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я не їм м’яса.",
+          "right": "Cześć, od roku nie jem mięsa.",
+          "wrong": [
+            "Cześć, mięsa jem nie roku od.",
+            "od roku nie jem mięsa, cześć."
+          ],
+          "why": "Nie jem mięsa — я не їм м’яса."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, to jest {pyszne}.",
+            "Cześć, zupa jest za {słone}.",
+            "Cześć, jem {wszystko}."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я не їм м’яса». Почни зі слова «Cześć».",
+          "sentence": "Cześć, nie jem mięsa, dziękuję.",
+          "why": "Na śniadanie — на сніданок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «суп» без діакритики.",
+          "sentence": "Cześć, lubię gorącą ___ w zimie.",
+          "answers": [
+            "zupe"
+          ],
+          "hint": "Чотири літери, починається на z.",
+          "why": "Na obiad — на обід."
+        }
+      ]
+    }
+  ]
+}
