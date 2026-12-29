@@ -862,3 +862,8 @@ zalacznik
 gosciem
 mediow
 miesnie
+postac
+Закулісся
+закулісся
+зйомках
+зйомки
