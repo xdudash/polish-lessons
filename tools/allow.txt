@@ -189,3 +189,7 @@ wozek
 wejsciowa
 gotowka
 placic
+Bio
+bio
+skosztowac
+swiezy
