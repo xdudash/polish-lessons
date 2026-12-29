@@ -29,3 +29,7 @@ zamkniety
 Примірочна
 вайфай
 prosze
+piatek
+poludnie
+spie
+tydzien
