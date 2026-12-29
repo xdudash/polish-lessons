@@ -324,3 +324,9 @@ kupic
 wstazka
 dowod
 powiesc
+fotografowac
+igla
+ksiazke
+wedka
+wedrowka
+zbierac
