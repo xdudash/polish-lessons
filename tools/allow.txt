@@ -820,3 +820,5 @@ rownowage
 wedkowac
 malomowny
 zagubic
+okreslony
+oplat
