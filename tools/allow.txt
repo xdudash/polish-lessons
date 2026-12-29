@@ -67,3 +67,6 @@ sroda
 pociag
 rozklad
 taksowka
+haslo
+napisac
+wiadomosc
