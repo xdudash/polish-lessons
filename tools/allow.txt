@@ -238,3 +238,6 @@ drozka
 rzezba
 skrzyzowanie
 zakret
+bagaznik
+skrecic
+zamowic
