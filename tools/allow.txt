@@ -822,3 +822,5 @@ malomowny
 zagubic
 okreslony
 oplat
+odpadow
+wozkiem
