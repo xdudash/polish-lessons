@@ -155,3 +155,7 @@ ogorek
 sliwka
 gabka
 zamrazarka
+kieszen
+pizama
+бермуди
+мікину
