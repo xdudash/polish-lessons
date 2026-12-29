@@ -620,3 +620,4 @@ gorach
 wstepu
 pokoj
 slonca
+blyskawice
