@@ -589,3 +589,4 @@ ciemnosci
 dziecinstwo
 spasc
 liczyc
+pamietnik
