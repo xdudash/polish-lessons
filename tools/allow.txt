@@ -697,3 +697,4 @@ zmoknac
 postepow
 przeprosic
 uwaznie
+czlowiek
