@@ -151,3 +151,4 @@ lyzka
 nalesnik
 ogorek
 болтанка
+прибори
