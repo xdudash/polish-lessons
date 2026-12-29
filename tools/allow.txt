@@ -105,3 +105,5 @@ zle
 zmeczony
 duzo
 oczywiscie
+kwiecien
+pazdziernik
