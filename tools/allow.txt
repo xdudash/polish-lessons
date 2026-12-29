@@ -320,3 +320,7 @@ wytrzec
 polnoc
 polnocy
 swietowac
+kupic
+wstazka
+dowod
+powiesc
