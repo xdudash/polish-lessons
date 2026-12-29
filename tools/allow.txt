@@ -779,3 +779,4 @@ booków
 ksiazce
 ksiazek
 solowka
+artykulem
