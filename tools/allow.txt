@@ -114,3 +114,5 @@ szescdziesiat
 tysiac
 tecza
 zlocisty
+czolo
+dlon
