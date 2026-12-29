@@ -220,3 +220,7 @@ prog
 galaz
 lopata
 wiewiorka
+mlotek
+nakretka
+narzedzia
+zarowka
