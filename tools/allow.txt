@@ -317,3 +317,6 @@ gotowac
 kuchenke
 wytrzec
 варіш
+polnoc
+polnocy
+swietowac
