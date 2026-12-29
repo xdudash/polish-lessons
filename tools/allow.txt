@@ -556,3 +556,8 @@ wiadomosci
 zrodlo
 sobote
 dlugo
+dluzszy
+krotszy
+mlodszy
+slabszy
+wyzszy
