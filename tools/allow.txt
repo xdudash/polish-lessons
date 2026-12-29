@@ -546,3 +546,6 @@ wyciszyc
 Клікнути
 клікнути
 przeslac
+kolege
+udostepnic
+лайк
