@@ -467,3 +467,7 @@ gazete
 glos
 ksiazki
 rozdzial
+olowkiem
+slonce
+Орігамі
+орігамі
