@@ -601,3 +601,5 @@ czekac
 spodnice
 хенд
 хенду
+swieto
+zyczenia
