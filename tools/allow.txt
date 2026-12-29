@@ -120,3 +120,5 @@ kon
 krolik
 slon
 zaba
+goraca
+slodki
