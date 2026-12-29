@@ -827,3 +827,5 @@ wozkiem
 jakosc
 starosc
 slabosci
+slownika
+staz
