@@ -247,3 +247,8 @@ zamowic
 парковку
 поворотник
 поломку
+detka
+lancuch
+pedal
+wyscig
+прайсі
