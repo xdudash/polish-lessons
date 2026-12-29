@@ -224,3 +224,7 @@ mlotek
 nakretka
 narzedzia
 zarowka
+Wifi
+glosnik
+wifi
+wlacznik
