@@ -296,3 +296,6 @@ pomysl
 powod
 przyjsc
 zgodzic
+noz
+poprosze
+wybor
