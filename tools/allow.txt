@@ -750,3 +750,4 @@ przezycie
 glosniki
 lodzia
 pamiatek
+przestrzen
