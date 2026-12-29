@@ -354,3 +354,6 @@ dostepny
 pozniej
 znac
 zrobic
+bol
+podwyzszona
+temperature
