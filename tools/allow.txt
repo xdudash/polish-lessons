@@ -899,3 +899,5 @@ uszczelke
 Ppalony
 ppalony
 publicznosc
+pelnia
+ogrodek
