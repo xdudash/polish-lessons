@@ -487,3 +487,7 @@ klodka
 wkrotce
 Поломка
 зарядю
+cisnienie
+grype
+opieke
+zaswiadczenie
