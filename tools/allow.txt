@@ -725,3 +725,5 @@ code
 dress
 дрес
 імейл
+budzet
+dochod
