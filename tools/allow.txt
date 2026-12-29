@@ -561,3 +561,6 @@ krotszy
 mlodszy
 slabszy
 wyzszy
+cwiczenie
+tlumaczenie
+poprawic
