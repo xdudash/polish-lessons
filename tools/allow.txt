@@ -659,3 +659,6 @@ zdjecia
 wstepne
 jezykowy
 zespolem
+oddzwonic
+oferte
+rozmowe
