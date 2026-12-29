@@ -503,3 +503,6 @@ plecow
 reke
 prochnice
 zebie
+muzyke
+wczesnie
+zasnac
