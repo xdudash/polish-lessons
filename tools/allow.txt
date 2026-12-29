@@ -11,3 +11,5 @@ gruzji
 imie
 krakowie
 polsce
+bulki
+osob

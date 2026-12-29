@@ -1,0 +1,1340 @@
+{
+  "id": "pl-a0-u004",
+  "lessons": [
+    {
+      "title": "Числа 0-4",
+      "goal": "Назвати числа від нуля до чотирьох.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Zero stopni",
+          "uk": "нуль градусів",
+          "say": "зеро стопні",
+          "exCs": "Cześć, na zewnątrz jest zero stopni.",
+          "exUk": "Привіт, на вулиці нуль градусів."
+        },
+        {
+          "cs": "Jeden bilet",
+          "uk": "один квиток",
+          "say": "єден білет",
+          "exCs": "Cześć, poproszę jeden bilet.",
+          "exUk": "Привіт, будь ласка, один квиток."
+        },
+        {
+          "cs": "Dwa bilety",
+          "uk": "два квитки",
+          "say": "два білети",
+          "exCs": "Cześć, poproszę dwa bilety.",
+          "exUk": "Привіт, будь ласка, два квитки."
+        },
+        {
+          "cs": "Trzy bułki",
+          "uk": "три булки",
+          "say": "тши були",
+          "exCs": "Cześć, poproszę trzy bułki.",
+          "exUk": "Привіт, будь ласка, три булки."
+        },
+        {
+          "cs": "Cztery kawy",
+          "uk": "чотири кави",
+          "say": "чтери кави",
+          "exCs": "Cześć, w kawiarni są cztery kawy.",
+          "exUk": "Привіт, у кав’ярні чотири кави."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «нуль градусів»?",
+          "right": "Na zewnątrz jest zero stopni.",
+          "wrong": [
+            "Poproszę jeden bilet.",
+            "Poproszę dwa bilety."
+          ],
+          "why": "Zero stopni — нуль градусів."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "нуль градусів",
+              "Zero stopni"
+            ],
+            [
+              "один квиток",
+              "Jeden bilet"
+            ],
+            [
+              "два квитки",
+              "Dwa bilety"
+            ],
+            [
+              "три булки",
+              "Trzy bułki"
+            ],
+            [
+              "чотири кави",
+              "Cztery kawy"
+            ]
+          ],
+          "why": "Це про Числа 0-4."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Jeden bilet. Dwa bilety. Pada deszcz dzisiaj.",
+          "statement": "Це про Числа 0-4.",
+          "answer": true,
+          "why": "Dwa bilety — два квитки."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Кафе.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, poproszę dwa bilety."
+            ]
+          ],
+          "right": "Ти кажеш: «два квитки».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Dwa bilety — два квитки."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «булки» без діакритики.",
+          "sentence": "Cześć, poproszę trzy ___.",
+          "answers": [
+            "bulki"
+          ],
+          "hint": "П’ять літер, починається на b.",
+          "why": "Trzy bułki — три булки."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Чотири кави.",
+          "sentence": "Cześć, w kawiarni są [cztery kawy|jeden bilet].",
+          "why": "Cztery kawy — чотири кави."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Чотири кави.",
+          "right": "Cześć, w kawiarni są cztery kawy.",
+          "wrong": [
+            "Cześć, kawy cztery są kawiarni w.",
+            "w kawiarni są cztery kawy, cześć."
+          ],
+          "why": "Cztery kawy — чотири кави."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка, один квиток». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę jeden bilet.",
+          "why": "Jeden bilet — один квиток."
+        }
+      ]
+    },
+    {
+      "title": "Числа 5-9",
+      "goal": "Назвати числа від п’яти до дев’яти.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Poczekaj"
+      ],
+      "words": [
+        {
+          "cs": "Pięć minut",
+          "uk": "п’ять хвилин",
+          "say": "пєнць мінут",
+          "exCs": "Cześć, poczekaj pięć minut.",
+          "exUk": "Привіт, почекай п’ять хвилин."
+        },
+        {
+          "cs": "Sześć kluczy",
+          "uk": "шість ключів",
+          "say": "шесць клучи",
+          "exCs": "Cześć, mam sześć kluczy.",
+          "exUk": "Привіт, у мене шість ключів."
+        },
+        {
+          "cs": "Siedem dni",
+          "uk": "сім днів",
+          "say": "сєдем дні",
+          "exCs": "Cześć, w tygodniu jest siedem dni.",
+          "exUk": "Привіт, у тижні сім днів."
+        },
+        {
+          "cs": "Osiem lat",
+          "uk": "вісім років",
+          "say": "осєм лат",
+          "exCs": "Cześć, ona ma osiem lat.",
+          "exUk": "Привіт, їй вісім років."
+        },
+        {
+          "cs": "Dziewięć jajek",
+          "uk": "дев’ять яєць",
+          "say": "дзєвєнць яєк",
+          "exCs": "Cześć, poproszę dziewięć jajek.",
+          "exUk": "Привіт, будь ласка, дев’ять яєць."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «п’ять хвилин»?",
+          "right": "Poczekaj pięć minut.",
+          "wrong": [
+            "Mam sześć kluczy.",
+            "W tygodniu jest siedem dni."
+          ],
+          "why": "Pięć minut — п’ять хвилин."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Sześć kluczy. Siedem dni. Pada deszcz dzisiaj.",
+          "statement": "Це про Числа 5-9.",
+          "answer": true,
+          "why": "Siedem dni — сім днів."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На зупинці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, w tygodniu jest siedem dni."
+            ]
+          ],
+          "right": "Ти кажеш: «сім днів».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Siedem dni — сім днів."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «років» без діакритики.",
+          "sentence": "Cześć, ona ma osiem ___.",
+          "answers": [
+            "lat"
+          ],
+          "hint": "Три літери, починається на l.",
+          "why": "Osiem lat — вісім років."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Дев’ять яєць.",
+          "sentence": "Cześć, poproszę [dziewięć jajek|sześć kluczy].",
+          "why": "Dziewięć jajek — дев’ять яєць."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Дев’ять яєць.",
+          "right": "Cześć, poproszę dziewięć jajek.",
+          "wrong": [
+            "Cześć, jajek dziewięć poproszę.",
+            "poproszę dziewięć jajek, cześć."
+          ],
+          "why": "Dziewięć jajek — дев’ять яєць."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, у мене шість ключів». Почни зі слова «Cześć».",
+          "sentence": "Cześć, mam sześć kluczy.",
+          "why": "Sześć kluczy — шість ключів."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "п’ять хвилин",
+              "Pięć minut"
+            ],
+            [
+              "шість ключів",
+              "Sześć kluczy"
+            ],
+            [
+              "сім днів",
+              "Siedem dni"
+            ],
+            [
+              "вісім років",
+              "Osiem lat"
+            ],
+            [
+              "дев’ять яєць",
+              "Dziewięć jajek"
+            ]
+          ],
+          "why": "Це про Числа 5-9."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Числа 0-20 і ціна",
+      "goal": "Повторити: Числа 0-20 і ціна.",
+      "repeat": [
+        "Zero stopni",
+        "Jeden bilet",
+        "Dwa bilety",
+        "Trzy bułki",
+        "Cztery kawy",
+        "Pięć minut",
+        "Sześć kluczy",
+        "Siedem dni"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "нуль градусів",
+              "Zero stopni"
+            ],
+            [
+              "один квиток",
+              "Jeden bilet"
+            ],
+            [
+              "два квитки",
+              "Dwa bilety"
+            ],
+            [
+              "п’ять хвилин",
+              "Pięć minut"
+            ],
+            [
+              "шість ключів",
+              "Sześć kluczy"
+            ]
+          ],
+          "why": "Це про Числа 0-20 і ціна."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, poproszę trzy bułki.",
+            "Kolega: Proszę. To wszystko?",
+            "Ty: Jeszcze cztery kawy, dziękuję.",
+            "Kolega: Nie ma sprawy."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «сім днів»?",
+          "right": "Siedem dni",
+          "wrong": [
+            "Jeden bilet",
+            "Dziewięć jajek"
+          ],
+          "why": "Siedem dni — сім днів."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zero stopni. Jeden bilet. Pada deszcz dzisiaj.",
+          "statement": "Це про Числа 0-20 і ціна.",
+          "answer": true,
+          "why": "Jeden bilet — один квиток."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Нуль градусів.",
+          "sentence": "Cześć, [zero stopni|pięć minut].",
+          "why": "Zero stopni — нуль градусів."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «квиток» без діакритики.",
+          "sentence": "Cześć, poproszę jeden ___.",
+          "answers": [
+            "bilet"
+          ],
+          "hint": "П’ять літер, починається на b.",
+          "why": "Zero stopni — нуль градусів."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Нуль градусів.",
+          "right": "Cześć, na zewnątrz jest zero stopni.",
+          "wrong": [
+            "Cześć, stopni zero jest zewnątrz na.",
+            "na zewnątrz jest zero stopni, cześć."
+          ],
+          "why": "Zero stopni — нуль градусів."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, у тижні сім днів». Почни зі слова «Cześć».",
+          "sentence": "Cześć, w tygodniu jest siedem dni.",
+          "why": "Siedem dni — сім днів."
+        }
+      ]
+    },
+    {
+      "title": "Числа 10-14",
+      "goal": "Назвати числа від десяти до чотирнадцяти.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Jestem"
+      ],
+      "words": [
+        {
+          "cs": "Dziesięć minut",
+          "uk": "десять хвилин",
+          "say": "джєсєнць мінут",
+          "exCs": "Cześć, jestem dziesięć minut stąd.",
+          "exUk": "Привіт, я за десять хвилин звідси."
+        },
+        {
+          "cs": "Jedenaście kluczy",
+          "uk": "одинадцять ключів",
+          "say": "єденащьце клучи",
+          "exCs": "Cześć, to jest jedenaście kluczy.",
+          "exUk": "Привіт, це одинадцять ключів."
+        },
+        {
+          "cs": "Dwanaście jajek",
+          "uk": "дванадцять яєць",
+          "say": "дванащьце яєк",
+          "exCs": "Cześć, w pudełku jest dwanaście jajek.",
+          "exUk": "Привіт, у коробці дванадцять яєць."
+        },
+        {
+          "cs": "Trzynaście osób",
+          "uk": "тринадцять осіб",
+          "say": "тшинащьце осуб",
+          "exCs": "Cześć, mamy trzynaście osób.",
+          "exUk": "Привіт, нас тринадцять осіб."
+        },
+        {
+          "cs": "Czternaście stopni",
+          "uk": "чотирнадцять градусів",
+          "say": "чтернащьце стопні",
+          "exCs": "Cześć, jest czternaście stopni.",
+          "exUk": "Привіт, чотирнадцять градусів."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «десять хвилин»?",
+          "right": "Jestem dziesięć minut stąd.",
+          "wrong": [
+            "To jest jedenaście kluczy.",
+            "W pudełku jest dwanaście jajek."
+          ],
+          "why": "Dziesięć minut — десять хвилин."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Двері.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, w pudełku jest dwanaście jajek."
+            ]
+          ],
+          "right": "Ти кажеш: «дванадцять яєць».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Dwanaście jajek — дванадцять яєць."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «осіб» без діакритики.",
+          "sentence": "Cześć, mamy trzynaście ___.",
+          "answers": [
+            "osob"
+          ],
+          "hint": "Чотири літери, починається на o.",
+          "why": "Trzynaście osób — тринадцять осіб."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Чотирнадцять градусів.",
+          "sentence": "Cześć, jest [czternaście stopni|jedenaście kluczy].",
+          "why": "Czternaście stopni — чотирнадцять градусів."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Чотирнадцять градусів.",
+          "right": "Cześć, jest czternaście stopni.",
+          "wrong": [
+            "Cześć, stopni czternaście jest.",
+            "jest czternaście stopni, cześć."
+          ],
+          "why": "Czternaście stopni — чотирнадцять градусів."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це одинадцять ключів». Почни зі слова «Cześć».",
+          "sentence": "Cześć, to jest jedenaście kluczy.",
+          "why": "Jedenaście kluczy — одинадцять ключів."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "десять хвилин",
+              "Dziesięć minut"
+            ],
+            [
+              "одинадцять ключів",
+              "Jedenaście kluczy"
+            ],
+            [
+              "дванадцять яєць",
+              "Dwanaście jajek"
+            ],
+            [
+              "тринадцять осіб",
+              "Trzynaście osób"
+            ],
+            [
+              "чотирнадцять градусів",
+              "Czternaście stopni"
+            ]
+          ],
+          "why": "Це про Числа 10-14."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Jedenaście kluczy. Dwanaście jajek. Pada deszcz dzisiaj.",
+          "statement": "Це про Числа 10-14.",
+          "answer": true,
+          "why": "Dwanaście jajek — дванадцять яєць."
+        }
+      ]
+    },
+    {
+      "title": "Числа 15-19",
+      "goal": "Назвати числа від п’ятнадцяти до дев’ятнадцяти.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Poczekaj"
+      ],
+      "words": [
+        {
+          "cs": "Piętnaście minut",
+          "uk": "п’ятнадцять хвилин",
+          "say": "пєтнащьце мінут",
+          "exCs": "Cześć, poczekaj piętnaście minut.",
+          "exUk": "Привіт, почекай п’ятнадцять хвилин."
+        },
+        {
+          "cs": "Szesnaście lat",
+          "uk": "шістнадцять років",
+          "say": "шеснащьце лат",
+          "exCs": "Cześć, ona ma szesnaście lat.",
+          "exUk": "Привіт, їй шістнадцять років."
+        },
+        {
+          "cs": "Siedemnaście kluczy",
+          "uk": "сімнадцять ключів",
+          "say": "сєдемнащьце клучи",
+          "exCs": "Cześć, to jest siedemnaście kluczy.",
+          "exUk": "Привіт, це сімнадцять ключів."
+        },
+        {
+          "cs": "Osiemnaście miejsc",
+          "uk": "вісімнадцять місць",
+          "say": "осємнащьце мєйсц",
+          "exCs": "Cześć, tu jest osiemnaście miejsc.",
+          "exUk": "Привіт, тут вісімнадцять місць."
+        },
+        {
+          "cs": "Dziewiętnaście osób",
+          "uk": "дев’ятнадцять осіб",
+          "say": "дзєвєтнащьце осуб",
+          "exCs": "Cześć, mamy dziewiętnaście osób.",
+          "exUk": "Привіт, нас дев’ятнадцять осіб."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «п’ятнадцять хвилин»?",
+          "right": "Poczekaj piętnaście minut.",
+          "wrong": [
+            "Ona ma szesnaście lat.",
+            "To jest siedemnaście kluczy."
+          ],
+          "why": "Piętnaście minut — п’ятнадцять хвилин."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «місць» без діакритики.",
+          "sentence": "Cześć, tu jest osiemnaście ___.",
+          "answers": [
+            "miejsc"
+          ],
+          "hint": "Шість літер, починається на m.",
+          "why": "Osiemnaście miejsc — вісімнадцять місць."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Дев’ятнадцять осіб.",
+          "sentence": "Cześć, mamy [dziewiętnaście osób|szesnaście lat].",
+          "why": "Dziewiętnaście osób — дев’ятнадцять осіб."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Дев’ятнадцять осіб.",
+          "right": "Cześć, mamy dziewiętnaście osób.",
+          "wrong": [
+            "Cześć, osób dziewiętnaście mamy.",
+            "mamy dziewiętnaście osób, cześć."
+          ],
+          "why": "Dziewiętnaście osób — дев’ятнадцять осіб."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, їй шістнадцять років». Почни зі слова «Cześć».",
+          "sentence": "Cześć, ona ma szesnaście lat.",
+          "why": "Szesnaście lat — шістнадцять років."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "п’ятнадцять хвилин",
+              "Piętnaście minut"
+            ],
+            [
+              "шістнадцять років",
+              "Szesnaście lat"
+            ],
+            [
+              "сімнадцять ключів",
+              "Siedemnaście kluczy"
+            ],
+            [
+              "вісімнадцять місць",
+              "Osiemnaście miejsc"
+            ],
+            [
+              "дев’ятнадцять осіб",
+              "Dziewiętnaście osób"
+            ]
+          ],
+          "why": "Це про Числа 15-19."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Szesnaście lat. Siedemnaście kluczy. Pada deszcz dzisiaj.",
+          "statement": "Це про Числа 15-19.",
+          "answer": true,
+          "why": "Siedemnaście kluczy — сімнадцять ключів."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вечірка.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, to jest siedemnaście kluczy."
+            ]
+          ],
+          "right": "Ти кажеш: «сімнадцять ключів».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Siedemnaście kluczy — сімнадцять ключів."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Числа 0-20 і ціна",
+      "goal": "Поговорити на тему «Числа 0-20 і ціна».",
+      "repeat": [
+        "Zero stopni",
+        "Dziesięć minut",
+        "Jedenaście kluczy",
+        "Dwanaście jajek",
+        "Piętnaście minut",
+        "Szesnaście lat",
+        "Siedemnaście kluczy"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, gdzie jesteś?",
+            "Ty: Blisko, dziesięć minut.",
+            "Kolega: Ile? Piętnaście?",
+            "Ty: Nie, dziesięć. Zaraz będę.",
+            "Kolega: Dobra, poczekam."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, ile kluczy jest w domu?"
+            ],
+            [
+              "Ty",
+              "Cześć, to jest jedenaście kluczy."
+            ]
+          ],
+          "right": "Ти кажеш: «одинадцять ключів».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Jedenaście kluczy — одинадцять ключів."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, у коробці дванадцять яєць». Почни зі слова «Cześć».",
+          "sentence": "Cześć, w pudełku jest dwanaście jajek.",
+          "why": "Dwanaście jajek — дванадцять яєць."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти пишеш другові, що будеш за десять хвилин",
+              "Dziesięć minut"
+            ],
+            [
+              "Друг питає, скільки ще чекати, і відповідь п’ятнадцять хвилин",
+              "Piętnaście minut"
+            ],
+            [
+              "Ти кажеш, що дівчинці шістнадцять років",
+              "Szesnaście lat"
+            ],
+            [
+              "Ти рахуєш ключі, їх сімнадцять",
+              "Siedemnaście kluczy"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Сімнадцять ключів.",
+          "right": "Cześć, to jest siedemnaście kluczy.",
+          "wrong": [
+            "Cześć, kluczy siedemnaście jest to.",
+            "to jest siedemnaście kluczy, cześć."
+          ],
+          "why": "Siedemnaście kluczy — сімнадцять ключів."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Jedenaście kluczy. Siedemnaście kluczy. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Siedemnaście kluczy — сімнадцять ключів."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «п’ятнадцять хвилин»?",
+          "right": "Piętnaście minut",
+          "wrong": [
+            "Dziesięć minut",
+            "Zero stopni"
+          ],
+          "why": "Piętnaście minut — п’ятнадцять хвилин."
+        }
+      ]
+    },
+    {
+      "title": "Ціна",
+      "goal": "Спитати ціну й назвати її.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Proszę",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Dwadzieścia złotych",
+          "uk": "двадцять злотих",
+          "say": "дваджєщьця зльотих",
+          "exCs": "Cześć, to jest dwadzieścia złotych.",
+          "exUk": "Привіт, це двадцять злотих."
+        },
+        {
+          "cs": "Ile to kosztuje",
+          "uk": "скільки це коштує",
+          "say": "іле то коштує",
+          "exCs": "Cześć, ile to kosztuje, proszę?",
+          "exUk": "Привіт, скільки це коштує, будь ласка?"
+        },
+        {
+          "cs": "Dziesięć złotych",
+          "uk": "десять злотих",
+          "say": "джєсєнць зльотих",
+          "exCs": "Cześć, mam tylko dziesięć złotych.",
+          "exUk": "Привіт, у мене лише десять злотих."
+        },
+        {
+          "cs": "Dwa euro",
+          "uk": "два євро",
+          "say": "два еуро",
+          "exCs": "Cześć, to kosztuje dwa euro.",
+          "exUk": "Привіт, це коштує два євро."
+        },
+        {
+          "cs": "Za darmo",
+          "uk": "безкоштовно",
+          "say": "за дармо",
+          "exCs": "Cześć, tutaj jest za darmo.",
+          "exUk": "Привіт, тут безкоштовно."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «двадцять злотих»?",
+          "right": "To jest dwadzieścia złotych.",
+          "wrong": [
+            "Ile to kosztuje, proszę?",
+            "Mam tylko dziesięć złotych."
+          ],
+          "why": "Dwadzieścia złotych — двадцять злотих."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Безкоштовно.",
+          "sentence": "Cześć, tutaj jest [za darmo|ile to kosztuje].",
+          "why": "Za darmo — безкоштовно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Безкоштовно.",
+          "right": "Cześć, tutaj jest za darmo.",
+          "wrong": [
+            "Cześć, darmo za jest tutaj.",
+            "tutaj jest za darmo, cześć."
+          ],
+          "why": "Za darmo — безкоштовно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, скільки це коштує, будь ласка?». Почни зі слова «Cześć».",
+          "sentence": "Cześć, ile to kosztuje, proszę?",
+          "why": "Ile to kosztuje — скільки це коштує."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "двадцять злотих",
+              "Dwadzieścia złotych"
+            ],
+            [
+              "скільки це коштує",
+              "Ile to kosztuje"
+            ],
+            [
+              "десять злотих",
+              "Dziesięć złotych"
+            ],
+            [
+              "два євро",
+              "Dwa euro"
+            ],
+            [
+              "безкоштовно",
+              "Za darmo"
+            ]
+          ],
+          "why": "Це про Ціна."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ile to kosztuje. Dziesięć złotych. Pada deszcz dzisiaj.",
+          "statement": "Це про Ціна.",
+          "answer": true,
+          "why": "Dziesięć złotych — десять злотих."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, mam tylko dziesięć złotych."
+            ]
+          ],
+          "right": "Ти кажеш: «десять злотих».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Dziesięć złotych — десять злотих."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «коштує» без діакритики.",
+          "sentence": "Cześć, to kosztuje dwa ___.",
+          "answers": [
+            "euro"
+          ],
+          "hint": "Чотири літери, починається на e.",
+          "why": "Dwa euro — два євро."
+        }
+      ]
+    },
+    {
+      "title": "Гроші",
+      "goal": "Сказати про ціну й заплатити.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Proszę",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Drogo",
+          "uk": "дорого",
+          "say": "дрого",
+          "exCs": "Cześć, to jest bardzo drogo.",
+          "exUk": "Привіт, це дуже дорого."
+        },
+        {
+          "cs": "Tanio",
+          "uk": "дешево",
+          "say": "таньо",
+          "exCs": "Cześć, tutaj jest tanio.",
+          "exUk": "Привіт, тут дешево."
+        },
+        {
+          "cs": "Razem",
+          "uk": "разом",
+          "say": "разем",
+          "exCs": "Cześć, płacimy razem.",
+          "exUk": "Привіт, ми платимо разом."
+        },
+        {
+          "cs": "Reszta",
+          "uk": "решта",
+          "say": "решта",
+          "exCs": "Cześć, proszę, to jest reszta.",
+          "exUk": "Привіт, будь ласка, це решта."
+        },
+        {
+          "cs": "Płacę kartą",
+          "uk": "плачу карткою",
+          "say": "пвацє картон",
+          "exCs": "Cześć, płacę kartą, dziękuję.",
+          "exUk": "Привіт, плачу карткою, дякую."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «дорого»?",
+          "right": "To jest bardzo drogo.",
+          "wrong": [
+            "Tutaj jest tanio.",
+            "Płacimy razem."
+          ],
+          "why": "Drogo — дорого."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Плачу карткою.",
+          "right": "Cześć, płacę kartą, dziękuję.",
+          "wrong": [
+            "Cześć, dziękuję kartą, płacę.",
+            "płacę kartą, dziękuję, cześć."
+          ],
+          "why": "Płacę kartą — плачу карткою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, тут дешево». Почни зі слова «Cześć».",
+          "sentence": "Cześć, tutaj jest tanio.",
+          "why": "Tanio — дешево."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "дорого",
+              "Drogo"
+            ],
+            [
+              "дешево",
+              "Tanio"
+            ],
+            [
+              "разом",
+              "Razem"
+            ],
+            [
+              "решта",
+              "Reszta"
+            ],
+            [
+              "плачу карткою",
+              "Płacę kartą"
+            ]
+          ],
+          "why": "Це про Гроші."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Tanio. Razem. Pada deszcz dzisiaj.",
+          "statement": "Це про Гроші.",
+          "answer": true,
+          "why": "Razem — разом."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Каса.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, płacimy razem."
+            ]
+          ],
+          "right": "Ти кажеш: «разом».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Razem — разом."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «решта» без діакритики.",
+          "sentence": "Cześć, proszę, to jest ___.",
+          "answers": [
+            "reszta"
+          ],
+          "hint": "Шість літер, починається на r.",
+          "why": "Reszta — решта."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Плачу карткою.",
+          "sentence": "Cześć, [płacę kartą|tanio], dziękuję.",
+          "why": "Płacę kartą — плачу карткою."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Числа 0-20 і ціна",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Zero stopni",
+        "Jeden bilet",
+        "Dziesięć minut",
+        "Piętnaście minut",
+        "Drogo",
+        "Dwadzieścia złotych",
+        "Dziesięć złotych",
+        "Ile to kosztuje"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Числа 0-20 і ціна",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, poproszę dwa bilety."
+            ],
+            [
+              "Kolega",
+              "Proszę. Dwadzieścia złotych."
+            ],
+            [
+              "Ja",
+              "To jest drogo. Mam tylko dziesięć złotych."
+            ],
+            [
+              "Kolega",
+              "Nie szkodzi, płać kartą."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Числа 0-20 і ціна",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Zero stopni: це Числа 0-20 і ціна."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Poproszę trzy bułki i cztery kawy. Ile to kosztuje?",
+          "question": "Що пише друг?",
+          "right": "що замовляє булки й кави й питає про ціну",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Zero stopni — нуль градусів."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Dziewięć jajek»?",
+          "right": "дев’ять яєць",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Dziewięć jajek — дев’ять яєць."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "нуль градусів",
+              "Zero stopni"
+            ],
+            [
+              "один квиток",
+              "Jeden bilet"
+            ],
+            [
+              "десять хвилин",
+              "Dziesięć minut"
+            ],
+            [
+              "п’ятнадцять хвилин",
+              "Piętnaście minut"
+            ]
+          ],
+          "why": "Це фрази на тему «Числа 0-20 і ціна»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Дорого.",
+          "right": "Cześć, to jest bardzo drogo.",
+          "wrong": [
+            "Cześć, drogo bardzo jest to.",
+            "to jest bardzo drogo, cześć."
+          ],
+          "why": "Drogo — дорого."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! To jest dwadzieścia złotych, tanio. Płacę kartą.",
+          "question": "Що пишеш ти?",
+          "right": "що називає ціну й каже, що платить карткою",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Dziesięć minut — десять хвилин."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zero stopni. Jeden bilet. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Zero stopni — нуль градусів."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Числа 0-20 і ціна",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Tanio",
+        "Razem",
+        "Reszta",
+        "Płacę kartą",
+        "Ile to kosztuje",
+        "Dwa euro",
+        "Drogo"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "дешево",
+              "Tanio"
+            ],
+            [
+              "разом",
+              "Razem"
+            ],
+            [
+              "решта",
+              "Reszta"
+            ],
+            [
+              "плачу карткою",
+              "Płacę kartą"
+            ],
+            [
+              "скільки це коштує",
+              "Ile to kosztuje"
+            ]
+          ],
+          "why": "Це фрази на тему «Числа 0-20 і ціна»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, ile to kosztuje?",
+            "Kolega: Dwadzieścia złotych.",
+            "Ty: Płacę kartą, dziękuję.",
+            "Kolega: Proszę, nie ma sprawy."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «разом»?",
+          "right": "Razem",
+          "wrong": [
+            "Tanio",
+            "Ile to kosztuje"
+          ],
+          "why": "Razem — разом."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, tanio. Reszta.",
+          "statement": "Це про Числа 0-20 і ціна.",
+          "answer": true,
+          "why": "Tanio — дешево."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Два євро.",
+          "right": "Cześć, to kosztuje dwa euro.",
+          "wrong": [
+            "Cześć, euro dwa kosztuje to.",
+            "to kosztuje dwa euro, cześć."
+          ],
+          "why": "Dwa euro — два євро."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, to kosztuje {dwa} euro.",
+            "Cześć, to jest {drogo}.",
+            "Cześć, płacę {kartą}."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка, три булки». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę trzy bułki.",
+          "why": "Drogo — дорого."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «коштує» без діакритики.",
+          "sentence": "Cześć, to ___ dwa euro.",
+          "answers": [
+            "kosztuje"
+          ],
+          "hint": "Вісім літер, починається на k.",
+          "why": "Tanio — дешево."
+        }
+      ]
+    }
+  ]
+}
