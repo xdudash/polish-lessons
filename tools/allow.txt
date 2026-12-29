@@ -588,3 +588,4 @@ balwana
 ciemnosci
 dziecinstwo
 spasc
+liczyc
