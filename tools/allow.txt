@@ -265,3 +265,7 @@ pilka
 goral
 gorski
 spiwor
+zolw
+Повідок
+повідку
+повідок
