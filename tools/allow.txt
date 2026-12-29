@@ -772,3 +772,6 @@ samotnosci
 zwyciestwa
 pedzle
 tortow
+ujecia
+widzow
+zobaczyc
