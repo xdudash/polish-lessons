@@ -204,3 +204,5 @@ drozdze
 szczypte
 Дресинг
 дресинг
+mydlo
+zaslona
