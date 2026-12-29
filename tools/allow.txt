@@ -654,3 +654,5 @@ przedluzacz
 przedluzajacy
 glowy
 glosno
+klockow
+zdjecia
