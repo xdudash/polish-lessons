@@ -623,3 +623,4 @@ slonca
 blyskawice
 spi
 дряпка
+sloneczne
