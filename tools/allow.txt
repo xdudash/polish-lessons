@@ -125,3 +125,6 @@ slodki
 ksiazka
 ogrod
 podloga
+uczen
+Поліцейський
+поліцейський
