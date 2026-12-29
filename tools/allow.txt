@@ -668,3 +668,4 @@ pieniadze
 platnosc
 odplyw
 ziola
+pierwszenstwo
