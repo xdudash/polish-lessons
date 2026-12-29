@@ -253,3 +253,7 @@ pedal
 wyscig
 прайсі
 przedzial
+bagazu
+odbior
+spac
+політом
