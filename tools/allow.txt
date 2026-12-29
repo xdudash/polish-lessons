@@ -733,3 +733,6 @@ pozyczka
 mowic
 Гарсоньєра
 гарсоньєра
+scianie
+walek
+протікаючий
