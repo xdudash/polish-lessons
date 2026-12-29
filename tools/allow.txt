@@ -82,3 +82,6 @@ pieczatka
 pomylka
 urzad
 прийомі
+glowa
+goraczke
+прийом
