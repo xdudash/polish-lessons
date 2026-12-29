@@ -252,3 +252,4 @@ lancuch
 pedal
 wyscig
 прайсі
+przedzial
