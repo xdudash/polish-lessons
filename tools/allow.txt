@@ -683,3 +683,5 @@ udalo
 pomylke
 porzadku
 dziekowac
+slabe
+Popozostawić
