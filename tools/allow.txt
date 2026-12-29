@@ -70,3 +70,4 @@ taksowka
 haslo
 napisac
 wiadomosc
+paczke
