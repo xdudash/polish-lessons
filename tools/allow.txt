@@ -806,3 +806,5 @@ kazdy
 glupio
 ochote
 wscieklosc
+osiagnac
+zaczac
