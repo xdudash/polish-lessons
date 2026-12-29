@@ -480,3 +480,6 @@ podrecznik
 slownik
 wyklad
 zgloszenie
+cwicze
+plywam
+tetno
