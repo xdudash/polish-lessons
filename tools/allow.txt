@@ -619,3 +619,4 @@ miescie
 gorach
 wstepu
 pokoj
+slonca
