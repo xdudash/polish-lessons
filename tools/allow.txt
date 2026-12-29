@@ -46,3 +46,7 @@ lodowka
 swiatlo
 miesa
 zupe
+blad
+osma
+песель
+читаемо
