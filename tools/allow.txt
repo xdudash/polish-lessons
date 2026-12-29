@@ -582,3 +582,5 @@ zaspac
 zrelaksowac
 drzemke
 kazdym
+firme
+licze
