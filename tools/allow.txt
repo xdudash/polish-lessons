@@ -112,3 +112,5 @@ mlody
 piecdziesiat
 szescdziesiat
 tysiac
+tecza
+zlocisty
