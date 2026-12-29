@@ -378,3 +378,9 @@ caly
 kołaczyki
 jablek
 ogrodka
+edam
+kielbase
+maslo
+parowki
+szynke
+wedzone
