@@ -496,3 +496,8 @@ pudelko
 упаковки
 упаковку
 упаковці
+lokiec
+mdlosci
+obrzek
+plecow
+reke
