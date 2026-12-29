@@ -613,3 +613,6 @@ poniedzialek
 plaszcz
 taksowke
 sprzatanie
+miescie
+Поліцейська
+поліцейська
