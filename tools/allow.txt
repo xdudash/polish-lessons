@@ -767,3 +767,5 @@ lozku
 zmeczenie
 zoladka
 прийому
+radosci
+samotnosci
