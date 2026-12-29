@@ -542,3 +542,7 @@ posprzatane
 krzeslo
 srubki
 trawe
+wyciszyc
+Клікнути
+клікнути
+przeslac
