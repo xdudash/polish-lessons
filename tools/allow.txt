@@ -707,3 +707,5 @@ odleglosc
 roz
 slubu
 wiernosc
+klotni
+zwiazek
