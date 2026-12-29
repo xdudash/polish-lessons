@@ -1,0 +1,1334 @@
+{
+  "id": "pl-a0-u005",
+  "lessons": [
+    {
+      "title": "Хліб, вода, молоко",
+      "goal": "Попросити основні продукти.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Poproszę chleb",
+          "uk": "прошу хліб",
+          "say": "попрошє хлеб",
+          "exCs": "Cześć, poproszę chleb i masło.",
+          "exUk": "Привіт, будь ласка, хліб і масло."
+        },
+        {
+          "cs": "Butelka wody",
+          "uk": "пляшка води",
+          "say": "бутелька води",
+          "exCs": "Cześć, butelka wody jest tutaj.",
+          "exUk": "Привіт, пляшка води тут."
+        },
+        {
+          "cs": "Litr mleka",
+          "uk": "літр молока",
+          "say": "літр млєка",
+          "exCs": "Cześć, poproszę litr mleka.",
+          "exUk": "Привіт, будь ласка, літр молока."
+        },
+        {
+          "cs": "Kawałek sera",
+          "uk": "шматок сиру",
+          "say": "кавуек сера",
+          "exCs": "Cześć, poproszę kawałek sera.",
+          "exUk": "Привіт, будь ласка, шматок сиру."
+        },
+        {
+          "cs": "Paczka masła",
+          "uk": "пачка масла",
+          "say": "пачка масва",
+          "exCs": "Cześć, paczka masła jest tam.",
+          "exUk": "Привіт, пачка масла там."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «прошу хліб»?",
+          "right": "Poproszę chleb i masło.",
+          "wrong": [
+            "Butelka wody jest tutaj.",
+            "Poproszę litr mleka."
+          ],
+          "why": "Poproszę chleb — прошу хліб."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "прошу хліб",
+              "Poproszę chleb"
+            ],
+            [
+              "пляшка води",
+              "Butelka wody"
+            ],
+            [
+              "літр молока",
+              "Litr mleka"
+            ],
+            [
+              "шматок сиру",
+              "Kawałek sera"
+            ],
+            [
+              "пачка масла",
+              "Paczka masła"
+            ]
+          ],
+          "why": "Це про Хліб, вода, молоко."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Butelka wody. Litr mleka. Pada deszcz dzisiaj.",
+          "statement": "Це про Хліб, вода, молоко.",
+          "answer": true,
+          "why": "Litr mleka — літр молока."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Магазин.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, poproszę litr mleka."
+            ]
+          ],
+          "right": "Ти кажеш: «літр молока».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Litr mleka — літр молока."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «сиру» без діакритики.",
+          "sentence": "Cześć, poproszę kawałek ___.",
+          "answers": [
+            "sera"
+          ],
+          "hint": "Чотири літери, починається на s.",
+          "why": "Kawałek sera — шматок сиру."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Пачка масла.",
+          "sentence": "Cześć, [paczka masła|butelka wody] jest tam.",
+          "why": "Paczka masła — пачка масла."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Пачка масла.",
+          "right": "Cześć, paczka masła jest tam.",
+          "wrong": [
+            "Cześć, tam jest masła paczka.",
+            "paczka masła jest tam, cześć."
+          ],
+          "why": "Paczka masła — пачка масла."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, пляшка води тут». Почни зі слова «Cześć».",
+          "sentence": "Cześć, butelka wody jest tutaj.",
+          "why": "Butelka wody — пляшка води."
+        }
+      ]
+    },
+    {
+      "title": "Пакет і сумка",
+      "goal": "Попросити пакет на касі.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Tutaj"
+      ],
+      "words": [
+        {
+          "cs": "Duża torba",
+          "uk": "велика сумка",
+          "say": "дужа торба",
+          "exCs": "Cześć, duża torba jest tutaj.",
+          "exUk": "Привіт, велика сумка тут."
+        },
+        {
+          "cs": "Mała torba",
+          "uk": "мала сумка",
+          "say": "мава торба",
+          "exCs": "Cześć, mała torba jest tam.",
+          "exUk": "Привіт, мала сумка там."
+        },
+        {
+          "cs": "Papierowa torba",
+          "uk": "паперовий пакет",
+          "say": "паперова торба",
+          "exCs": "Cześć, to jest papierowa torba.",
+          "exUk": "Привіт, це паперовий пакет."
+        },
+        {
+          "cs": "Bez torby",
+          "uk": "без пакета",
+          "say": "без торби",
+          "exCs": "Cześć, poproszę bez torby.",
+          "exUk": "Привіт, будь ласка, без пакета."
+        },
+        {
+          "cs": "Do torby",
+          "uk": "у пакет",
+          "say": "до торби",
+          "exCs": "Cześć, włóż to do torby.",
+          "exUk": "Привіт, поклади це в пакет."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «велика сумка»?",
+          "right": "Duża torba jest tutaj.",
+          "wrong": [
+            "Mała torba jest tam.",
+            "To jest papierowa torba."
+          ],
+          "why": "Duża torba — велика сумка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mała torba. Papierowa torba. Pada deszcz dzisiaj.",
+          "statement": "Це про Пакет і сумка.",
+          "answer": true,
+          "why": "Papierowa torba — паперовий пакет."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Каса.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, to jest papierowa torba."
+            ]
+          ],
+          "right": "Ти кажеш: «паперовий пакет».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Papierowa torba — паперовий пакет."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «торби» без діакритики.",
+          "sentence": "Cześć, poproszę bez ___.",
+          "answers": [
+            "torby"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Bez torby — без пакета."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "У пакет.",
+          "sentence": "Cześć, włóż to [do torby|mała torba].",
+          "why": "Do torby — у пакет."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "У пакет.",
+          "right": "Cześć, włóż to do torby.",
+          "wrong": [
+            "Cześć, torby do to włóż.",
+            "włóż to do torby, cześć."
+          ],
+          "why": "Do torby — у пакет."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мала сумка там». Почни зі слова «Cześć».",
+          "sentence": "Cześć, mała torba jest tam.",
+          "why": "Mała torba — мала сумка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "велика сумка",
+              "Duża torba"
+            ],
+            [
+              "мала сумка",
+              "Mała torba"
+            ],
+            [
+              "паперовий пакет",
+              "Papierowa torba"
+            ],
+            [
+              "без пакета",
+              "Bez torby"
+            ],
+            [
+              "у пакет",
+              "Do torby"
+            ]
+          ],
+          "why": "Це про Пакет і сумка."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: Магазин: хліб, вода, пакет",
+      "goal": "Повторити: Магазин: хліб, вода, пакет.",
+      "repeat": [
+        "Poproszę chleb",
+        "Butelka wody",
+        "Litr mleka",
+        "Duża torba",
+        "Mała torba",
+        "Papierowa torba",
+        "Do torby"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "прошу хліб",
+              "Poproszę chleb"
+            ],
+            [
+              "пляшка води",
+              "Butelka wody"
+            ],
+            [
+              "літр молока",
+              "Litr mleka"
+            ],
+            [
+              "велика сумка",
+              "Duża torba"
+            ],
+            [
+              "мала сумка",
+              "Mała torba"
+            ]
+          ],
+          "why": "Це про Магазин: хліб, вода, пакет."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, poproszę chleb.",
+            "Kolega: Proszę. Coś jeszcze?",
+            "Ty: Litr mleka, dziękuję.",
+            "Kolega: Nie ma sprawy."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «паперовий пакет»?",
+          "right": "Papierowa torba",
+          "wrong": [
+            "Butelka wody",
+            "Do torby"
+          ],
+          "why": "Papierowa torba — паперовий пакет."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Poproszę chleb. Butelka wody. Pada deszcz dzisiaj.",
+          "statement": "Це про Магазин: хліб, вода, пакет.",
+          "answer": true,
+          "why": "Butelka wody — пляшка води."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Прошу хліб.",
+          "sentence": "Cześć, [poproszę chleb|duża torba].",
+          "why": "Poproszę chleb — прошу хліб."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вода» без діакритики.",
+          "sentence": "Cześć, poproszę trochę ___.",
+          "answers": [
+            "wody"
+          ],
+          "hint": "Чотири літери, починається на w.",
+          "why": "Poproszę chleb — прошу хліб."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Прошу хліб.",
+          "right": "Cześć, poproszę chleb i masło.",
+          "wrong": [
+            "Cześć, masło i chleb poproszę.",
+            "poproszę chleb i masło, cześć."
+          ],
+          "why": "Poproszę chleb — прошу хліб."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це паперовий пакет». Почни зі слова «Cześć».",
+          "sentence": "Cześć, to jest papierowa torba.",
+          "why": "Papierowa torba — паперовий пакет."
+        }
+      ]
+    },
+    {
+      "title": "Крупи, цукор, олія",
+      "goal": "Попросити цукор, борошно й олію.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Paczkę cukru",
+          "uk": "пачку цукру",
+          "say": "пачке цукру",
+          "exCs": "Cześć, poproszę paczkę cukru.",
+          "exUk": "Привіт, будь ласка, пачку цукру."
+        },
+        {
+          "cs": "Sól i pieprz",
+          "uk": "сіль і перець",
+          "say": "суль і пєпш",
+          "exCs": "Cześć, sól i pieprz są na stole.",
+          "exUk": "Привіт, сіль і перець на столі."
+        },
+        {
+          "cs": "Kilo mąki",
+          "uk": "кіло борошна",
+          "say": "кіло монкі",
+          "exCs": "Cześć, poproszę kilo mąki.",
+          "exUk": "Привіт, будь ласка, кіло борошна."
+        },
+        {
+          "cs": "Butelkę oleju",
+          "uk": "пляшку олії",
+          "say": "бутелькє олєю",
+          "exCs": "Cześć, poproszę butelkę oleju.",
+          "exUk": "Привіт, будь ласка, пляшку олії."
+        },
+        {
+          "cs": "Pół kilo",
+          "uk": "півкіло",
+          "say": "пув кіло",
+          "exCs": "Cześć, poproszę pół kilo ryżu.",
+          "exUk": "Привіт, будь ласка, півкіло рису."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «пачку цукру»?",
+          "right": "Poproszę paczkę cukru.",
+          "wrong": [
+            "Sól i pieprz są na stole.",
+            "Poproszę kilo mąki."
+          ],
+          "why": "Paczkę cukru — пачку цукру."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Полиця.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, poproszę kilo mąki."
+            ]
+          ],
+          "right": "Ти кажеш: «кіло борошна».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Kilo mąki — кіло борошна."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «олії» без діакритики.",
+          "sentence": "Cześć, poproszę butelkę ___.",
+          "answers": [
+            "oleju"
+          ],
+          "hint": "П’ять літер, починається на o.",
+          "why": "Butelkę oleju — пляшку олії."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Півкіло.",
+          "sentence": "Cześć, poproszę [pół kilo|sól i pieprz] ryżu.",
+          "why": "Pół kilo — півкіло."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Півкіло.",
+          "right": "Cześć, poproszę pół kilo ryżu.",
+          "wrong": [
+            "Cześć, ryżu kilo pół poproszę.",
+            "poproszę pół kilo ryżu, cześć."
+          ],
+          "why": "Pół kilo — півкіло."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, сіль і перець на столі». Почни зі слова «Cześć».",
+          "sentence": "Cześć, sól i pieprz są na stole.",
+          "why": "Sól i pieprz — сіль і перець."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пачку цукру",
+              "Paczkę cukru"
+            ],
+            [
+              "сіль і перець",
+              "Sól i pieprz"
+            ],
+            [
+              "кіло борошна",
+              "Kilo mąki"
+            ],
+            [
+              "пляшку олії",
+              "Butelkę oleju"
+            ],
+            [
+              "півкіло",
+              "Pół kilo"
+            ]
+          ],
+          "why": "Це про Крупи, цукор, олія."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Sól i pieprz. Kilo mąki. Pada deszcz dzisiaj.",
+          "statement": "Це про Крупи, цукор, олія.",
+          "answer": true,
+          "why": "Kilo mąki — кіло борошна."
+        }
+      ]
+    },
+    {
+      "title": "Овочі й фрукти",
+      "goal": "Купити фрукти й овочі на кілограми.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Kilo jabłek",
+          "uk": "кіло яблук",
+          "say": "кіло яблек",
+          "exCs": "Cześć, poproszę kilo jabłek.",
+          "exUk": "Привіт, будь ласка, кіло яблук."
+        },
+        {
+          "cs": "Kilo ziemniaków",
+          "uk": "кіло картоплі",
+          "say": "кіло жємняку",
+          "exCs": "Cześć, poproszę kilo ziemniaków.",
+          "exUk": "Привіт, будь ласка, кіло картоплі."
+        },
+        {
+          "cs": "Trzy pomidory",
+          "uk": "три помідори",
+          "say": "тши помідори",
+          "exCs": "Cześć, poproszę trzy pomidory.",
+          "exUk": "Привіт, будь ласка, три помідори."
+        },
+        {
+          "cs": "Dwie cebule",
+          "uk": "дві цибулини",
+          "say": "два цебуле",
+          "exCs": "Cześć, poproszę dwie cebule.",
+          "exUk": "Привіт, будь ласка, дві цибулини."
+        },
+        {
+          "cs": "Kilo bananów",
+          "uk": "кіло бананів",
+          "say": "кіло бананув",
+          "exCs": "Cześć, poproszę kilo bananów.",
+          "exUk": "Привіт, будь ласка, кіло бананів."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «кіло яблук»?",
+          "right": "Poproszę kilo jabłek.",
+          "wrong": [
+            "Poproszę kilo ziemniaków.",
+            "Poproszę trzy pomidory."
+          ],
+          "why": "Kilo jabłek — кіло яблук."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «цибулі» без діакритики.",
+          "sentence": "Cześć, poproszę dwie ___.",
+          "answers": [
+            "cebule"
+          ],
+          "hint": "Шість літер, починається на c.",
+          "why": "Dwie cebule — дві цибулини."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Кіло бананів.",
+          "sentence": "Cześć, poproszę [kilo bananów|kilo ziemniaków].",
+          "why": "Kilo bananów — кіло бананів."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Кіло бананів.",
+          "right": "Cześć, poproszę kilo bananów.",
+          "wrong": [
+            "Cześć, bananów kilo poproszę.",
+            "poproszę kilo bananów, cześć."
+          ],
+          "why": "Kilo bananów — кіло бананів."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка, кіло картоплі». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę kilo ziemniaków.",
+          "why": "Kilo ziemniaków — кіло картоплі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кіло яблук",
+              "Kilo jabłek"
+            ],
+            [
+              "кіло картоплі",
+              "Kilo ziemniaków"
+            ],
+            [
+              "три помідори",
+              "Trzy pomidory"
+            ],
+            [
+              "дві цибулини",
+              "Dwie cebule"
+            ],
+            [
+              "кіло бананів",
+              "Kilo bananów"
+            ]
+          ],
+          "why": "Це про Овочі й фрукти."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kilo ziemniaków. Trzy pomidory. Pada deszcz dzisiaj.",
+          "statement": "Це про Овочі й фрукти.",
+          "answer": true,
+          "why": "Trzy pomidory — три помідори."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ринок.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, poproszę trzy pomidory."
+            ]
+          ],
+          "right": "Ти кажеш: «три помідори».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Trzy pomidory — три помідори."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: Магазин: хліб, вода, пакет",
+      "goal": "Поговорити на тему «Магазин: хліб, вода, пакет».",
+      "repeat": [
+        "Poproszę chleb",
+        "Paczkę cukru",
+        "Sól i pieprz",
+        "Kilo mąki",
+        "Kilo jabłek",
+        "Kilo ziemniaków",
+        "Trzy pomidory"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Cześć, co dzisiaj kupujesz?",
+            "Ty: Kilo jabłek i paczkę cukru.",
+            "Kolega: Mamy kilo jabłek, ale cukier... niestety skończył się.",
+            "Ty: Nie szkodzi, poproszę kilo mąki.",
+            "Kolega: Jasne, już podaję."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Серед людей.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, co jeszcze potrzebujesz?"
+            ],
+            [
+              "Ty",
+              "Cześć, sól i pieprz są na stole."
+            ]
+          ],
+          "right": "Ти кажеш: «сіль і перець».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Sól i pieprz — сіль і перець."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка, кіло борошна». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę kilo mąki.",
+          "why": "Kilo mąki — кіло борошна."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Ти хочеш купити хліб",
+              "Paczkę cukru"
+            ],
+            [
+              "Ти питаєш, чи є молоко",
+              "Kilo jabłek"
+            ],
+            [
+              "Продавець каже, що товар закінчився",
+              "Kilo ziemniaków"
+            ],
+            [
+              "Ти платиш і просиш чек",
+              "Trzy pomidory"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Три помідори.",
+          "right": "Cześć, poproszę trzy pomidory.",
+          "wrong": [
+            "Cześć, pomidory trzy poproszę.",
+            "poproszę trzy pomidory, cześć."
+          ],
+          "why": "Trzy pomidory — три помідори."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Sól i pieprz. Trzy pomidory. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Trzy pomidory — три помідори."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «кіло яблук»?",
+          "right": "Kilo jabłek",
+          "wrong": [
+            "Paczkę cukru",
+            "Poproszę chleb"
+          ],
+          "why": "Kilo jabłek — кіло яблук."
+        }
+      ]
+    },
+    {
+      "title": "Є чи нема",
+      "goal": "Спитати, чи є товар.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję",
+        "Niestety",
+        "Proszę"
+      ],
+      "words": [
+        {
+          "cs": "Czy jest chleb",
+          "uk": "чи є хліб",
+          "say": "чи єст хлеб",
+          "exCs": "Cześć, czy jest chleb, proszę?",
+          "exUk": "Привіт, чи є хліб, будь ласка?"
+        },
+        {
+          "cs": "Czy jest mleko",
+          "uk": "чи є молоко",
+          "say": "чи єст млєко",
+          "exCs": "Cześć, czy jest mleko, proszę?",
+          "exUk": "Привіт, чи є молоко, будь ласка?"
+        },
+        {
+          "cs": "Nie ma już",
+          "uk": "вже нема",
+          "say": "нє ма юш",
+          "exCs": "Cześć, nie ma już mleka.",
+          "exUk": "Привіт, молока вже нема."
+        },
+        {
+          "cs": "Skończyło się",
+          "uk": "закінчилось",
+          "say": "скуйчило сє",
+          "exCs": "Cześć, niestety skończyło się.",
+          "exUk": "Привіт, на жаль, закінчилось."
+        },
+        {
+          "cs": "Będzie jutro",
+          "uk": "буде завтра",
+          "say": "бенджє ютро",
+          "exCs": "Cześć, chleb będzie jutro.",
+          "exUk": "Привіт, хліб буде завтра."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «чи є хліб»?",
+          "right": "Czy jest chleb, proszę?",
+          "wrong": [
+            "Czy jest mleko, proszę?",
+            "Nie ma już mleka."
+          ],
+          "why": "Czy jest chleb — чи є хліб."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Буде завтра.",
+          "sentence": "Cześć, chleb [będzie jutro|czy jest mleko].",
+          "why": "Będzie jutro — буде завтра."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Буде завтра.",
+          "right": "Cześć, chleb będzie jutro.",
+          "wrong": [
+            "Cześć, jutro będzie chleb.",
+            "chleb będzie jutro, cześć."
+          ],
+          "why": "Będzie jutro — буде завтра."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, чи є молоко, будь ласка?». Почни зі слова «Cześć».",
+          "sentence": "Cześć, czy jest mleko, proszę?",
+          "why": "Czy jest mleko — чи є молоко."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "чи є хліб",
+              "Czy jest chleb"
+            ],
+            [
+              "чи є молоко",
+              "Czy jest mleko"
+            ],
+            [
+              "вже нема",
+              "Nie ma już"
+            ],
+            [
+              "закінчилось",
+              "Skończyło się"
+            ],
+            [
+              "буде завтра",
+              "Będzie jutro"
+            ]
+          ],
+          "why": "Це про Є чи нема."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Czy jest mleko. Nie ma już. Pada deszcz dzisiaj.",
+          "statement": "Це про Є чи нема.",
+          "answer": true,
+          "why": "Nie ma już — вже нема."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Полиця.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, nie ma już mleka."
+            ]
+          ],
+          "right": "Ти кажеш: «вже нема».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Nie ma już — вже нема."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «закінчилось» без діакритики.",
+          "sentence": "Cześć, niestety skończyło ___.",
+          "answers": [
+            "sie"
+          ],
+          "hint": "Три літери, починається на s.",
+          "why": "Skończyło się — закінчилось."
+        }
+      ]
+    },
+    {
+      "title": "На касі",
+      "goal": "Закінчити покупку на касі.",
+      "repeat": [
+        "Cześć",
+        "Dziękuję"
+      ],
+      "words": [
+        {
+          "cs": "Poproszę paragon",
+          "uk": "прошу чек",
+          "say": "попрошє парагон",
+          "exCs": "Cześć, poproszę paragon.",
+          "exUk": "Привіт, будь ласка, чек."
+        },
+        {
+          "cs": "To wszystko",
+          "uk": "це все",
+          "say": "то фшистко",
+          "exCs": "Cześć, to wszystko, dziękuję.",
+          "exUk": "Привіт, це все, дякую."
+        },
+        {
+          "cs": "Coś jeszcze",
+          "uk": "ще щось",
+          "say": "цошь єшче",
+          "exCs": "Cześć, coś jeszcze dla ciebie?",
+          "exUk": "Привіт, ще щось для тебе?"
+        },
+        {
+          "cs": "Dobrego dnia",
+          "uk": "гарного дня",
+          "say": "добрего дня",
+          "exCs": "Cześć, dobrego dnia, do jutra.",
+          "exUk": "Привіт, гарного дня, до завтра."
+        },
+        {
+          "cs": "Zapraszam ponownie",
+          "uk": "запрошую ще",
+          "say": "запрашам понованьє",
+          "exCs": "Cześć, dziękuję, zapraszam ponownie.",
+          "exUk": "Привіт, дякую, запрошую ще."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «прошу чек»?",
+          "right": "Poproszę paragon.",
+          "wrong": [
+            "To wszystko, dziękuję.",
+            "Coś jeszcze dla ciebie?"
+          ],
+          "why": "Poproszę paragon — прошу чек."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Запрошую ще.",
+          "right": "Cześć, dziękuję, zapraszam ponownie.",
+          "wrong": [
+            "Cześć, ponownie zapraszam dziękuję,.",
+            "dziękuję, zapraszam ponownie, cześć."
+          ],
+          "why": "Zapraszam ponownie — запрошую ще."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це все, дякую». Почни зі слова «Cześć».",
+          "sentence": "Cześć, to wszystko, dziękuję.",
+          "why": "To wszystko — це все."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "прошу чек",
+              "Poproszę paragon"
+            ],
+            [
+              "це все",
+              "To wszystko"
+            ],
+            [
+              "ще щось",
+              "Coś jeszcze"
+            ],
+            [
+              "гарного дня",
+              "Dobrego dnia"
+            ],
+            [
+              "запрошую ще",
+              "Zapraszam ponownie"
+            ]
+          ],
+          "why": "Це про На касі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "To wszystko. Coś jeszcze. Pada deszcz dzisiaj.",
+          "statement": "Це про На касі.",
+          "answer": true,
+          "why": "Coś jeszcze — ще щось."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Каса.",
+          "dialogue": [
+            [
+              "Друг",
+              "Cześć, dziękuję, co słychać?"
+            ],
+            [
+              "Ty",
+              "Cześć, coś jeszcze dla ciebie?"
+            ]
+          ],
+          "right": "Ти кажеш: «ще щось».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Coś jeszcze — ще щось."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «завтра» без діакритики.",
+          "sentence": "Cześć, dobrego dnia, do ___.",
+          "answers": [
+            "jutra"
+          ],
+          "hint": "П’ять літер, починається на j.",
+          "why": "Dobrego dnia — гарного дня."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Запрошую ще.",
+          "sentence": "Cześć, dziękuję, [zapraszam ponownie|to wszystko].",
+          "why": "Zapraszam ponownie — запрошую ще."
+        }
+      ]
+    },
+    {
+      "title": "З життя: Магазин: хліб, вода, пакет",
+      "goal": "Прочитати листування й повідомлення.",
+      "repeat": [
+        "Poproszę chleb",
+        "Butelka wody",
+        "Paczkę cukru",
+        "Kilo jabłek",
+        "Skończyło się",
+        "Poproszę paragon"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Магазин: хліб, вода, пакет",
+          "fields": [
+            [
+              "Ja",
+              "Cześć, czy jest chleb?"
+            ],
+            [
+              "Kolega",
+              "Niestety nie ma już. Będzie jutro."
+            ],
+            [
+              "Ja",
+              "Dobrze, poproszę litr mleka."
+            ],
+            [
+              "Kolega",
+              "Proszę. To wszystko?"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "Магазин: хліб, вода, пакет",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Poproszę chleb: це Магазин: хліб, вода, пакет."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kolega (повідомлення)",
+          "body": "Cześć! Idę do sklepu. Poproszę chleb i litr mleka, jeśli jest. Dziękuję!",
+          "question": "Що пише друг?",
+          "right": "що просить купити хліб і молоко",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Poproszę chleb — прошу хліб."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Do torby»?",
+          "right": "у пакет",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Do torby — у пакет."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "прошу хліб",
+              "Poproszę chleb"
+            ],
+            [
+              "пляшка води",
+              "Butelka wody"
+            ],
+            [
+              "пачку цукру",
+              "Paczkę cukru"
+            ],
+            [
+              "кіло яблук",
+              "Kilo jabłek"
+            ]
+          ],
+          "why": "Це фрази на тему «Магазин: хліб, вода, пакет»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Прошу чек.",
+          "right": "Cześć, poproszę paragon.",
+          "wrong": [
+            "Cześć, paragon poproszę.",
+            "poproszę paragon, cześć."
+          ],
+          "why": "Poproszę paragon — прошу чек."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ja (повідомлення)",
+          "body": "Cześć! Chleb jest, mleko skończyło się. Będzie jutro.",
+          "question": "Що пишеш ти?",
+          "right": "що хліб є, а молоко закінчилось",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Paczkę cukru — пачку цукру."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Poproszę chleb. Butelka wody. Pada deszcz dzisiaj.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Poproszę chleb — прошу хліб."
+        }
+      ]
+    },
+    {
+      "title": "Гра: Магазин: хліб, вода, пакет",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "To wszystko",
+        "Coś jeszcze",
+        "Dobrego dnia",
+        "Zapraszam ponownie",
+        "Czy jest mleko",
+        "Skończyło się",
+        "Poproszę paragon"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "це все",
+              "To wszystko"
+            ],
+            [
+              "ще щось",
+              "Coś jeszcze"
+            ],
+            [
+              "гарного дня",
+              "Dobrego dnia"
+            ],
+            [
+              "запрошую ще",
+              "Zapraszam ponownie"
+            ],
+            [
+              "чи є молоко",
+              "Czy jest mleko"
+            ]
+          ],
+          "why": "Це фрази на тему «Магазин: хліб, вода, пакет»."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Cześć, poproszę dwie cebule.",
+            "Kolega: Proszę. To wszystko?",
+            "Ty: Tak, poproszę paragon.",
+            "Kolega: Dobrego dnia!"
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «ще щось»?",
+          "right": "Coś jeszcze",
+          "wrong": [
+            "To wszystko",
+            "Czy jest mleko"
+          ],
+          "why": "Coś jeszcze — ще щось."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cześć, to wszystko. Dobrego dnia.",
+          "statement": "Це про Магазин: хліб, вода, пакет.",
+          "answer": true,
+          "why": "To wszystko — це все."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Закінчилось.",
+          "right": "Cześć, niestety skończyło się.",
+          "wrong": [
+            "Cześć, się skończyło niestety.",
+            "niestety skończyło się, cześć."
+          ],
+          "why": "Skończyło się — закінчилось."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Cześć, poproszę {paragon}.",
+            "Cześć, to jest {wszystko}.",
+            "Cześć, {skończyło} się."
+          ],
+          "extra": [
+            "nie"
+          ],
+          "why": "Це прості фрази."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь ласка, кіло яблук». Почни зі слова «Cześć».",
+          "sentence": "Cześć, poproszę kilo jabłek.",
+          "why": "Poproszę paragon — прошу чек."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «все» без діакритики.",
+          "sentence": "Cześć, to jest ___, dziękuję.",
+          "answers": [
+            "wszystko"
+          ],
+          "hint": "Вісім літер, починається на w.",
+          "why": "To wszystko — це все."
+        }
+      ]
+    }
+  ]
+}

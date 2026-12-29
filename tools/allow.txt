@@ -13,3 +13,4 @@ krakowie
 polsce
 bulki
 osob
+sie
